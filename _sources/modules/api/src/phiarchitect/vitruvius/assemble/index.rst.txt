@@ -1,0 +1,56 @@
+src.phiarchitect.vitruvius.assemble
+===================================
+
+.. py:module:: src.phiarchitect.vitruvius.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first Digital Scriptorium assembler for Vitruvius's *De Architectura*.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.vitruvius.assemble.EDITION_SLUG
+   src.phiarchitect.vitruvius.assemble.BOOK_DOCSRC
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.vitruvius.assemble.assemble_edition
+   src.phiarchitect.vitruvius.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'de_architectura'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'de_architectura'
+
+
+.. py:function:: assemble_edition(repo_root: str | pathlib.Path, *, write: bool = True, notes_only: bool = False) -> dict[str, Any]
+
+   Deterministically compile ``docsrc/de_architectura/`` from ``resources/de_architectura/``.
+
+   :param repo_root: Repository root directory.
+   :param write: When False, run in dry-run check mode without mutating files.
+   :param notes_only: When True, rewrite only ``notes.rst`` files.
+
+   :returns: Structured assembly and audit report dictionary.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for Vitruvius Book Codex assembly.
+
+

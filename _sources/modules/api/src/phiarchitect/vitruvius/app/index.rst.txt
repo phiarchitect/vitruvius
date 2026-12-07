@@ -1,0 +1,39 @@
+src.phiarchitect.vitruvius.app
+==============================
+
+.. py:module:: src.phiarchitect.vitruvius.app
+
+.. autoapi-nested-parse::
+
+   Command-line interface for ``phiarchitect.vitruvius``.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.vitruvius.app.build_parser
+   src.phiarchitect.vitruvius.app.run
+   src.phiarchitect.vitruvius.app.main
+
+
+Module Contents
+---------------
+
+.. py:function:: build_parser() -> argparse.ArgumentParser
+
+   Construct the ``vitruvius`` CLI argument parser.
+
+
+.. py:function:: run(argv: Sequence[str] | None = None) -> int
+
+   Execute the ``vitruvius`` CLI and return a POSIX exit status code.
+
+
+.. py:function:: main() -> None
+
+   Console script entry point.
+
+

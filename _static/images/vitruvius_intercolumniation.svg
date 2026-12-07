@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="euclid-graphic" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="Vitruvius Book III Five Species of Intercolumniation">
+  <style>
+    .bg { fill: #0b0e14; }
+    .grid { stroke: #1e293b; stroke-width: 1; stroke-dasharray: 3 5; }
+    .stylobate { fill: #1e293b; stroke: #475569; stroke-width: 1.2; }
+    .col { fill: #131a26; stroke-width: 1.6; }
+    .beam { fill: none; stroke-width: 2; }
+    .dim { stroke: #94a3b8; stroke-width: 1; stroke-dasharray: 3 3; }
+    .title { fill: #f8fafc; font: 700 17px ui-sans-serif, system-ui, sans-serif; }
+    .sub { fill: #94a3b8; font: 400 11.5px ui-sans-serif, system-ui, sans-serif; }
+    .name { font: 700 13px ui-sans-serif, system-ui, sans-serif; }
+    .meta { fill: #cbd5e1; font: 500 10.5px ui-monospace, SFMono-Regular, monospace; }
+  </style>
+  <g id="layer-backdrop"><rect class="bg" x="0" y="0" width="960" height="470"/></g>
+  <g id="layer-grid">
+    <line class="grid" x1="36" y1="144.0" x2="924" y2="144.0"/>
+    <line class="grid" x1="36" y1="218.0" x2="924" y2="218.0"/>
+    <line class="grid" x1="36" y1="292.0" x2="924" y2="292.0"/>
+    <line class="grid" x1="36" y1="366.0" x2="924" y2="366.0"/>
+    <line class="grid" x1="36" y1="440.0" x2="924" y2="440.0"/>
+  </g>
+  <g id="layer-columns">
+    <polygon class="col" points="250.0,144.0 264.0,144.0 262.0,102.0 252.0,102.0" stroke="#67e8f9"/>
+    <polygon class="col" points="285.0,144.0 299.0,144.0 297.0,102.0 287.0,102.0" stroke="#67e8f9"/>
+    <polygon class="col" points="320.0,144.0 334.0,144.0 332.0,102.0 322.0,102.0" stroke="#67e8f9"/>
+    <polygon class="col" points="355.0,144.0 369.0,144.0 367.0,102.0 357.0,102.0" stroke="#67e8f9"/>
+    <rect class="stylobate" x="242.0" y="144.0" width="135.0" height="6"/>
+    <line class="beam" x1="244.0" y1="98.0" x2="375.0" y2="98.0" stroke="#67e8f9"/>
+    <polygon class="col" points="250.0,218.0 264.0,218.0 262.0,178.1 252.0,178.1" stroke="#a78bfa"/>
+    <polygon class="col" points="292.0,218.0 306.0,218.0 304.0,178.1 294.0,178.1" stroke="#a78bfa"/>
+    <polygon class="col" points="334.0,218.0 348.0,218.0 346.0,178.1 336.0,178.1" stroke="#a78bfa"/>
+    <polygon class="col" points="376.0,218.0 390.0,218.0 388.0,178.1 378.0,178.1" stroke="#a78bfa"/>
+    <rect class="stylobate" x="242.0" y="218.0" width="156.0" height="6"/>
+    <line class="beam" x1="244.0" y1="174.1" x2="396.0" y2="174.1" stroke="#a78bfa"/>
+    <polygon class="col" points="250.0,292.0 264.0,292.0 262.0,252.1 252.0,252.1" stroke="#f59e0b"/>
+    <polygon class="col" points="295.5,292.0 309.5,292.0 307.5,252.1 297.5,252.1" stroke="#f59e0b"/>
+    <polygon class="col" points="351.5,292.0 365.5,292.0 363.5,252.1 353.5,252.1" stroke="#f59e0b"/>
+    <polygon class="col" points="397.0,292.0 411.0,292.0 409.0,252.1 399.0,252.1" stroke="#f59e0b"/>
+    <rect class="stylobate" x="242.0" y="292.0" width="177.0" height="6"/>
+    <line class="beam" x1="244.0" y1="248.1" x2="417.0" y2="248.1" stroke="#f59e0b"/>
+    <polygon class="col" points="250.0,366.0 264.0,366.0 262.0,330.3 252.0,330.3" stroke="#34d399"/>
+    <polygon class="col" points="306.0,366.0 320.0,366.0 318.0,330.3 308.0,330.3" stroke="#34d399"/>
+    <polygon class="col" points="362.0,366.0 376.0,366.0 374.0,330.3 364.0,330.3" stroke="#34d399"/>
+    <polygon class="col" points="418.0,366.0 432.0,366.0 430.0,330.3 420.0,330.3" stroke="#34d399"/>
+    <rect class="stylobate" x="242.0" y="366.0" width="198.0" height="6"/>
+    <line class="beam" x1="244.0" y1="326.3" x2="438.0" y2="326.3" stroke="#34d399"/>
+    <polygon class="col" points="250.0,440.0 264.0,440.0 262.0,406.4 252.0,406.4" stroke="#f472b6"/>
+    <polygon class="col" points="313.0,440.0 327.0,440.0 325.0,406.4 315.0,406.4" stroke="#f472b6"/>
+    <polygon class="col" points="376.0,440.0 390.0,440.0 388.0,406.4 378.0,406.4" stroke="#f472b6"/>
+    <polygon class="col" points="439.0,440.0 453.0,440.0 451.0,406.4 441.0,406.4" stroke="#f472b6"/>
+    <rect class="stylobate" x="242.0" y="440.0" width="219.0" height="6"/>
+    <line class="beam" x1="244.0" y1="402.4" x2="459.0" y2="402.4" stroke="#f472b6"/>
+  </g>
+  <g id="layer-dimensions">
+    <line class="dim" x1="301.0" y1="118.0" x2="318.0" y2="118.0"/>
+    <circle cx="301.0" cy="118.0" r="2.2" fill="#67e8f9"/>
+    <circle cx="318.0" cy="118.0" r="2.2" fill="#67e8f9"/>
+    <line class="dim" x1="308.0" y1="192.0" x2="332.0" y2="192.0"/>
+    <circle cx="308.0" cy="192.0" r="2.2" fill="#a78bfa"/>
+    <circle cx="332.0" cy="192.0" r="2.2" fill="#a78bfa"/>
+    <line class="dim" x1="311.5" y1="266.0" x2="349.5" y2="266.0"/>
+    <circle cx="311.5" cy="266.0" r="2.2" fill="#f59e0b"/>
+    <circle cx="349.5" cy="266.0" r="2.2" fill="#f59e0b"/>
+    <line class="dim" x1="322.0" y1="340.0" x2="360.0" y2="340.0"/>
+    <circle cx="322.0" cy="340.0" r="2.2" fill="#34d399"/>
+    <circle cx="360.0" cy="340.0" r="2.2" fill="#34d399"/>
+    <line class="dim" x1="329.0" y1="414.0" x2="374.0" y2="414.0"/>
+    <circle cx="329.0" cy="414.0" r="2.2" fill="#f472b6"/>
+    <circle cx="374.0" cy="414.0" r="2.2" fill="#f472b6"/>
+  </g>
+  <g id="layer-labels">
+    <text class="title" x="36" y="34">Vitruvius — Book III, Ch. 3: The Five Species of Intercolumniation</text>
+    <text class="sub" x="36" y="54">Exact rational column-diameter (D) ratios governing spacing, shaft slenderness (H/D), and Eustyle 3 D central bay</text>
+    <text class="name" x="36" y="116.0" fill="#67e8f9">Pycnostyle</text>
+    <text class="meta" x="36" y="132.0">Clear: 1 1/2 D</text>
+    <text class="meta" x="36" y="147.0">H = 10 D</text>
+    <text class="meta" x="620" y="124.0">4-col front = 8 1/2 D · 6-col = 13 1/2 D</text>
+    <text class="sub" x="620" y="141.0">Stone / Marble</text>
+    <text class="name" x="36" y="190.0" fill="#a78bfa">Systyle</text>
+    <text class="meta" x="36" y="206.0">Clear: 2 D</text>
+    <text class="meta" x="36" y="221.0">H = 9 1/2 D</text>
+    <text class="meta" x="620" y="198.0">4-col front = 10 D · 6-col = 16 D</text>
+    <text class="sub" x="620" y="215.0">Stone / Marble</text>
+    <text class="name" x="36" y="264.0" fill="#f59e0b">Eustyle</text>
+    <text class="meta" x="36" y="280.0">Clear: 2 1/4 D (center 3 D)</text>
+    <text class="meta" x="36" y="295.0">H = 9 1/2 D</text>
+    <text class="meta" x="620" y="272.0">4-col front = 11 1/2 D · 6-col = 18 D</text>
+    <text class="sub" x="620" y="289.0">Stone / Marble</text>
+    <text class="name" x="36" y="338.0" fill="#34d399">Diastyle</text>
+    <text class="meta" x="36" y="354.0">Clear: 3 D</text>
+    <text class="meta" x="36" y="369.0">H = 8 1/2 D</text>
+    <text class="meta" x="620" y="346.0">4-col front = 13 D · 6-col = 21 D</text>
+    <text class="sub" x="620" y="363.0">Stone (risk of architrave fracture)</text>
+    <text class="name" x="36" y="412.0" fill="#f472b6">Araeostyle</text>
+    <text class="meta" x="36" y="428.0">Clear: 3 1/2 D</text>
+    <text class="meta" x="36" y="443.0">H = 8 D</text>
+    <text class="meta" x="620" y="420.0">4-col front = 14 1/2 D · 6-col = 23 1/2 D</text>
+    <text class="sub" x="620" y="437.0">Timber beams (continuous wood architraves)</text>
+  </g>
+</svg>

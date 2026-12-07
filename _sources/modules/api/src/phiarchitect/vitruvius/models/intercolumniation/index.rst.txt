@@ -1,0 +1,286 @@
+src.phiarchitect.vitruvius.models.intercolumniation
+===================================================
+
+.. py:module:: src.phiarchitect.vitruvius.models.intercolumniation
+
+.. autoapi-nested-parse::
+
+   Exact rational 2D proportion models for Vitruvius *De Architectura* (Books I, III & IV).
+
+   Implements:
+
+   - **Book I, Ch. 6**: Eight-Wind / Sixteen-Sector Urban Wind Rose (*Solanus* through *Aquilo*).
+   - **Book III, Ch. 3**: Five Intercolumniation Species (*Pycnostyle*, *Systyle*, *Eustyle*,
+     *Diastyle*, *Araeostyle*), exact Eustyle facade module sums (``11.5``, ``18``, ``24.5``),
+     and height-dependent upper shaft diminution (*entasis* taper table).
+   - **Book IV, Ch. 3**: Doric Triglyph-Metope modular system (``1 M`` triglyph, ``3/2 M`` square
+     metope, ``2 M`` column diameter, ``14 M`` height, ``27 M`` tetrastyle / ``42 M`` hexastyle).
+   - Static 5-layer dark-mode ``.euclid-graphic`` SVG renderers (zero ``<script>`` tags).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.vitruvius.models.intercolumniation.INTERCOLUMNIATION_SPECS
+   src.phiarchitect.vitruvius.models.intercolumniation.DORIC_TEMPLE_SPECS
+   src.phiarchitect.vitruvius.models.intercolumniation.EIGHT_WINDS
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.vitruvius.models.intercolumniation.IntercolumniationSpec
+   src.phiarchitect.vitruvius.models.intercolumniation.DoricTempleSpec
+   src.phiarchitect.vitruvius.models.intercolumniation.WindSector
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.vitruvius.models.intercolumniation.eustyle_front_width_diameters
+   src.phiarchitect.vitruvius.models.intercolumniation.column_upper_diameter_ratio
+   src.phiarchitect.vitruvius.models.intercolumniation.render_intercolumniation_svg
+   src.phiarchitect.vitruvius.models.intercolumniation.render_doric_temple_svg
+
+
+Module Contents
+---------------
+
+.. py:class:: IntercolumniationSpec
+
+   Exact Vitruvian Book III Ch. 3 intercolumniation species in column diameters (D).
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: greek_meaning
+      :type:  str
+
+
+   .. py:attribute:: clear_spacing_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: central_spacing_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_height_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: architrave_material
+      :type:  str
+
+
+   .. py:attribute:: book_ref
+      :type:  str
+
+
+   .. py:property:: axial_spacing_d
+      :type: fractions.Fraction
+
+
+      Center-to-center bay spacing (``1 D + clear_spacing_d``).
+
+
+   .. py:property:: central_axial_spacing_d
+      :type: fractions.Fraction
+
+
+      Center-to-center central bay spacing (``1 D + central_spacing_d``).
+
+
+   .. py:method:: front_width_diameters(columns: int) -> fractions.Fraction
+
+      Exact total stylobate front width measured across outer column faces in diameters.
+
+      :param columns: Number of facade columns (even integer >= 4, e.g. 4, 6, or 8).
+
+      :returns: Exact :class:`fractions.Fraction` width in column diameters ``D``.
+
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize ratios as exact strings and floats.
+
+
+
+.. py:data:: INTERCOLUMNIATION_SPECS
+   :type:  dict[str, IntercolumniationSpec]
+
+.. py:function:: eustyle_front_width_diameters(columns: int) -> fractions.Fraction
+
+   Return Vitruvius Book III Ch. 3.7 exact Eustyle front width in diameters.
+
+   Verifies Vitruvius's explicit rules:
+
+   - Tetrastyle (4 columns): ``23/2 D`` (``11.5`` parts)
+   - Hexastyle (6 columns): ``18 D`` (``18`` parts)
+   - Octastyle (8 columns): ``49/2 D`` (``24.5`` parts)
+
+   :param columns: Even column count (4, 6, 8, ...).
+
+   :returns: Exact total front width in lower column diameters.
+
+
+.. py:function:: column_upper_diameter_ratio(height_ft: fractions.Fraction | int | float) -> fractions.Fraction
+
+   Return Vitruvius Book III Ch. 3.12 exact upper-to-lower column diameter ratio.
+
+   :param height_ft: Column shaft height in Roman feet.
+
+   :returns: Exact rational ratio ``D_top / D_base`` governing optical diminution.
+
+
+.. py:class:: DoricTempleSpec
+
+   Vitruvius Book IV Ch. 3 Doric temple modular dimensions in half-diameters (M = D/2).
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: columns
+      :type:  int
+
+
+   .. py:attribute:: front_modules
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_diameter_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_height_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: architrave_height_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: triglyph_width_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: triglyph_height_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: metope_width_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: cornice_height_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: side_bay_axial_m
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: central_bay_axial_m
+      :type:  fractions.Fraction
+
+
+   .. py:property:: entablature_height_m
+      :type: fractions.Fraction
+
+
+      Combined height of architrave + triglyph frieze + cornice in modules ``M``.
+
+
+   .. py:property:: cycle_m
+      :type: fractions.Fraction
+
+
+      One triglyph + one square metope period (``1 M + 3/2 M = 5/2 M``).
+
+
+   .. py:property:: computed_front_modules
+      :type: fractions.Fraction
+
+
+      ``(N-2)*side + center + 2 M == front_modules``.
+
+      :type: Verify Vitruvius IV.3 identity
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize all exact Doric module dimensions.
+
+
+
+.. py:data:: DORIC_TEMPLE_SPECS
+   :type:  dict[str, DoricTempleSpec]
+
+.. py:class:: WindSector
+
+   One of the eight principal winds in Vitruvius Book I, Ch. 6 (45° octants).
+
+
+   .. py:attribute:: name_latin
+      :type:  str
+
+
+   .. py:attribute:: direction_deg
+      :type:  int
+
+
+   .. py:attribute:: cardinal
+      :type:  str
+
+
+   .. py:attribute:: street_offset_deg
+      :type:  float
+
+
+.. py:data:: EIGHT_WINDS
+   :type:  tuple[WindSector, ...]
+
+.. py:function:: render_intercolumniation_svg(width: int = 960, height: int = 470) -> str
+
+   Render a 5-layer dark-mode ``.euclid-graphic`` SVG of Vitruvius's Five Intercolumniations.
+
+   Compares *Pycnostyle* (1½ D), *Systyle* (2 D), *Eustyle* (2¼ D side / 3 D center),
+   *Diastyle* (3 D), and *Araeostyle* (3½ D) at exact column-diameter scale.
+
+   :param width: SVG viewBox width.
+   :param height: SVG viewBox height.
+
+   :returns: Valid static XML SVG string with zero ``<script>`` tags.
+
+
+.. py:function:: render_doric_temple_svg(spec_key: str = 'hexastyle_diastyle', width: int = 960, height: int = 480) -> str
+
+   Render a 5-layer dark-mode ``.euclid-graphic`` Doric facade elevation from Book IV Ch. 3.
+
+   Draws the exact Vitruvian Doric modular elevation (stylobate, tapered 14 M columns,
+   1 M architrave, alternating 1 M triglyphs and 3/2 M square metopes, cornice, and
+   triangular pediment with exact 1/8 tympanum pitch).
+
+   :param spec_key: Key in :data:`DORIC_TEMPLE_SPECS`.
+   :param width: SVG viewBox width.
+   :param height: SVG viewBox height.
+
+   :returns: Valid static XML SVG string with zero ``<script>`` tags.
+
+
