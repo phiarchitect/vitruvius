@@ -8,6 +8,10 @@
 Marcus Vitruvius Pollio
 =======================
 
+.. image:: _static/medallion.svg
+   :alt: Marcus Vitruvius Pollio Medallion
+   :class: repo-medallion-hero
+
 .. include:: intro.rst
 
 
