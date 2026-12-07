@@ -5,6 +5,7 @@
 :folios: de_architectura:0015, de_architectura:0016, de_architectura:0017, de_architectura:0018, de_architectura:0019, de_architectura:0020, de_architectura:0021, de_architectura:0022, de_architectura:0023, de_architectura:0024, de_architectura:0025
 :excerpt: Vitruvius dedicates the Ten Books to Imperator Caesar Augustus and defines architecture as the union of Practice (fabrica) and Theory (ratiocinatio), requiring geometry, optics, arithmetic, history, philosophy, music, me
 :canonical_id: I.1 Education
+:featured_image: 0019.g1.png
 :card_image: 0019.g1.png
 :media_style: dark-plate
 

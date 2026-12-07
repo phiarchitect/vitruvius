@@ -2,6 +2,7 @@
 :nav_title: Systyle
 :breadcrumb_title: Systyle
 :title: Systyle Hexastyle Portico — 3D Component Study
+:featured_image: /_static/images/vitruvius_3d_systyle.png
 :card_image: /_static/images/vitruvius_3d_systyle.png
 :excerpt: Book III Ch. 3 close Ionic colonnade (2 D clear bays, 9½ D fluted columns, 16 D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.
 

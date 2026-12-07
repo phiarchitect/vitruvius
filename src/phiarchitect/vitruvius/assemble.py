@@ -222,6 +222,7 @@ def assemble_edition(
                 figure_block=fig_block,
                 extra_meta={
                     "canonical_id": nav_title,
+                    "featured_image": card_img,
                     "card_image": card_img,
                     "media_style": "dark-plate" if card_img else "",
                 },

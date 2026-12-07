@@ -2,6 +2,7 @@
 :nav_title: Diastyle
 :breadcrumb_title: Diastyle
 :title: Diastyle Hexastyle Portico — 3D Component Study
+:featured_image: /_static/images/vitruvius_3d_diastyle.png
 :card_image: /_static/images/vitruvius_3d_diastyle.png
 :excerpt: Book III Ch. 3 wide Ionic colonnade (3 D clear bays, stockier 8½ D shafts, 21 D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.
 

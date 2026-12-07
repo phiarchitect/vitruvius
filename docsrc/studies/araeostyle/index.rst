@@ -2,6 +2,7 @@
 :nav_title: Araeostyle Tuscan
 :breadcrumb_title: Araeostyle Tuscan
 :title: Araeostyle Tuscan Timber-Beam Portico — 3D Component Study
+:featured_image: /_static/images/vitruvius_3d_araeostyle.png
 :card_image: /_static/images/vitruvius_3d_araeostyle.png
 :excerpt: Book III Ch. 3 & Book IV Ch. 7 broad Etrusco-Italic tetrastyle temple (3½ D wide bays, continuous timber architrave beams, smooth 7 D Tuscan columns, deep overhanging eaves) in 7 watertight 3D components.
 

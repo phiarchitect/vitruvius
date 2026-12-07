@@ -5,6 +5,7 @@
 :folios: de_architectura:0052, de_architectura:0053, de_architectura:0054
 :excerpt: Vitruvius's seven canonical temple plan typologies: in antis, prostyle, amphiprostyle, peripteral, pseudodipteral (Hermogenes's innovation), dipteral, and hypaethral.
 :canonical_id: III.2 Temple Types
+:featured_image: 0052.g1.png
 :card_image: 0052.g1.png
 :media_style: dark-plate
 

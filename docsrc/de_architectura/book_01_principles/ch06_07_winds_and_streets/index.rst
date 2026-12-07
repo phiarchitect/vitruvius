@@ -5,6 +5,7 @@
 :folios: de_architectura:0037, de_architectura:0038, de_architectura:0039, de_architectura:0040, de_architectura:0041, de_architectura:0042, de_architectura:0043, de_architectura:0044
 :excerpt: Vitruvius's geometric gnomon-and-compass construction of the Eight-Wind Octagon (Septentrio, Aquilo, Solanus, Eurus, Auster, Africus, Favonius, Caurus), angling city streets halfway between prevailing winds, and siting c
 :canonical_id: I.6–7 Wind Rose
+:featured_image: 0041.g1.png
 :card_image: 0041.g1.png
 :media_style: dark-plate
 
