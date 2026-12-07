@@ -4,6 +4,9 @@
 :title: Frontispiece, Title Page, Preface & Contents
 :tracks: English: index | Summary: summary
 :excerpt: Palladio's 1567 Venetian architectural frontispiece, Morgan's 1914 Harvard title page stamped NA2515 V7 1914, Preface, Ten-Book Contents, and List of Illustrations.
+:card_image: frontispiece_and_title/0001.g1.png
+:featured_image: frontispiece_and_title/0001.g1.png
+:media_style: dark-plate
 
 Frontispiece, Title Page, Preface & Contents
 ============================================

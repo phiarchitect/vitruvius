@@ -89,7 +89,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0019.g1.png",
-      "image_alt": "Caryatides from the Erechtheum and Treasury of the Cnidians (Morgan & Warren, 1914, Book I Ch. 1).",
+      "image_alt": "Book I Preface & Ch. 1 — The Education of the Architect — Critical Notes",
       "facets": {
         "languages": [
           "English"
@@ -107,7 +107,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0019.g1.png",
-      "image_alt": "Caryatides from the Erechtheum and Treasury of the Cnidians (Morgan & Warren, 1914, Book I Ch. 1).",
+      "image_alt": "Book I Preface & Ch. 1 — The Education of the Architect — Summary",
       "facets": {
         "languages": [
           "English"
@@ -246,7 +246,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0035.g1.png",
-      "image_alt": "Construction of City Walls with defensive towers and earthen agger (Vitruvius Book I Ch. 5; Morgan & Warren, 1914).",
+      "image_alt": "Book I, Ch. 4–5 — The Site of a City & Fortification Walls — Critical Notes",
       "facets": {
         "languages": [
           "English"
@@ -264,7 +264,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0035.g1.png",
-      "image_alt": "Construction of City Walls with defensive towers and earthen agger (Vitruvius Book I Ch. 5; Morgan & Warren, 1914).",
+      "image_alt": "Book I, Ch. 4–5 — The Site of a City & Fortification Walls — Summary",
       "facets": {
         "languages": [
           "English"
@@ -301,7 +301,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0041.g1.png",
-      "image_alt": "Diagram of the Winds (24-wind rose after Fra Giocondo, Venice 1511; Vitruvius Book I Ch. 6).",
+      "image_alt": "Book I, Ch. 6–7 — Directions of the Streets, the Wind Rose & Civic Sites — Critical Notes",
       "facets": {
         "languages": [
           "English"
@@ -319,7 +319,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0041.g1.png",
-      "image_alt": "Diagram of the Winds (24-wind rose after Fra Giocondo, Venice 1511; Vitruvius Book I Ch. 6).",
+      "image_alt": "Book I, Ch. 6–7 — Directions of the Streets, the Wind Rose & Civic Sites — Summary",
       "facets": {
         "languages": [
           "English"
@@ -336,8 +336,9 @@
       "description": "Education of the architect (fabrica & ratiocinatio), six principles of order (ordinatio through distributio), firmitas/utilitas/venustas, city walls, and the geometric Eight-Wind street grid.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vitruvius/_images/0019.g1.png",
-      "image_alt": "Caryatides from the Erechtheum and Treasury of the Cnidians (Morgan & Warren, 1914, Book I Ch. 1).",
+      "image": "https://phiarchitect.github.io/vitruvius/_images/0042.g1.png",
+      "image_alt": "Book I — Architectural Principles, Triad & Urban Wind Rose",
+      "media_style": "dark-plate",
       "facets": {
         "languages": [
           "English"
@@ -354,6 +355,7 @@
       "description": "Book I establishes the architect’s education (fabrica et ratiocinatio), the six principles of architectural order (ordinatio, dispositio, eurythmia, symmetria, decor, distributio), the Vitruvian Triad (firmitas, utilitas, venustas)…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vitruvius/_images/0042.g1.png",
       "image_alt": "Book I — Architectural Principles, Triad & Urban Wind Rose — Summary",
       "facets": {
         "languages": [
@@ -442,7 +444,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0052.g1.png",
-      "image_alt": "Classification of Temples according to column arrangement: in antis, prostyle, amphiprostyle, peripteral, pseudodipteral, dipteral (Book III Ch. 2).",
+      "image_alt": "Book III, Ch. 2 — Classification of Temples by Plan & Colonnade — Critical Notes",
       "facets": {
         "languages": [
           "English"
@@ -460,7 +462,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0052.g1.png",
-      "image_alt": "Classification of Temples according to column arrangement: in antis, prostyle, amphiprostyle, peripteral, pseudodipteral, dipteral (Book III Ch. 2).",
+      "image_alt": "Book III, Ch. 2 — Classification of Temples by Plan & Colonnade — Summary",
       "facets": {
         "languages": [
           "English"
@@ -497,7 +499,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0055.g1.png",
-      "image_alt": "Classification of Temples according to Intercolumniation: Pycnostyle (1½ D), Systyle (2 D), Diastyle (3 D), and Araeostyle (> 3 D) (Book III Ch. 3).",
+      "image_alt": "Book III, Ch. 3 — Five Species of Intercolumniation & Column Diminution — Critical Notes",
       "facets": {
         "languages": [
           "English"
@@ -515,7 +517,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0055.g1.png",
-      "image_alt": "Classification of Temples according to Intercolumniation: Pycnostyle (1½ D), Systyle (2 D), Diastyle (3 D), and Araeostyle (> 3 D) (Book III Ch. 3).",
+      "image_alt": "Book III, Ch. 3 — Five Species of Intercolumniation & Column Diminution — Summary",
       "facets": {
         "languages": [
           "English"
@@ -603,7 +605,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0071.g1.png",
-      "image_alt": "Comparison of the Ionic Order according to Vitruvius with Actual Examples (Fortuna Virilis, Priene, Theatre of Marcellus) and with Vignola's Order (Book III Ch. 5; rotated upright).",
+      "image_alt": "Book III, Ch. 5 — The Ionic Order: Base, Volute Capital, Entablature & Pediment — Critical Notes",
       "facets": {
         "languages": [
           "English"
@@ -621,7 +623,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0071.g1.png",
-      "image_alt": "Comparison of the Ionic Order according to Vitruvius with Actual Examples (Fortuna Virilis, Priene, Theatre of Marcellus) and with Vignola's Order (Book III Ch. 5; rotated upright).",
+      "image_alt": "Book III, Ch. 5 — The Ionic Order: Base, Volute Capital, Entablature & Pediment — Summary",
       "facets": {
         "languages": [
           "English"
@@ -638,8 +640,9 @@
       "description": "Human-body modular symmetry (circle & square), seven temple plans, five intercolumniations (Pycnostyle through Araeostyle; Hermogenes’s Eustyle 11½/18/24½ D), scamilli impares, and the Ionic Order compared with Vignola.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vitruvius/_images/0052.g1.png",
-      "image_alt": "Classification of Temples according to column arrangement: in antis, prostyle, amphiprostyle, peripteral, pseudodipteral, dipteral (Book III Ch. 2).",
+      "image": "https://phiarchitect.github.io/vitruvius/_images/0071.g1.png",
+      "image_alt": "Book III — Symmetry, Five Intercolumniations & the Ionic Order",
+      "media_style": "dark-plate",
       "facets": {
         "languages": [
           "English"
@@ -656,6 +659,7 @@
       "description": "Book III codifies human-body modular symmetry (the Vitruvian Man canon), the seven temple plan typologies, the five intercolumniation species (Pycnostyle through Araeostyle, crowned by Hermogenes’s Eustyle canon), optical stylobate camber…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vitruvius/_images/0071.g1.png",
       "image_alt": "Book III — Symmetry, Five Intercolumniations & the Ionic Order — Summary",
       "facets": {
         "languages": [
@@ -693,7 +697,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0079.g1.png",
-      "image_alt": "The Corinthian Capital of Vitruvius compared with Classical Monuments at Tivoli, Assisi, Cori, and Rome (Book IV Ch. 1).",
+      "image_alt": "Book IV Intro & Ch. 1 — Origins of the Three Orders & Corinthian Capital — Critical Notes",
       "facets": {
         "languages": [
           "English"
@@ -711,7 +715,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0079.g1.png",
-      "image_alt": "The Corinthian Capital of Vitruvius compared with Classical Monuments at Tivoli, Assisi, Cori, and Rome (Book IV Ch. 1).",
+      "image_alt": "Book IV Intro & Ch. 1 — Origins of the Three Orders & Corinthian Capital — Summary",
       "facets": {
         "languages": [
           "English"
@@ -799,7 +803,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0085.g1.png",
-      "image_alt": "Vitruvius' Doric Order (14 M columns, 1 M triglyphs, 1½ M square metopes) compared with the Temple of Hercules at Cori and Theatre of Marcellus (Book IV Ch. 3; rotated upright).",
+      "image_alt": "Book IV, Ch. 3 — Proportions of Doric Temples & Triglyph-Metope Module — Critical Notes",
       "facets": {
         "languages": [
           "English"
@@ -817,7 +821,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0085.g1.png",
-      "image_alt": "Vitruvius' Doric Order (14 M columns, 1 M triglyphs, 1½ M square metopes) compared with the Temple of Hercules at Cori and Theatre of Marcellus (Book IV Ch. 3; rotated upright).",
+      "image_alt": "Book IV, Ch. 3 — Proportions of Doric Temples & Triglyph-Metope Module — Summary",
       "facets": {
         "languages": [
           "English"
@@ -854,7 +858,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0089.g1.png",
-      "image_alt": "Vitruvius' Doric Temple Plan (cella, pronaos, pteroma) compared with Actual Classical Examples (Book IV Ch. 4).",
+      "image_alt": "Book IV, Ch. 4–6 — The Cella & Pronaos, Temple Orientation & Doorways — Critical Notes",
       "facets": {
         "languages": [
           "English"
@@ -872,7 +876,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0089.g1.png",
-      "image_alt": "Vitruvius' Doric Temple Plan (cella, pronaos, pteroma) compared with Actual Classical Examples (Book IV Ch. 4).",
+      "image_alt": "Book IV, Ch. 4–6 — The Cella & Pronaos, Temple Orientation & Doorways — Summary",
       "facets": {
         "languages": [
           "English"
@@ -909,7 +913,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0095.g1.png",
-      "image_alt": "The Tuscan Temple according to Vitruvius (6 × 5 plan proportions, 7 D columns, wide timber eaves) compared with Marzabotto and Florence (Book IV Ch. 7).",
+      "image_alt": "Book IV, Ch. 7–9 — Tuscan Temples, Circular Temples & Altars — Critical Notes",
       "facets": {
         "languages": [
           "English"
@@ -927,7 +931,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0095.g1.png",
-      "image_alt": "The Tuscan Temple according to Vitruvius (6 × 5 plan proportions, 7 D columns, wide timber eaves) compared with Marzabotto and Florence (Book IV Ch. 7).",
+      "image_alt": "Book IV, Ch. 7–9 — Tuscan Temples, Circular Temples & Altars — Summary",
       "facets": {
         "languages": [
           "English"
@@ -944,8 +948,9 @@
       "description": "Origins of the three Greek orders, Callimachus’s Corinthian capital, timber tectonic origins of triglyphs/dentils, exact Doric modular sums (27/42/19½/29½ M), doorways, Tuscan temples, and circular rotundas.",
       "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vitruvius/_images/0079.g1.png",
-      "image_alt": "The Corinthian Capital of Vitruvius compared with Classical Monuments at Tivoli, Assisi, Cori, and Rome (Book IV Ch. 1).",
+      "image": "https://phiarchitect.github.io/vitruvius/_images/0085.g1.png",
+      "image_alt": "Book IV — Corinthian, Doric, Tuscan & Circular Temples",
+      "media_style": "dark-plate",
       "facets": {
         "languages": [
           "English"
@@ -962,6 +967,7 @@
       "description": "Book IV derives the origins of the Doric, Ionic, and Corinthian orders, traces triglyphs/mutules/dentils to timber carpentry, establishes exact modular Doric temple sums (27 M / 42 M diastyle and 19½ M / 29½ M systyle), and codifies…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vitruvius/_images/0085.g1.png",
       "image_alt": "Book IV — Corinthian, Doric, Tuscan & Circular Temples — Summary",
       "facets": {
         "languages": [
@@ -999,7 +1005,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0001.g1.png",
-      "image_alt": "Andrea Palladio's architectural woodcut frontispiece for Daniele Barbaro's Venetian Vitruvius (Venice: Francesco de' Franceschi & Giovanni Chrieger, 1567; McGill Blackader-Lauterman copy NA2515 V815 1567).",
+      "image_alt": "Barbaro–Palladio (1567) Frontispiece & Morgan (1914) Title Page — Critical Notes",
       "facets": {
         "languages": [
           "English"
@@ -1017,7 +1023,7 @@
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0001.g1.png",
-      "image_alt": "Andrea Palladio's architectural woodcut frontispiece for Daniele Barbaro's Venetian Vitruvius (Venice: Francesco de' Franceschi & Giovanni Chrieger, 1567; McGill Blackader-Lauterman copy NA2515 V815 1567).",
+      "image_alt": "Barbaro–Palladio (1567) Frontispiece & Morgan (1914) Title Page — Summary",
       "facets": {
         "languages": [
           "English"
@@ -1035,7 +1041,8 @@
       "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image": "https://phiarchitect.github.io/vitruvius/_images/0001.g1.png",
-      "image_alt": "Andrea Palladio's architectural woodcut frontispiece for Daniele Barbaro's Venetian Vitruvius (Venice: Francesco de' Franceschi & Giovanni Chrieger, 1567; McGill Blackader-Lauterman copy NA2515 V815 1567).",
+      "image_alt": "Frontispiece, Title Page, Preface & Contents",
+      "media_style": "dark-plate",
       "facets": {
         "languages": [
           "English"
@@ -1103,6 +1110,7 @@
       "description": "Primary archival frontispieces, title pages, Library of Congress call number NA2515 V7 1914 provenance, Albert A. Howard’s 1914 Preface, complete Ten-Book Contents, and List of Illustrations.",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vitruvius/_images/0001.g1.png",
       "image_alt": "Frontispiece, Title Page, Preface & Contents — Summary",
       "facets": {
         "languages": [
@@ -1147,6 +1155,7 @@
       "description": "Canonical architectural foundation of Marcus Vitruvius Pollio’s De Architectura (Books I, III, and IV), uniting Andrea Palladio’s 1567 Venetian frontispiece and Morris Hicky Morgan & Herbert Langford Warren’s 1914 Harvard illustrated…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vitruvius/_images/0001.g1.png",
       "image_alt": "De Architectura — The Ten Books on Architecture (Books I, III & IV) — Summary",
       "facets": {
         "languages": [
@@ -1199,8 +1208,8 @@
       "description": "Antiquity’s sole surviving architectural treatise — Marcus Vitruvius Pollio’s De Architectura (The Ten Books on Architecture, ca. 30–15 BCE) — captured as a Digital Scriptorium Book Codex paired with exact rational 2D proportion engines…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vitruvius/_images/vitruvius_six_temples_3d.png",
-      "image_alt": "All Six Canonical Vitruvian Temples Modeled in Component 3D"
+      "image": "https://phiarchitect.github.io/vitruvius/_images/0001.g1.png",
+      "image_alt": "Marcus Vitruvius Pollio"
     },
     "log/26.341-000000/index": {
       "id": "log/26.341-000000/index",
@@ -1443,11 +1452,11 @@
       "title": "3D Temple Porticos & 2D Proportion Studies",
       "url": "https://phiarchitect.github.io/vitruvius/studies/",
       "kicker": "phiarchitect • vitruvius",
-      "description": "Following Digital Scriptorium content/code separation, executable exact-rational 2D geometry and 3D CAD models live outside the archival folios in src/phiarchitect/vitruvius/models/ and are explored interactively here.",
-      "description_source": "fallback",
+      "description": "6 canonical Vitruvian temples modeled in 42 individually watertight 3D components (Pycnostyle through Araeostyle plus Book IV Hexastyle Doric 42 M) with interactive WebGL2 explorer and exact 2D diagrams.",
+      "description_source": "meta",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vitruvius/_images/vitruvius_six_temples_3d.png",
-      "image_alt": "All Six Canonical Vitruvian Temples Modeled in Component 3D"
+      "image": "https://phiarchitect.github.io/vitruvius/_static/images/vitruvius_six_temples_3d.png",
+      "image_alt": "3D Temple Porticos & 2D Proportion Studies"
     },
     "studies/pycnostyle/index": {
       "id": "studies/pycnostyle/index",

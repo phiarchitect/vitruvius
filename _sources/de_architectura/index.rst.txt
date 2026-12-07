@@ -15,6 +15,7 @@
 :kicker: Classical Architectural Orders · ca. 15 BCE
 :excerpt: Antiquity's sole surviving architectural treatise — capturing Books I (Six Principles, Triad & Wind Rose), III (Vitruvian Symmetry, Five Intercolumniations & Ionic Order), and IV (Corinthian, Doric Triglyph Module & Tuscan Temples) paired with exact 2D/3D temple models.
 :card_image: front_matter/frontispiece_and_title/0001.g1.png
+:featured_image: front_matter/frontispiece_and_title/0001.g1.png
 :media_style: dark-plate
 :featured: true
 

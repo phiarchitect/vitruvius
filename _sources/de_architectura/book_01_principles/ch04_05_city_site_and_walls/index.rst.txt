@@ -5,6 +5,7 @@
 :folios: de_architectura:0031, de_architectura:0032, de_architectura:0033, de_architectura:0034, de_architectura:0035, de_architectura:0036
 :excerpt: Environmental siting of cities by climate, water, and fauna, followed by structural engineering of circular and polygonal city walls, projecting towers spaced within bowshot, and olive-wood tie-beams.
 :canonical_id: I.4–5 City & Walls
+:featured_image: 0035.g1.png
 :card_image: 0035.g1.png
 :media_style: dark-plate
 

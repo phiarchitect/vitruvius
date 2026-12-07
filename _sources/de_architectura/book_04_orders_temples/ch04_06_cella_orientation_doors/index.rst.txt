@@ -5,6 +5,7 @@
 :folios: de_architectura:0088, de_architectura:0089, de_architectura:0090, de_architectura:0091, de_architectura:0092, de_architectura:0093, de_architectura:0094
 :excerpt: Exact 2:1 length-to-width cella and pronaos ratios (5:3 split), western orientation so worshippers face the rising sun at the altar, and complete geometric rules for Doric, Ionic, and Attic temple doorways.
 :canonical_id: IV.4–6 Cella & Doors
+:featured_image: 0089.g1.png
 :card_image: 0089.g1.png
 :media_style: dark-plate
 

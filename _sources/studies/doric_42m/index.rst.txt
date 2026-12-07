@@ -2,6 +2,7 @@
 :nav_title: Doric 42 M
 :breadcrumb_title: Doric 42 M
 :title: Hexastyle Diastyle Doric Temple (42 M) — 3D Component Study
+:featured_image: /_static/images/vitruvius_3d_doric_42m.png
 :card_image: /_static/images/vitruvius_3d_doric_42m.png
 :excerpt: Book IV Ch. 3 exact 42-module Hexastyle Doric temple (20-flute baseless shafts, regulae & guttae, 17 projecting 3D triglyphs, 16 square metopes with phiale medallions, mutules, and 1/9 pediment) in 7 watertight 3D components.
 

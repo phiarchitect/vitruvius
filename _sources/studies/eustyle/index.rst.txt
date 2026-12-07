@@ -2,6 +2,7 @@
 :nav_title: Eustyle (Ideal)
 :breadcrumb_title: Eustyle
 :title: Eustyle Hexastyle Portico (Hermogenes) — 3D Component Study
+:featured_image: /_static/images/vitruvius_3d_eustyle.png
 :card_image: /_static/images/vitruvius_3d_eustyle.png
 :excerpt: Vitruvius's supreme Book III Ch. 3 canon established by Hermogenes (2¼ D side bays, 3 D central portal bay, 18 D front, 9½ D fluted Ionic columns) in 7 watertight 3D components.
 

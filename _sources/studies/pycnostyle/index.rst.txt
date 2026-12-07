@@ -2,6 +2,7 @@
 :nav_title: Pycnostyle
 :breadcrumb_title: Pycnostyle
 :title: Pycnostyle Hexastyle Portico — 3D Component Study
+:featured_image: /_static/images/vitruvius_3d_pycnostyle.png
 :card_image: /_static/images/vitruvius_3d_pycnostyle.png
 :excerpt: Book III Ch. 3 close-set Ionic colonnade (1½ D clear bays, 10 D fluted columns, 13½ D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.
 

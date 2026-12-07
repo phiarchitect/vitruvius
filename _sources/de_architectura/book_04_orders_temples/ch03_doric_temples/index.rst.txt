@@ -5,6 +5,7 @@
 :folios: de_architectura:0084, de_architectura:0085, de_architectura:0086, de_architectura:0087
 :excerpt: Vitruvius solves the notorious Doric corner triglyph conflict and sets exact modular rules (M = D/2): 27 M tetrastyle / 42 M hexastyle (diastyle) or 19½ M / 29½ M (systyle monotriglyph), 2 M column diameter, 14 M height,
 :canonical_id: IV.3 Doric Order
+:featured_image: 0085.g1.png
 :card_image: 0085.g1.png
 :media_style: dark-plate
 

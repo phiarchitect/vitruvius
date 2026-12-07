@@ -5,6 +5,7 @@
 :folios: de_architectura:0066, de_architectura:0067, de_architectura:0068, de_architectura:0069, de_architectura:0070, de_architectura:0071, de_architectura:0072, de_architectura:0073, de_architectura:0074
 :excerpt: Complete modular specification of the Ionic order — Attic & Asiatic bases, the 18-part Ionic capital and spiral volute eye, height-scaled architrave, frieze, dentil cornice, 24 flutes, and the 1/9-span pediment tympanum 
 :canonical_id: III.5 Ionic Order
+:featured_image: 0071.g1.png
 :card_image: 0071.g1.png
 :media_style: dark-plate
 
