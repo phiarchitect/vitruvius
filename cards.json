@@ -1199,8 +1199,8 @@
       "description": "Antiquity’s sole surviving architectural treatise — Marcus Vitruvius Pollio’s De Architectura (The Ten Books on Architecture, ca. 30–15 BCE) — captured as a Digital Scriptorium Book Codex paired with exact rational 2D proportion engines…",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vitruvius/_static/images/vitruvius_intercolumniation.svg",
-      "image_alt": "Vitruvius Book III Five Species of Intercolumniation"
+      "image": "https://phiarchitect.github.io/vitruvius/_images/vitruvius_six_temples_3d.png",
+      "image_alt": "All Six Canonical Vitruvian Temples Modeled in Component 3D"
     },
     "log/26.341-000000/index": {
       "id": "log/26.341-000000/index",
@@ -1309,6 +1309,30 @@
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image_alt": "src.phiarchitect.vitruvius.models.intercolumniation"
     },
+    "modules/api/src/phiarchitect/vitruvius/models/mesh_primitives/index": {
+      "id": "modules/api/src/phiarchitect/vitruvius/models/mesh_primitives/index",
+      "docname": "modules/api/src/phiarchitect/vitruvius/models/mesh_primitives/index",
+      "type": "article",
+      "title": "src.phiarchitect.vitruvius.models.mesh_primitives",
+      "url": "https://phiarchitect.github.io/vitruvius/modules/api/src/phiarchitect/vitruvius/models/mesh_primitives/",
+      "kicker": "phiarchitect • vitruvius",
+      "description": "Watertight 2-manifold 3D primitives for Vitruvian temple porticos (Z-up meters).",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image_alt": "src.phiarchitect.vitruvius.models.mesh_primitives"
+    },
+    "modules/api/src/phiarchitect/vitruvius/models/render_3d/index": {
+      "id": "modules/api/src/phiarchitect/vitruvius/models/render_3d/index",
+      "docname": "modules/api/src/phiarchitect/vitruvius/models/render_3d/index",
+      "type": "article",
+      "title": "src.phiarchitect.vitruvius.models.render_3d",
+      "url": "https://phiarchitect.github.io/vitruvius/modules/api/src/phiarchitect/vitruvius/models/render_3d/",
+      "kicker": "phiarchitect • vitruvius",
+      "description": "Software Z-buffered 3D architectural studio renderer for Vitruvius Temples (Books III & IV).",
+      "description_source": "fallback",
+      "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image_alt": "src.phiarchitect.vitruvius.models.render_3d"
+    },
     "modules/api/src/phiarchitect/vitruvius/models/temple_3d/index": {
       "id": "modules/api/src/phiarchitect/vitruvius/models/temple_3d/index",
       "docname": "modules/api/src/phiarchitect/vitruvius/models/temple_3d/index",
@@ -1316,7 +1340,7 @@
       "title": "src.phiarchitect.vitruvius.models.temple_3d",
       "url": "https://phiarchitect.github.io/vitruvius/modules/api/src/phiarchitect/vitruvius/models/temple_3d/",
       "kicker": "phiarchitect • vitruvius",
-      "description": "Watertight 3D parametric Vitruvian temple portico models (IngeTrazo IFC & FreeCAD maker).",
+      "description": "Watertight 3D component models for Vitruvius De Architectura Temples (Books III & IV).",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
       "image_alt": "src.phiarchitect.vitruvius.models.temple_3d"
@@ -1360,18 +1384,96 @@
         "sources"
       ]
     },
+    "studies/araeostyle/index": {
+      "id": "studies/araeostyle/index",
+      "docname": "studies/araeostyle/index",
+      "type": "article",
+      "title": "Araeostyle Tuscan Timber-Beam Portico — 3D Component Study",
+      "url": "https://phiarchitect.github.io/vitruvius/studies/araeostyle/",
+      "kicker": "phiarchitect • vitruvius",
+      "description": "Book III Ch. 3 & Book IV Ch. 7 broad Etrusco-Italic tetrastyle temple (3½ D wide bays, continuous timber architrave beams, smooth 7 D Tuscan columns, deep overhanging eaves) in 7 watertight 3D components.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vitruvius/_static/images/vitruvius_3d_araeostyle.png",
+      "image_alt": "Araeostyle Tuscan Timber-Beam Portico — 3D Component Study"
+    },
+    "studies/diastyle/index": {
+      "id": "studies/diastyle/index",
+      "docname": "studies/diastyle/index",
+      "type": "article",
+      "title": "Diastyle Hexastyle Portico — 3D Component Study",
+      "url": "https://phiarchitect.github.io/vitruvius/studies/diastyle/",
+      "kicker": "phiarchitect • vitruvius",
+      "description": "Book III Ch. 3 wide Ionic colonnade (3 D clear bays, stockier 8½ D shafts, 21 D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vitruvius/_static/images/vitruvius_3d_diastyle.png",
+      "image_alt": "Diastyle Hexastyle Portico — 3D Component Study"
+    },
+    "studies/doric_42m/index": {
+      "id": "studies/doric_42m/index",
+      "docname": "studies/doric_42m/index",
+      "type": "article",
+      "title": "Hexastyle Diastyle Doric Temple (42 M) — 3D Component Study",
+      "url": "https://phiarchitect.github.io/vitruvius/studies/doric_42m/",
+      "kicker": "phiarchitect • vitruvius",
+      "description": "Book IV Ch. 3 exact 42-module Hexastyle Doric temple (20-flute baseless shafts, regulae & guttae, 17 projecting 3D triglyphs, 16 square metopes with phiale medallions, mutules, and 1/9 pediment) in 7 watertight 3D components.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vitruvius/_static/images/vitruvius_3d_doric_42m.png",
+      "image_alt": "Hexastyle Diastyle Doric Temple (42 M) — 3D Component Study"
+    },
+    "studies/eustyle/index": {
+      "id": "studies/eustyle/index",
+      "docname": "studies/eustyle/index",
+      "type": "article",
+      "title": "Eustyle Hexastyle Portico (Hermogenes) — 3D Component Study",
+      "url": "https://phiarchitect.github.io/vitruvius/studies/eustyle/",
+      "kicker": "phiarchitect • vitruvius",
+      "description": "Vitruvius’s supreme Book III Ch. 3 canon established by Hermogenes (2¼ D side bays, 3 D central portal bay, 18 D front, 9½ D fluted Ionic columns) in 7 watertight 3D components.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vitruvius/_static/images/vitruvius_3d_eustyle.png",
+      "image_alt": "Eustyle Hexastyle Portico (Hermogenes) — 3D Component Study"
+    },
     "studies/index": {
       "id": "studies/index",
       "docname": "studies/index",
       "type": "article",
-      "title": "Vitruvian Proportions, Intercolumniations & 3D Models",
+      "title": "3D Temple Porticos & 2D Proportion Studies",
       "url": "https://phiarchitect.github.io/vitruvius/studies/",
       "kicker": "phiarchitect • vitruvius",
-      "description": "In /de_architectura/book_03_temples_ionic/ch03_intercolumniations_columns/index, Vitruvius defines five exact rational colonnade spacings in lower column diameters D, pairing wider sunlit intervals with stockier shafts to counteract…",
+      "description": "Following Digital Scriptorium content/code separation, executable exact-rational 2D geometry and 3D CAD models live outside the archival folios in src/phiarchitect/vitruvius/models/ and are explored interactively here.",
       "description_source": "fallback",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
-      "image": "https://phiarchitect.github.io/vitruvius/_static/images/vitruvius_intercolumniation.svg",
-      "image_alt": "Vitruvius Book III Five Species of Intercolumniation"
+      "image": "https://phiarchitect.github.io/vitruvius/_images/vitruvius_six_temples_3d.png",
+      "image_alt": "All Six Canonical Vitruvian Temples Modeled in Component 3D"
+    },
+    "studies/pycnostyle/index": {
+      "id": "studies/pycnostyle/index",
+      "docname": "studies/pycnostyle/index",
+      "type": "article",
+      "title": "Pycnostyle Hexastyle Portico — 3D Component Study",
+      "url": "https://phiarchitect.github.io/vitruvius/studies/pycnostyle/",
+      "kicker": "phiarchitect • vitruvius",
+      "description": "Book III Ch. 3 close-set Ionic colonnade (1½ D clear bays, 10 D fluted columns, 13½ D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vitruvius/_static/images/vitruvius_3d_pycnostyle.png",
+      "image_alt": "Pycnostyle Hexastyle Portico — 3D Component Study"
+    },
+    "studies/systyle/index": {
+      "id": "studies/systyle/index",
+      "docname": "studies/systyle/index",
+      "type": "article",
+      "title": "Systyle Hexastyle Portico — 3D Component Study",
+      "url": "https://phiarchitect.github.io/vitruvius/studies/systyle/",
+      "kicker": "phiarchitect • vitruvius",
+      "description": "Book III Ch. 3 close Ionic colonnade (2 D clear bays, 9½ D fluted columns, 16 D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.",
+      "description_source": "meta",
+      "emblem": "https://phiarchitect.github.io/vitruvius/_static/logo.png",
+      "image": "https://phiarchitect.github.io/vitruvius/_static/images/vitruvius_3d_systyle.png",
+      "image_alt": "Systyle Hexastyle Portico — 3D Component Study"
     },
     "todos/index": {
       "id": "todos/index",

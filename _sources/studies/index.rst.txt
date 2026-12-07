@@ -2,87 +2,141 @@
 :order: 10
 :nav_title: Studies
 :breadcrumb_title: Studies
+:title: 3D Temple Porticos & 2D Proportion Studies
 
 =====================================================
-Vitruvian Proportions, Intercolumniations & 3D Models
+Vitruvian Temples — 3D Component & 2D Studies
 =====================================================
 
-.. rubric:: Exact Rational 2D Geometry & Watertight 3D Temple Portico Models (Books I, III & IV)
+.. rubric:: 6 Canonical Temples · 42 Individually Watertight 3D Components · Interactive WebGL2 Explorer
 
-Five Species of Intercolumniation (Book III, Ch. 3)
----------------------------------------------------
+Following Digital Scriptorium content/code separation, executable exact-rational 2D geometry and 3D CAD models live outside the archival folios in ``src/phiarchitect/vitruvius/models/`` and are explored interactively here.
 
-In :doc:`/de_architectura/book_03_temples_ionic/ch03_intercolumniations_columns/index`, Vitruvius defines five exact rational colonnade spacings in lower column diameters ``D``, pairing wider sunlit intervals with stockier shafts to counteract optical thinning. Modeled with exact :class:`fractions.Fraction` arithmetic in :mod:`phiarchitect.vitruvius.models.intercolumniation`:
+All **6 canonical Vitruvian temples** — the five *Book III* intercolumniation species (*Pycnostyle, Systyle, Eustyle, Diastyle, Araeostyle Tuscan*) plus the *Book IV Ch. 3* **Hexastyle Diastyle Doric (42 M)** temple — are modeled in **full component-level 3D** across **7 individually watertight 2-manifold architectural members** (**42 closed solids**, 83,452 triangles): *Crepidoma & Stylobate, Cella/Pronaos & Doorway, Colonnade Shafts & Bases, Sculpted Capitals, Architrave, Frieze,* and *Cornice, Tympanum & Pediment*.
 
-.. list-table::
+Interactive 3D Vitruvian Temple Plaza (WebGL2)
+----------------------------------------------
+
+Orbit, pan, zoom, drag the **Explode Components** slider, filter any of the 6 canonical temples, switch shading modes (*Travertine / Parts / Clay / Wire*), or click any architectural member in the right panel to isolate and inspect it in 3D:
+
+.. raw:: html
+
+   <div class="vitruvius-3d-viewer" data-temple="all" data-scene="../_static/models/vitruvius_all_temples_webgl.json"></div>
+
+3D Architectural Gallery & Ionic vs. Doric Comparison
+-----------------------------------------------------
+
+.. figure:: /_static/images/vitruvius_six_temples_3d.png
+   :alt: All Six Canonical Vitruvian Temples Modeled in Component 3D
+   :align: center
+
+   **All Six Canonical Vitruvian Temples at Equal Lower Column Diameter (D = 900 mm)** rendered directly from all 42 watertight 3D component solids.
+
+.. figure:: /_static/images/vitruvius_eustyle_vs_doric_3d.png
+   :alt: 3D Close-Up Comparison of Book III Eustyle Ionic vs. Book IV Diastyle Doric
+   :align: center
+
+   **Book III Eustyle Ionic (18 D) vs. Book IV Hexastyle Doric (42 M)** — direct 3D close-up comparing 24-flute shafts, twin spiral volute capitals, 3-fascia architrave, and dentils against 20-flute baseless Doric shafts, *regulae* & *guttae*, 17 projecting 3D triglyphs, 16 square metopes with *phiale* medallions, mutules, and 1/9-span recessed pediments.
+
+Dedicated Per-Temple 3D Component Studies
+-----------------------------------------
+
+Open any temple below for its dedicated interactive WebGL2 studio, 4-panel 3D architectural sheet (3/4 view, orthographic front elevation, exploded 7-component breakdown, and entablature/capital detail), cross-references to *De Architectura*, and standalone per-component ``.obj`` downloads:
+
+.. collection::
+   :sort: order
+   :layout: cards
+
+Six-Temple Exact Modular & 3D Manifold Summary
+----------------------------------------------
+
+.. list-table:: Vitruvius (Books III & IV) Exact Ratios & 3D Manifold Certification (``D = 900 mm``, ``M = D / 2``)
    :header-rows: 1
-   :widths: 16 14 14 14 18 24
+   :widths: 22 10 14 10 12 22 10
 
-   * - Species
-     - Side Clear
-     - Center Clear
-     - Column Height
-     - 4 / 6-Col Front
-     - Architrave Tectonics
-   * - **Pycnostyle**
-     - ``3/2 D`` (1½)
-     - ``3/2 D`` (1½)
+   * - Temple (3D Study)
+     - Columns
+     - Clear Bay
+     - Height
+     - Front Width
+     - Watertight 3D
+     - Full OBJ
+   * - :doc:`Pycnostyle <pycnostyle/index>` (Book III.3)
+     - 6 (Ionic)
+     - ``1½ D``
      - ``10 D``
-     - ``8½ D`` / ``13½ D``
-     - Stone / Marble
-   * - **Systyle**
+     - ``13½ D``
+     - 7 parts · 16,456 tris (``0`` open)
+     - `OBJ <../_static/models/vitruvius_pycnostyle.obj>`_
+   * - :doc:`Systyle <systyle/index>` (Book III.3)
+     - 6 (Ionic)
      - ``2 D``
-     - ``2 D``
-     - ``19/2 D`` (9½)
-     - ``10 D`` / ``16 D``
-     - Stone / Marble
-   * - **Eustyle** *(Hermogenes)*
-     - ``9/4 D`` (2¼)
+     - ``9½ D``
+     - ``16 D``
+     - 7 parts · 16,564 tris (``0`` open)
+     - `OBJ <../_static/models/vitruvius_systyle.obj>`_
+   * - :doc:`Eustyle <eustyle/index>` *(Hermogenes)*
+     - 6 (Ionic)
+     - ``2¼ D`` / ``3 D``
+     - ``9½ D``
+     - ``18 D``
+     - 7 parts · 16,660 tris (``0`` open)
+     - `OBJ <../_static/models/vitruvius_eustyle.obj>`_
+   * - :doc:`Diastyle <diastyle/index>` (Book III.3)
+     - 6 (Ionic)
      - ``3 D``
-     - ``19/2 D`` (9½)
-     - ``11½ D`` / ``18 D``
-     - Stone / Marble (ideal canon)
-   * - **Diastyle**
-     - ``3 D``
-     - ``3 D``
-     - ``17/2 D`` (8½)
-     - ``13 D`` / ``21 D``
-     - Stone (architrave fracture risk)
-   * - **Araeostyle**
-     - ``7/2 D`` (> 3)
-     - ``7/2 D`` (> 3)
-     - ``8 D``
-     - ``14½ D`` / ``23½ D``
-     - Continuous timber beams
+     - ``8½ D``
+     - ``21 D``
+     - 7 parts · 16,780 tris (``0`` open)
+     - `OBJ <../_static/models/vitruvius_diastyle.obj>`_
+   * - :doc:`Araeostyle Tuscan <araeostyle/index>` (III.3 / IV.7)
+     - 4 (Tuscan)
+     - ``3½ D`` (> 3)
+     - ``7 D``
+     - ``14½ D``
+     - 7 parts · 5,036 tris (``0`` open)
+     - `OBJ <../_static/models/vitruvius_araeostyle.obj>`_
+   * - :doc:`Hexastyle Doric 42 M <doric_42m/index>` (IV.3)
+     - 6 (Doric)
+     - ``5½ M`` / ``8 M``
+     - ``14 M``
+     - ``42 M`` (``21 D``)
+     - 7 parts · 11,956 tris (``0`` open)
+     - `OBJ <../_static/models/vitruvius_doric_42m.obj>`_
 
-.. figure:: ../_static/images/vitruvius_intercolumniation.svg
+2D Exact-Rational Diagrams (Books III & IV)
+-------------------------------------------
+
+In :doc:`/de_architectura/book_03_temples_ionic/ch03_intercolumniations_columns/index` and :doc:`/de_architectura/book_04_orders_temples/ch03_doric_temples/index`, Vitruvius pairs exact intercolumniation ratios in lower column diameters ``D`` with the Book IV half-diameter Doric modular law (``M = D / 2``, triglyph ``1 M`` + square metope ``3/2 M`` = ``5/2 M`` cycle):
+
+.. figure:: /_static/images/vitruvius_intercolumniation.svg
    :alt: Vitruvius Book III Five Species of Intercolumniation
    :align: center
 
-   **Five Species of Intercolumniation** generated directly from exact rational ratios by :func:`phiarchitect.vitruvius.models.render_intercolumniation_svg`.
+   **Five Species of Intercolumniation** generated directly from exact ``fractions.Fraction`` ratios by :func:`phiarchitect.vitruvius.models.render_intercolumniation_svg`.
 
-Doric Triglyph–Metope Modular Law (Book IV, Ch. 3)
---------------------------------------------------
-
-Vision-verified from Morgan (1914) folios ``0084``–``0087`` (:doc:`/de_architectura/book_04_orders_temples/ch03_doric_temples/index`), Vitruvius resolves the classical Doric corner conflict using half-diameter module ``M = D / 2`` with one triglyph (``1 M``) + one square metope (``3/2 M × 3/2 M``) forming a ``5/2 M`` rhythmic cycle:
-
-- **Diastyle (2 intervening side / 3 intervening central triglyphs):** Side axial bay = ``15/2 M``, central axial bay = ``10 M`` → Tetrastyle = **``27 M``**, Hexastyle = **``42 M``**.
-- **Systyle Monotriglyphic (1 side / 2 central):** Side axial bay = ``5 M``, central axial bay = ``15/2 M`` → Tetrastyle = **``19½ M``**, Hexastyle = **``29½ M``**.
-
-.. figure:: ../_static/images/vitruvius_doric_temple.svg
+.. figure:: /_static/images/vitruvius_doric_temple.svg
    :alt: Vitruvius Book IV Hexastyle Doric Temple Modular Elevation
    :align: center
 
    **Hexastyle Diastyle Doric Elevation (42 M)** rendered by :func:`phiarchitect.vitruvius.models.render_doric_temple_svg`.
 
-Watertight 3D Temple Portico Solids (IngeTrazo IFC & FreeCAD)
--------------------------------------------------------------
+IngeTrazo BIM & FreeCAD ``maker`` Integration
+---------------------------------------------
 
-:mod:`phiarchitect.vitruvius.models.temple_3d` compiles any Vitruvian intercolumniation species and even column count (4, 6, or 8 columns) into a closed, oriented 2-manifold 3D temple portico mesh certified by :func:`~phiarchitect.vitruvius.models.verify_watertight` (``unpaired_edges == 0`` and ``non_manifold_edges == 0``):
+Every temple and individual architectural component compiles deterministically via :func:`~phiarchitect.vitruvius.models.build_temple_components_3d` and :func:`~phiarchitect.vitruvius.models.build_temple_portico_3d` into closed 2-manifold solids certified by ``verify_watertight(mesh) == (0, 0)``, exporting:
 
-- **3-Stepped Crepidoma / Stylobate** (``IfcSlab``)
-- **Tapered Colonnade** with Vitruvius Book III Ch. 3.12 height-dependent optical diminution (``IfcColumn``)
-- **Continuous Entablature** — architrave, frieze & cornice (``IfcBeam``)
-- **1/9-Span Triangular Pediment** per Book III Ch. 5.12 (``IfcRoof``)
+- **42 Individual Component ``.obj`` Files + 6 Full-Temple ``.obj``/``.mtl`` Assemblies** under ``docsrc/_static/models/``
+- **Native IngeTrazo 3D Project (All 6 Temples · 42 Components)**: `vitruvius_temples.igz <../_static/models/vitruvius_temples.igz>`_ (generated by ``ingetrazo_3d/build_vitruvius_ingetrazo.py``) & structured BIM/IFC descriptors (``IfcSlab``, ``IfcWall``, ``IfcColumn``, ``IfcBeam``, ``IfcRoof``)
+- **FreeCAD ``maker``** exact millimeter coordinate & group specifications under ``docsrc/studies/assets/``.
 
-Exports natively to **Wavefront ``.obj``** (:func:`~phiarchitect.vitruvius.models.export_obj`), **IngeTrazo BIM/IFC JSON** (:func:`~phiarchitect.vitruvius.models.export_ingetrazo_ifc_spec`), and **FreeCAD ``maker``** specs (:func:`~phiarchitect.vitruvius.models.export_freecad_maker_spec`).
+.. toctree::
+   :hidden:
+   :maxdepth: 1
+
+   pycnostyle/index
+   systyle/index
+   eustyle/index
+   diastyle/index
+   araeostyle/index
+   doric_42m/index

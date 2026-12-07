@@ -7,15 +7,15 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Vitruvian Proportions, Intercolumniations &amp; 3D Models — Marcus Vitruvius Pollio • PHIARCHITECT</title>
+  <title>Vitruvian Temples — 3D Component &amp; 2D Studies — Marcus Vitruvius Pollio • PHIARCHITECT</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://phiarchitect.github.io/vitruvius/studies/" />
-  <meta name="description" content="In /de_architectura/book_03_temples_ionic/ch03_intercolumniations_columns/index, Vitruvius defines five exact rational colonnade spacings in lower column diameters D, pairing wider sunlit…" />
+  <meta name="description" content="Following Digital Scriptorium content/code separation, executable exact-rational 2D geometry and 3D CAD models live outside the archival folios in src/phiarchitect/vitruvius/models/ and are…" />
   <meta property="og:site_name" content="PHIARCHITECT" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="Vitruvian Proportions, Intercolumniations &amp; 3D Models — Marcus Vitruvius Pollio • PHIARCHITECT" />
-  <meta property="og:description" content="In /de_architectura/book_03_temples_ionic/ch03_intercolumniations_columns/index, Vitruvius defines five exact rational colonnade spacings in lower column diameters D, pairing wider sunlit…" />
+  <meta property="og:title" content="Vitruvian Temples — 3D Component &amp; 2D Studies — Marcus Vitruvius Pollio • PHIARCHITECT" />
+  <meta property="og:description" content="Following Digital Scriptorium content/code separation, executable exact-rational 2D geometry and 3D CAD models live outside the archival folios in src/phiarchitect/vitruvius/models/ and are…" />
   <meta property="og:url" content="https://phiarchitect.github.io/vitruvius/studies/" />
   <meta property="og:image" content="https://phiarchitect.github.io/vitruvius/_static/logo.png" />
   <meta property="og:image:type" content="image/png" />
@@ -23,8 +23,8 @@
   <meta property="og:image:height" content="512" />
   <meta property="og:image:alt" content="Marcus Vitruvius Pollio — PHIARCHITECT" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Vitruvian Proportions, Intercolumniations &amp; 3D Models — Marcus Vitruvius Pollio • PHIARCHITECT" />
-  <meta name="twitter:description" content="In /de_architectura/book_03_temples_ionic/ch03_intercolumniations_columns/index, Vitruvius defines five exact rational colonnade spacings in lower column diameters D, pairing wider sunlit…" />
+  <meta name="twitter:title" content="Vitruvian Temples — 3D Component &amp; 2D Studies — Marcus Vitruvius Pollio • PHIARCHITECT" />
+  <meta name="twitter:description" content="Following Digital Scriptorium content/code separation, executable exact-rational 2D geometry and 3D CAD models live outside the archival folios in src/phiarchitect/vitruvius/models/ and are…" />
   <meta name="twitter:image" content="https://phiarchitect.github.io/vitruvius/_static/logo.png" />
   <meta name="twitter:image:alt" content="Marcus Vitruvius Pollio — PHIARCHITECT" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -34,6 +34,8 @@
   <link rel="stylesheet" type="text/css" href="../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=0159f5f3" />
+  <link rel="stylesheet" type="text/css" href="../_static/css/vitruvius-3d.css?v=877ac63d" />
   <link rel="stylesheet" href="../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../_static/favicon.ico" />
 </head>
@@ -97,104 +99,321 @@
           <div class="book-nav-center">
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sources/index.html" title="Sources"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="pycnostyle/index.html" title="Pycnostyle Hexastyle Portico — 3D Component Study"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content" role="main">
-        <section class="level-1" id="vitruvian-proportions-intercolumniations-3d-models">
-        <h1>Vitruvian Proportions, Intercolumniations &amp; 3D Models<a class="headerlink" href="#vitruvian-proportions-intercolumniations-3d-models" title="Link to this heading">¶</a></h1>
-        <p class="rubric">Exact Rational 2D Geometry &amp; Watertight 3D Temple Portico Models (Books I, III &amp; IV)</p>
-        <section class="level-2" id="five-species-of-intercolumniation-book-iii-ch-3">
-        <h2>Five Species of Intercolumniation (Book III, Ch. 3)<a class="headerlink" href="#five-species-of-intercolumniation-book-iii-ch-3" title="Link to this heading">¶</a></h2>
-        <p>In <a class="reference internal" href="../de_architectura/book_03_temples_ionic/ch03_intercolumniations_columns/index.html"><span class="doc">Book III, Ch. 3 — Five Species of Intercolumniation &amp; Column Diminution</span></a>, Vitruvius defines five exact rational colonnade spacings in lower column diameters <code class="docutils literal notranslate"><span class="pre">D</span></code>, pairing wider sunlit intervals with stockier shafts to counteract optical thinning. Modeled with exact <code class="xref py py-class docutils literal notranslate"><span class="pre">fractions.Fraction</span></code> arithmetic in <code class="xref py py-mod docutils literal notranslate"><span class="pre">phiarchitect.vitruvius.models.intercolumniation</span></code>:</p>
-        <table class="docutils align-default">
+        <section class="level-1" id="vitruvian-temples-3d-component-2d-studies">
+        <h1>Vitruvian Temples — 3D Component &amp; 2D Studies<a class="headerlink" href="#vitruvian-temples-3d-component-2d-studies" title="Link to this heading">¶</a></h1>
+        <p class="rubric">6 Canonical Temples · 42 Individually Watertight 3D Components · Interactive WebGL2 Explorer</p>
+        <p>Following Digital Scriptorium content/code separation, executable exact-rational 2D geometry and 3D CAD models live outside the archival folios in <code class="docutils literal notranslate"><span class="pre">src/phiarchitect/vitruvius/models/</span></code> and are explored interactively here.</p>
+        <p>All <strong>6 canonical Vitruvian temples</strong> — the five <em>Book III</em> intercolumniation species (<em>Pycnostyle, Systyle, Eustyle, Diastyle, Araeostyle Tuscan</em>) plus the <em>Book IV Ch. 3</em> <strong>Hexastyle Diastyle Doric (42 M)</strong> temple — are modeled in <strong>full component-level 3D</strong> across <strong>7 individually watertight 2-manifold architectural members</strong> (<strong>42 closed solids</strong>, 83,452 triangles): <em>Crepidoma &amp; Stylobate, Cella/Pronaos &amp; Doorway, Colonnade Shafts &amp; Bases, Sculpted Capitals, Architrave, Frieze,</em> and <em>Cornice, Tympanum &amp; Pediment</em>.</p>
+        <section class="level-2" id="interactive-3d-vitruvian-temple-plaza-webgl2">
+        <h2>Interactive 3D Vitruvian Temple Plaza (WebGL2)<a class="headerlink" href="#interactive-3d-vitruvian-temple-plaza-webgl2" title="Link to this heading">¶</a></h2>
+        <p>Orbit, pan, zoom, drag the <strong>Explode Components</strong> slider, filter any of the 6 canonical temples, switch shading modes (<em>Travertine / Parts / Clay / Wire</em>), or click any architectural member in the right panel to isolate and inspect it in 3D:</p>
+        <div class="vitruvius-3d-viewer" data-temple="all" data-scene="../_static/models/vitruvius_all_temples_webgl.json"></div></section>
+        <section class="level-2" id="d-architectural-gallery-ionic-vs-doric-comparison">
+        <h2>3D Architectural Gallery &amp; Ionic vs. Doric Comparison<a class="headerlink" href="#d-architectural-gallery-ionic-vs-doric-comparison" title="Link to this heading">¶</a></h2>
+        <figure class="align-center" id="id6">
+        <img alt="All Six Canonical Vitruvian Temples Modeled in Component 3D" src="../_images/vitruvius_six_temples_3d.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>All Six Canonical Vitruvian Temples at Equal Lower Column Diameter (D = 900 mm)</strong> rendered directly from all 42 watertight 3D component solids.</span><a class="headerlink" href="#id6" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        <figure class="align-center" id="id7">
+        <img alt="3D Close-Up Comparison of Book III Eustyle Ionic vs. Book IV Diastyle Doric" src="../_images/vitruvius_eustyle_vs_doric_3d.png" />
+        <figcaption>
+        <p><span class="caption-text"><strong>Book III Eustyle Ionic (18 D) vs. Book IV Hexastyle Doric (42 M)</strong> — direct 3D close-up comparing 24-flute shafts, twin spiral volute capitals, 3-fascia architrave, and dentils against 20-flute baseless Doric shafts, <em>regulae</em> &amp; <em>guttae</em>, 17 projecting 3D triglyphs, 16 square metopes with <em>phiale</em> medallions, mutules, and 1/9-span recessed pediments.</span><a class="headerlink" href="#id7" title="Link to this image">¶</a></p>
+        </figcaption>
+        </figure>
+        </section>
+        <section class="level-2" id="dedicated-per-temple-3d-component-studies">
+        <h2>Dedicated Per-Temple 3D Component Studies<a class="headerlink" href="#dedicated-per-temple-3d-component-studies" title="Link to this heading">¶</a></h2>
+        <p>Open any temple below for its dedicated interactive WebGL2 studio, 4-panel 3D architectural sheet (3/4 view, orthographic front elevation, exploded 7-component breakdown, and entablature/capital detail), cross-references to <em>De Architectura</em>, and standalone per-component <code class="docutils literal notranslate"><span class="pre">.obj</span></code> downloads:</p>
+            <section class="collection  ">
+        <article class="card excerpt"
+                 data-card-id="studies/pycnostyle/index"
+                 data-card-type="article"
+                 data-title="Pycnostyle Hexastyle Portico — 3D Component Study"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Pycnostyle Hexastyle Portico — 3D Component Study Book III Ch. 3 close-set Ionic colonnade (1½ D clear bays, 10 D fluted columns, 13½ D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="pycnostyle/index.html" aria-label="Pycnostyle Hexastyle Portico — 3D Component Study">
+                <img src="../_static/images/vitruvius_3d_pycnostyle.png" alt="Pycnostyle Hexastyle Portico — 3D Component Study" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="pycnostyle/index.html">Pycnostyle Hexastyle Portico — 3D Component Study</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Book III Ch. 3 close-set Ionic colonnade (1½ D clear bays, 10 D fluted columns, 13½ D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/systyle/index"
+                 data-card-type="article"
+                 data-title="Systyle Hexastyle Portico — 3D Component Study"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Systyle Hexastyle Portico — 3D Component Study Book III Ch. 3 close Ionic colonnade (2 D clear bays, 9½ D fluted columns, 16 D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="systyle/index.html" aria-label="Systyle Hexastyle Portico — 3D Component Study">
+                <img src="../_static/images/vitruvius_3d_systyle.png" alt="Systyle Hexastyle Portico — 3D Component Study" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="systyle/index.html">Systyle Hexastyle Portico — 3D Component Study</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Book III Ch. 3 close Ionic colonnade (2 D clear bays, 9½ D fluted columns, 16 D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/eustyle/index"
+                 data-card-type="article"
+                 data-title="Eustyle Hexastyle Portico (Hermogenes) — 3D Component Study"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Eustyle Hexastyle Portico (Hermogenes) — 3D Component Study Vitruvius’s supreme Book III Ch. 3 canon established by Hermogenes (2¼ D side bays, 3 D central portal bay, 18 D front, 9½ D fluted Ionic columns) in 7 watertight 3D components.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="eustyle/index.html" aria-label="Eustyle Hexastyle Portico (Hermogenes) — 3D Component Study">
+                <img src="../_static/images/vitruvius_3d_eustyle.png" alt="Eustyle Hexastyle Portico (Hermogenes) — 3D Component Study" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="eustyle/index.html">Eustyle Hexastyle Portico (Hermogenes) — 3D Component Study</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Vitruvius’s supreme Book III Ch. 3 canon established by Hermogenes (2¼ D side bays, 3 D central portal bay, 18 D front, 9½ D fluted Ionic columns) in 7 watertight 3D components.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/diastyle/index"
+                 data-card-type="article"
+                 data-title="Diastyle Hexastyle Portico — 3D Component Study"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Diastyle Hexastyle Portico — 3D Component Study Book III Ch. 3 wide Ionic colonnade (3 D clear bays, stockier 8½ D shafts, 21 D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="diastyle/index.html" aria-label="Diastyle Hexastyle Portico — 3D Component Study">
+                <img src="../_static/images/vitruvius_3d_diastyle.png" alt="Diastyle Hexastyle Portico — 3D Component Study" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="diastyle/index.html">Diastyle Hexastyle Portico — 3D Component Study</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Book III Ch. 3 wide Ionic colonnade (3 D clear bays, stockier 8½ D shafts, 21 D front) modeled in 7 individually watertight 3D components with live WebGL2 explorer and OBJ downloads.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/araeostyle/index"
+                 data-card-type="article"
+                 data-title="Araeostyle Tuscan Timber-Beam Portico — 3D Component Study"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Araeostyle Tuscan Timber-Beam Portico — 3D Component Study Book III Ch. 3 &amp; Book IV Ch. 7 broad Etrusco-Italic tetrastyle temple (3½ D wide bays, continuous timber architrave beams, smooth 7 D Tuscan columns, deep overhanging eaves) in 7 watertight 3D components.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="araeostyle/index.html" aria-label="Araeostyle Tuscan Timber-Beam Portico — 3D Component Study">
+                <img src="../_static/images/vitruvius_3d_araeostyle.png" alt="Araeostyle Tuscan Timber-Beam Portico — 3D Component Study" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="araeostyle/index.html">Araeostyle Tuscan Timber-Beam Portico — 3D Component Study</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Book III Ch. 3 & Book IV Ch. 7 broad Etrusco-Italic tetrastyle temple (3½ D wide bays, continuous timber architrave beams, smooth 7 D Tuscan columns, deep overhanging eaves) in 7 watertight 3D components.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/doric_42m/index"
+                 data-card-type="article"
+                 data-title="Hexastyle Diastyle Doric Temple (42 M) — 3D Component Study"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Hexastyle Diastyle Doric Temple (42 M) — 3D Component Study Book IV Ch. 3 exact 42-module Hexastyle Doric temple (20-flute baseless shafts, regulae &amp; guttae, 17 projecting 3D triglyphs, 16 square metopes with phiale medallions, mutules, and 1/9 pediment) in 7 watertight 3D components.">
+          <div class="content card-inner">
+            <figure class="card-media">
+              <a href="doric_42m/index.html" aria-label="Hexastyle Diastyle Doric Temple (42 M) — 3D Component Study">
+                <img src="../_static/images/vitruvius_3d_doric_42m.png" alt="Hexastyle Diastyle Doric Temple (42 M) — 3D Component Study" loading="lazy" decoding="async" />
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="doric_42m/index.html">Hexastyle Diastyle Doric Temple (42 M) — 3D Component Study</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Book IV Ch. 3 exact 42-module Hexastyle Doric temple (20-flute baseless shafts, regulae & guttae, 17 projecting 3D triglyphs, 16 square metopes with phiale medallions, mutules, and 1/9 pediment) in 7 watertight 3D components.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+            </section></section>
+        <section class="level-2" id="six-temple-exact-modular-3d-manifold-summary">
+        <h2>Six-Temple Exact Modular &amp; 3D Manifold Summary<a class="headerlink" href="#six-temple-exact-modular-3d-manifold-summary" title="Link to this heading">¶</a></h2>
+        <table class="docutils align-default" id="id8">
+        <caption><span class="caption-text">Vitruvius (Books III &amp; IV) Exact Ratios &amp; 3D Manifold Certification (<code class="docutils literal notranslate"><span class="pre">D</span> <span class="pre">=</span> <span class="pre">900</span> <span class="pre">mm</span></code>, <code class="docutils literal notranslate"><span class="pre">M</span> <span class="pre">=</span> <span class="pre">D</span> <span class="pre">/</span> <span class="pre">2</span></code>)</span><a class="headerlink" href="#id8" title="Link to this table">¶</a></caption>
         <colgroup>
-        <col style="width: 16.0%" />
+        <col style="width: 22.0%" />
+        <col style="width: 10.0%" />
         <col style="width: 14.0%" />
-        <col style="width: 14.0%" />
-        <col style="width: 14.0%" />
-        <col style="width: 18.0%" />
-        <col style="width: 24.0%" />
+        <col style="width: 10.0%" />
+        <col style="width: 12.0%" />
+        <col style="width: 22.0%" />
+        <col style="width: 10.0%" />
         </colgroup>
         <thead>
-        <tr class="row-odd"><th class="head"><p>Species</p></th>
-        <th class="head"><p>Side Clear</p></th>
-        <th class="head"><p>Center Clear</p></th>
-        <th class="head"><p>Column Height</p></th>
-        <th class="head"><p>4 / 6-Col Front</p></th>
-        <th class="head"><p>Architrave Tectonics</p></th>
+        <tr class="row-odd"><th class="head"><p>Temple (3D Study)</p></th>
+        <th class="head"><p>Columns</p></th>
+        <th class="head"><p>Clear Bay</p></th>
+        <th class="head"><p>Height</p></th>
+        <th class="head"><p>Front Width</p></th>
+        <th class="head"><p>Watertight 3D</p></th>
+        <th class="head"><p>Full OBJ</p></th>
         </tr>
         </thead>
         <tbody>
-        <tr class="row-even"><td><p><strong>Pycnostyle</strong></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">3/2</span> <span class="pre">D</span></code> (1½)</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">3/2</span> <span class="pre">D</span></code> (1½)</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="pycnostyle/index.html"><span class="doc">Pycnostyle</span></a> (Book III.3)</p></td>
+        <td><p>6 (Ionic)</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">1½</span> <span class="pre">D</span></code></p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">10</span> <span class="pre">D</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">8½</span> <span class="pre">D</span></code> / <code class="docutils literal notranslate"><span class="pre">13½</span> <span class="pre">D</span></code></p></td>
-        <td><p>Stone / Marble</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">13½</span> <span class="pre">D</span></code></p></td>
+        <td><p>7 parts · 16,456 tris (<code class="docutils literal notranslate"><span class="pre">0</span></code> open)</p></td>
+        <td><p><a class="reference external" href="../_static/models/vitruvius_pycnostyle.obj">OBJ</a></p></td>
         </tr>
-        <tr class="row-odd"><td><p><strong>Systyle</strong></p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="systyle/index.html"><span class="doc">Systyle</span></a> (Book III.3)</p></td>
+        <td><p>6 (Ionic)</p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">D</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">D</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">19/2</span> <span class="pre">D</span></code> (9½)</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">10</span> <span class="pre">D</span></code> / <code class="docutils literal notranslate"><span class="pre">16</span> <span class="pre">D</span></code></p></td>
-        <td><p>Stone / Marble</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">9½</span> <span class="pre">D</span></code></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">16</span> <span class="pre">D</span></code></p></td>
+        <td><p>7 parts · 16,564 tris (<code class="docutils literal notranslate"><span class="pre">0</span></code> open)</p></td>
+        <td><p><a class="reference external" href="../_static/models/vitruvius_systyle.obj">OBJ</a></p></td>
         </tr>
-        <tr class="row-even"><td><p><strong>Eustyle</strong> <em>(Hermogenes)</em></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">9/4</span> <span class="pre">D</span></code> (2¼)</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">3</span> <span class="pre">D</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">19/2</span> <span class="pre">D</span></code> (9½)</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">11½</span> <span class="pre">D</span></code> / <code class="docutils literal notranslate"><span class="pre">18</span> <span class="pre">D</span></code></p></td>
-        <td><p>Stone / Marble (ideal canon)</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="eustyle/index.html"><span class="doc">Eustyle</span></a> <em>(Hermogenes)</em></p></td>
+        <td><p>6 (Ionic)</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">2¼</span> <span class="pre">D</span></code> / <code class="docutils literal notranslate"><span class="pre">3</span> <span class="pre">D</span></code></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">9½</span> <span class="pre">D</span></code></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">18</span> <span class="pre">D</span></code></p></td>
+        <td><p>7 parts · 16,660 tris (<code class="docutils literal notranslate"><span class="pre">0</span></code> open)</p></td>
+        <td><p><a class="reference external" href="../_static/models/vitruvius_eustyle.obj">OBJ</a></p></td>
         </tr>
-        <tr class="row-odd"><td><p><strong>Diastyle</strong></p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="diastyle/index.html"><span class="doc">Diastyle</span></a> (Book III.3)</p></td>
+        <td><p>6 (Ionic)</p></td>
         <td><p><code class="docutils literal notranslate"><span class="pre">3</span> <span class="pre">D</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">3</span> <span class="pre">D</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">17/2</span> <span class="pre">D</span></code> (8½)</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">13</span> <span class="pre">D</span></code> / <code class="docutils literal notranslate"><span class="pre">21</span> <span class="pre">D</span></code></p></td>
-        <td><p>Stone (architrave fracture risk)</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">8½</span> <span class="pre">D</span></code></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">21</span> <span class="pre">D</span></code></p></td>
+        <td><p>7 parts · 16,780 tris (<code class="docutils literal notranslate"><span class="pre">0</span></code> open)</p></td>
+        <td><p><a class="reference external" href="../_static/models/vitruvius_diastyle.obj">OBJ</a></p></td>
         </tr>
-        <tr class="row-even"><td><p><strong>Araeostyle</strong></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">7/2</span> <span class="pre">D</span></code> (&gt; 3)</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">7/2</span> <span class="pre">D</span></code> (&gt; 3)</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">8</span> <span class="pre">D</span></code></p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">14½</span> <span class="pre">D</span></code> / <code class="docutils literal notranslate"><span class="pre">23½</span> <span class="pre">D</span></code></p></td>
-        <td><p>Continuous timber beams</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="araeostyle/index.html"><span class="doc">Araeostyle Tuscan</span></a> (III.3 / IV.7)</p></td>
+        <td><p>4 (Tuscan)</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">3½</span> <span class="pre">D</span></code> (&gt; 3)</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">7</span> <span class="pre">D</span></code></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">14½</span> <span class="pre">D</span></code></p></td>
+        <td><p>7 parts · 5,036 tris (<code class="docutils literal notranslate"><span class="pre">0</span></code> open)</p></td>
+        <td><p><a class="reference external" href="../_static/models/vitruvius_araeostyle.obj">OBJ</a></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="doric_42m/index.html"><span class="doc">Hexastyle Doric 42 M</span></a> (IV.3)</p></td>
+        <td><p>6 (Doric)</p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">5½</span> <span class="pre">M</span></code> / <code class="docutils literal notranslate"><span class="pre">8</span> <span class="pre">M</span></code></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">14</span> <span class="pre">M</span></code></p></td>
+        <td><p><code class="docutils literal notranslate"><span class="pre">42</span> <span class="pre">M</span></code> (<code class="docutils literal notranslate"><span class="pre">21</span> <span class="pre">D</span></code>)</p></td>
+        <td><p>7 parts · 11,956 tris (<code class="docutils literal notranslate"><span class="pre">0</span></code> open)</p></td>
+        <td><p><a class="reference external" href="../_static/models/vitruvius_doric_42m.obj">OBJ</a></p></td>
         </tr>
         </tbody>
         </table>
-        <figure class="align-center" id="id1">
+        </section>
+        <section class="level-2" id="d-exact-rational-diagrams-books-iii-iv">
+        <h2>2D Exact-Rational Diagrams (Books III &amp; IV)<a class="headerlink" href="#d-exact-rational-diagrams-books-iii-iv" title="Link to this heading">¶</a></h2>
+        <p>In <a class="reference internal" href="../de_architectura/book_03_temples_ionic/ch03_intercolumniations_columns/index.html"><span class="doc">Book III, Ch. 3 — Five Species of Intercolumniation &amp; Column Diminution</span></a> and <a class="reference internal" href="../de_architectura/book_04_orders_temples/ch03_doric_temples/index.html"><span class="doc">Book IV, Ch. 3 — Proportions of Doric Temples &amp; Triglyph-Metope Module</span></a>, Vitruvius pairs exact intercolumniation ratios in lower column diameters <code class="docutils literal notranslate"><span class="pre">D</span></code> with the Book IV half-diameter Doric modular law (<code class="docutils literal notranslate"><span class="pre">M</span> <span class="pre">=</span> <span class="pre">D</span> <span class="pre">/</span> <span class="pre">2</span></code>, triglyph <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">M</span></code> + square metope <code class="docutils literal notranslate"><span class="pre">3/2</span> <span class="pre">M</span></code> = <code class="docutils literal notranslate"><span class="pre">5/2</span> <span class="pre">M</span></code> cycle):</p>
+        <figure class="align-center" id="id9">
         <img alt="Vitruvius Book III Five Species of Intercolumniation" src="../_images/vitruvius_intercolumniation.svg" />
         <figcaption>
-        <p><span class="caption-text"><strong>Five Species of Intercolumniation</strong> generated directly from exact rational ratios by <code class="xref py py-func docutils literal notranslate"><span class="pre">phiarchitect.vitruvius.models.render_intercolumniation_svg()</span></code>.</span><a class="headerlink" href="#id1" title="Link to this image">¶</a></p>
+        <p><span class="caption-text"><strong>Five Species of Intercolumniation</strong> generated directly from exact <code class="docutils literal notranslate"><span class="pre">fractions.Fraction</span></code> ratios by <code class="xref py py-func docutils literal notranslate"><span class="pre">phiarchitect.vitruvius.models.render_intercolumniation_svg()</span></code>.</span><a class="headerlink" href="#id9" title="Link to this image">¶</a></p>
         </figcaption>
         </figure>
-        </section>
-        <section class="level-2" id="doric-triglyphmetope-modular-law-book-iv-ch-3">
-        <h2>Doric Triglyph–Metope Modular Law (Book IV, Ch. 3)<a class="headerlink" href="#doric-triglyphmetope-modular-law-book-iv-ch-3" title="Link to this heading">¶</a></h2>
-        <p>Vision-verified from Morgan (1914) folios <code class="docutils literal notranslate"><span class="pre">0084</span></code>–<code class="docutils literal notranslate"><span class="pre">0087</span></code> (<a class="reference internal" href="../de_architectura/book_04_orders_temples/ch03_doric_temples/index.html"><span class="doc">Book IV, Ch. 3 — Proportions of Doric Temples &amp; Triglyph-Metope Module</span></a>), Vitruvius resolves the classical Doric corner conflict using half-diameter module <code class="docutils literal notranslate"><span class="pre">M</span> <span class="pre">=</span> <span class="pre">D</span> <span class="pre">/</span> <span class="pre">2</span></code> with one triglyph (<code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">M</span></code>) + one square metope (<code class="docutils literal notranslate"><span class="pre">3/2</span> <span class="pre">M</span> <span class="pre">×</span> <span class="pre">3/2</span> <span class="pre">M</span></code>) forming a <code class="docutils literal notranslate"><span class="pre">5/2</span> <span class="pre">M</span></code> rhythmic cycle:</p>
-        <ul class="simple">
-        <li><p><strong>Diastyle (2 intervening side / 3 intervening central triglyphs):</strong> Side axial bay = <code class="docutils literal notranslate"><span class="pre">15/2</span> <span class="pre">M</span></code>, central axial bay = <code class="docutils literal notranslate"><span class="pre">10</span> <span class="pre">M</span></code> → Tetrastyle = <strong>``27 M``</strong>, Hexastyle = <strong>``42 M``</strong>.</p></li>
-        <li><p><strong>Systyle Monotriglyphic (1 side / 2 central):</strong> Side axial bay = <code class="docutils literal notranslate"><span class="pre">5</span> <span class="pre">M</span></code>, central axial bay = <code class="docutils literal notranslate"><span class="pre">15/2</span> <span class="pre">M</span></code> → Tetrastyle = <strong>``19½ M``</strong>, Hexastyle = <strong>``29½ M``</strong>.</p></li>
-        </ul>
-        <figure class="align-center" id="id2">
+        <figure class="align-center" id="id10">
         <img alt="Vitruvius Book IV Hexastyle Doric Temple Modular Elevation" src="../_images/vitruvius_doric_temple.svg" />
         <figcaption>
-        <p><span class="caption-text"><strong>Hexastyle Diastyle Doric Elevation (42 M)</strong> rendered by <code class="xref py py-func docutils literal notranslate"><span class="pre">phiarchitect.vitruvius.models.render_doric_temple_svg()</span></code>.</span><a class="headerlink" href="#id2" title="Link to this image">¶</a></p>
+        <p><span class="caption-text"><strong>Hexastyle Diastyle Doric Elevation (42 M)</strong> rendered by <code class="xref py py-func docutils literal notranslate"><span class="pre">phiarchitect.vitruvius.models.render_doric_temple_svg()</span></code>.</span><a class="headerlink" href="#id10" title="Link to this image">¶</a></p>
         </figcaption>
         </figure>
         </section>
-        <section class="level-2" id="watertight-3d-temple-portico-solids-ingetrazo-ifc-freecad">
-        <h2>Watertight 3D Temple Portico Solids (IngeTrazo IFC &amp; FreeCAD)<a class="headerlink" href="#watertight-3d-temple-portico-solids-ingetrazo-ifc-freecad" title="Link to this heading">¶</a></h2>
-        <p><code class="xref py py-mod docutils literal notranslate"><span class="pre">phiarchitect.vitruvius.models.temple_3d</span></code> compiles any Vitruvian intercolumniation species and even column count (4, 6, or 8 columns) into a closed, oriented 2-manifold 3D temple portico mesh certified by <code class="xref py py-func docutils literal notranslate"><span class="pre">verify_watertight()</span></code> (<code class="docutils literal notranslate"><span class="pre">unpaired_edges</span> <span class="pre">==</span> <span class="pre">0</span></code> and <code class="docutils literal notranslate"><span class="pre">non_manifold_edges</span> <span class="pre">==</span> <span class="pre">0</span></code>):</p>
+        <section class="level-2" id="ingetrazo-bim-freecad-maker-integration">
+        <h2>IngeTrazo BIM &amp; FreeCAD <code class="docutils literal notranslate"><span class="pre">maker</span></code> Integration<a class="headerlink" href="#ingetrazo-bim-freecad-maker-integration" title="Link to this heading">¶</a></h2>
+        <p>Every temple and individual architectural component compiles deterministically via <code class="xref py py-func docutils literal notranslate"><span class="pre">build_temple_components_3d()</span></code> and <code class="xref py py-func docutils literal notranslate"><span class="pre">build_temple_portico_3d()</span></code> into closed 2-manifold solids certified by <code class="docutils literal notranslate"><span class="pre">verify_watertight(mesh)</span> <span class="pre">==</span> <span class="pre">(0,</span> <span class="pre">0)</span></code>, exporting:</p>
         <ul class="simple">
-        <li><p><strong>3-Stepped Crepidoma / Stylobate</strong> (<code class="docutils literal notranslate"><span class="pre">IfcSlab</span></code>)</p></li>
-        <li><p><strong>Tapered Colonnade</strong> with Vitruvius Book III Ch. 3.12 height-dependent optical diminution (<code class="docutils literal notranslate"><span class="pre">IfcColumn</span></code>)</p></li>
-        <li><p><strong>Continuous Entablature</strong> — architrave, frieze &amp; cornice (<code class="docutils literal notranslate"><span class="pre">IfcBeam</span></code>)</p></li>
-        <li><p><strong>1/9-Span Triangular Pediment</strong> per Book III Ch. 5.12 (<code class="docutils literal notranslate"><span class="pre">IfcRoof</span></code>)</p></li>
+        <li><p><strong>42 Individual Component ``.obj`` Files + 6 Full-Temple ``.obj``/``.mtl`` Assemblies</strong> under <code class="docutils literal notranslate"><span class="pre">docsrc/_static/models/</span></code></p></li>
+        <li><p><strong>Native IngeTrazo 3D Project (All 6 Temples · 42 Components)</strong>: <a class="reference external" href="../_static/models/vitruvius_temples.igz">vitruvius_temples.igz</a> (generated by <code class="docutils literal notranslate"><span class="pre">ingetrazo_3d/build_vitruvius_ingetrazo.py</span></code>) &amp; structured BIM/IFC descriptors (<code class="docutils literal notranslate"><span class="pre">IfcSlab</span></code>, <code class="docutils literal notranslate"><span class="pre">IfcWall</span></code>, <code class="docutils literal notranslate"><span class="pre">IfcColumn</span></code>, <code class="docutils literal notranslate"><span class="pre">IfcBeam</span></code>, <code class="docutils literal notranslate"><span class="pre">IfcRoof</span></code>)</p></li>
+        <li><p><strong>FreeCAD ``maker``</strong> exact millimeter coordinate &amp; group specifications under <code class="docutils literal notranslate"><span class="pre">docsrc/studies/assets/</span></code>.</p></li>
         </ul>
-        <p>Exports natively to <strong>Wavefront ``.obj``</strong> (<code class="xref py py-func docutils literal notranslate"><span class="pre">export_obj()</span></code>), <strong>IngeTrazo BIM/IFC JSON</strong> (<code class="xref py py-func docutils literal notranslate"><span class="pre">export_ingetrazo_ifc_spec()</span></code>), and <strong>FreeCAD ``maker``</strong> specs (<code class="xref py py-func docutils literal notranslate"><span class="pre">export_freecad_maker_spec()</span></code>).</p>
+        <div class="toctree-wrapper compound">
+        </div>
         </section>
         </section>
 
@@ -209,7 +428,7 @@
             <a class="book-toc-link" href="../index.html">Marcus Vitruvius Pollio</a>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sources/index.html" title="Sources"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="pycnostyle/index.html" title="Pycnostyle Hexastyle Portico — 3D Component Study"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
@@ -284,7 +503,7 @@
 
   <script src="../_static/jquery.js?v=5d32c60e"></script>
   <script src="../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../_static/js/collection_controls.js?v=aec22690"></script>
@@ -293,6 +512,7 @@
   <script src="../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../_static/js/vitruvius-3d-viewer.js?v=f14ed6c3"></script>
   <script src="../_static/js/search_highlight.js"></script>
 
 </body>

@@ -28,9 +28,11 @@ Attributes
 
    src.phiarchitect.vitruvius.BOOK_DOCSRC
    src.phiarchitect.vitruvius.EDITION_SLUG
+   src.phiarchitect.vitruvius.COMPONENT_ORDER
    src.phiarchitect.vitruvius.DORIC_TEMPLE_SPECS
    src.phiarchitect.vitruvius.EIGHT_WINDS
    src.phiarchitect.vitruvius.INTERCOLUMNIATION_SPECS
+   src.phiarchitect.vitruvius.TEMPLE_CATALOG
    src.phiarchitect.vitruvius.__version__
 
 
@@ -41,7 +43,9 @@ Classes
 
    src.phiarchitect.vitruvius.DoricTempleSpec
    src.phiarchitect.vitruvius.IntercolumniationSpec
+   src.phiarchitect.vitruvius.TempleComponentMesh3D
    src.phiarchitect.vitruvius.TemplePorticoMesh3D
+   src.phiarchitect.vitruvius.TempleStudySpec
    src.phiarchitect.vitruvius.WindSector
 
 
@@ -51,14 +55,23 @@ Functions
 .. autoapisummary::
 
    src.phiarchitect.vitruvius.assemble_edition
+   src.phiarchitect.vitruvius.build_temple_components_3d
    src.phiarchitect.vitruvius.build_temple_portico_3d
    src.phiarchitect.vitruvius.column_upper_diameter_ratio
    src.phiarchitect.vitruvius.eustyle_front_width_diameters
+   src.phiarchitect.vitruvius.export_all_temples_webgl_scene
+   src.phiarchitect.vitruvius.export_component_obj
    src.phiarchitect.vitruvius.export_freecad_maker_spec
    src.phiarchitect.vitruvius.export_ingetrazo_ifc_spec
+   src.phiarchitect.vitruvius.export_mtl
    src.phiarchitect.vitruvius.export_obj
+   src.phiarchitect.vitruvius.export_webgl_scene_json
+   src.phiarchitect.vitruvius.render_all_3d_studio_plates
    src.phiarchitect.vitruvius.render_doric_temple_svg
+   src.phiarchitect.vitruvius.render_eustyle_vs_doric_3d_png
    src.phiarchitect.vitruvius.render_intercolumniation_svg
+   src.phiarchitect.vitruvius.render_six_temples_3d_png
+   src.phiarchitect.vitruvius.render_temple_triptych_png
    src.phiarchitect.vitruvius.verify_watertight
 
 
@@ -84,6 +97,11 @@ Package Contents
    :returns: Structured assembly and audit report dictionary.
 
 
+.. py:data:: COMPONENT_ORDER
+   :type:  tuple[str, ...]
+   :value: ('crepidoma', 'cella_pronaos', 'colonnade_shafts', 'colonnade_capitals', 'architrave', 'frieze',...
+
+
 .. py:data:: DORIC_TEMPLE_SPECS
    :type:  dict[str, DoricTempleSpec]
 
@@ -92,6 +110,9 @@ Package Contents
 
 .. py:data:: INTERCOLUMNIATION_SPECS
    :type:  dict[str, IntercolumniationSpec]
+
+.. py:data:: TEMPLE_CATALOG
+   :type:  dict[str, TempleStudySpec]
 
 .. py:class:: DoricTempleSpec
 
@@ -242,9 +263,50 @@ Package Contents
 
 
 
+.. py:class:: TempleComponentMesh3D
+
+   Single closed 2-manifold 3D component inside a Vitruvian temple portico.
+
+
+   .. py:attribute:: temple_slug
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: latin_name
+      :type:  str
+
+
+   .. py:attribute:: ifc_class
+      :type:  str
+
+
+   .. py:attribute:: book_ref
+      :type:  str
+
+
+   .. py:attribute:: color_rgb
+      :type:  tuple[float, float, float]
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[src.phiarchitect.vitruvius.models.mesh_primitives.Vec3, ...]
+
+
+   .. py:attribute:: faces
+      :type:  tuple[src.phiarchitect.vitruvius.models.mesh_primitives.Tri, ...]
+
+
 .. py:class:: TemplePorticoMesh3D
 
-   Closed 2-manifold 3D mesh of a complete Vitruvian temple portico.
+   Closed 2-manifold 3D mesh of a complete 7-component Vitruvian temple portico (meters).
 
 
    .. py:attribute:: species
@@ -260,11 +322,11 @@ Package Contents
 
 
    .. py:attribute:: vertices
-      :type:  tuple[tuple[float, float, float], ...]
+      :type:  tuple[src.phiarchitect.vitruvius.models.mesh_primitives.Vec3, ...]
 
 
    .. py:attribute:: faces
-      :type:  tuple[tuple[int, int, int], ...]
+      :type:  tuple[src.phiarchitect.vitruvius.models.mesh_primitives.Tri, ...]
 
 
    .. py:attribute:: part_groups
@@ -281,6 +343,57 @@ Package Contents
 
    .. py:attribute:: column_height_mm
       :type:  float
+
+
+   .. py:attribute:: components
+      :type:  tuple[TempleComponentMesh3D, ...]
+      :value: ()
+
+
+
+.. py:class:: TempleStudySpec
+
+   Canonical Vitruvian temple portico study metadata (Books III & IV).
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: latin_subtitle
+      :type:  str
+
+
+   .. py:attribute:: order_style
+      :type:  str
+
+
+   .. py:attribute:: columns
+      :type:  int
+
+
+   .. py:attribute:: book_ref
+      :type:  str
+
+
+   .. py:attribute:: clear_bay_label
+      :type:  str
+
+
+   .. py:attribute:: front_width_label
+      :type:  str
+
+
+   .. py:attribute:: column_height_label
+      :type:  str
+
+
+   .. py:attribute:: description
+      :type:  str
 
 
 .. py:class:: WindSector
@@ -304,21 +417,29 @@ Package Contents
       :type:  float
 
 
-.. py:function:: build_temple_portico_3d(species: str = 'eustyle', *, columns: int = 6, column_diameter_mm: fractions.Fraction = Fraction(900), segments: int = 20) -> TemplePorticoMesh3D
+.. py:function:: build_temple_components_3d(species: str = 'eustyle', *, columns: int | None = None, column_diameter_mm: fractions.Fraction = Fraction(900)) -> tuple[TempleComponentMesh3D, ...]
 
-   Construct a watertight 3D Vitruvian temple portico from exact Book III rules.
+   Build all 7 distinct watertight 3D components for a Vitruvian temple portico.
 
-   Generates a 3-stepped crepidoma/stylobate, ``columns`` tapered columns spaced per
-   :data:`INTERCOLUMNIATION_SPECS` (preserving the Eustyle ``3 D`` central bay), continuous
-   entablature (architrave + frieze + cornice), and a 1/9-pitch triangular pediment.
+   :param species: Study key in :data:`TEMPLE_CATALOG` (``"pycnostyle"``, ``"systyle"``,
+                   ``"eustyle"``, ``"diastyle"``, ``"araeostyle"``, or ``"doric_42m"``).
+   :param columns: Even facade column count (defaults to the canonical count in
+                   :data:`TEMPLE_CATALOG`; ignored for ``"doric_42m"`` which is strictly 6).
+   :param column_diameter_mm: Lower column diameter ``D`` in millimeters (default ``900 mm``).
 
-   :param species: Intercolumniation slug (``"pycnostyle"``, ``"systyle"``, ``"eustyle"``,
-                   ``"diastyle"``, or ``"araeostyle"``).
-   :param columns: Even number of facade columns (4, 6, or 8).
-   :param column_diameter_mm: Lower column diameter in millimeters (default ``900 mm``).
-   :param segments: Radial tessellation segments per column.
+   :returns: Ordered tuple of 7 closed 2-manifold :class:`TempleComponentMesh3D` solids.
 
-   :returns: Watertight :class:`TemplePorticoMesh3D` mesh with ``verify_watertight(mesh) == (0, 0)``.
+
+.. py:function:: build_temple_portico_3d(species: str = 'eustyle', *, columns: int | None = None, column_diameter_mm: fractions.Fraction = Fraction(900), segments: int = 20) -> TemplePorticoMesh3D
+
+   Assemble all 7 watertight Vitruvian temple components into one :class:`TemplePorticoMesh3D`.
+
+   :param species: Temple slug in :data:`TEMPLE_CATALOG`.
+   :param columns: Even facade column count (defaults to canonical count in :data:`TEMPLE_CATALOG`).
+   :param column_diameter_mm: Lower column diameter ``D`` in millimeters.
+   :param segments: Kept for backward-compatible signature.
+
+   :returns: Watertight :class:`TemplePorticoMesh3D` certified with ``verify_watertight == (0, 0)``.
 
 
 .. py:function:: column_upper_diameter_ratio(height_ft: fractions.Fraction | int | float) -> fractions.Fraction
@@ -345,19 +466,44 @@ Package Contents
    :returns: Exact total front width in lower column diameters.
 
 
+.. py:function:: export_all_temples_webgl_scene(*, column_diameter_mm: fractions.Fraction = Fraction(900)) -> dict[str, Any]
+
+   Export a combined WebGL2 JSON scene arranging all 6 canonical temples in a 3×2 plaza.
+
+
+.. py:function:: export_component_obj(comp: TempleComponentMesh3D) -> str
+
+   Serialize one :class:`TempleComponentMesh3D` to standalone Wavefront ``.obj`` text.
+
+
 .. py:function:: export_freecad_maker_spec(mesh: TemplePorticoMesh3D) -> dict[str, Any]
 
-   Export a parametric FreeCAD / ``phi-WORKS/maker`` fabrication profile specification.
+   Export a parametric FreeCAD / ``phi-WORKS/maker`` specification for the temple portico.
 
 
 .. py:function:: export_ingetrazo_ifc_spec(mesh: TemplePorticoMesh3D) -> dict[str, Any]
 
-   Export a structured IngeTrazo BIM/IFC scene descriptor for the temple portico.
+   Export a structured IngeTrazo BIM/IFC descriptor covering all 7 temple components.
+
+
+.. py:function:: export_mtl(temple_slug: str = 'eustyle') -> str
+
+   Generate a Wavefront ``.mtl`` material library for all 7 Vitruvian temple components.
 
 
 .. py:function:: export_obj(mesh: TemplePorticoMesh3D) -> str
 
-   Serialize a :class:`TemplePorticoMesh3D` to clean Wavefront ``.obj`` text.
+   Serialize a complete 7-component :class:`TemplePorticoMesh3D` to Wavefront ``.obj``.
+
+
+.. py:function:: export_webgl_scene_json(species: str = 'eustyle', *, column_diameter_mm: fractions.Fraction = Fraction(900)) -> dict[str, Any]
+
+   Export a zero-dependency WebGL2 JSON bundle for all 7 components of one Vitruvian temple.
+
+
+.. py:function:: render_all_3d_studio_plates(img_dir: pathlib.Path, column_diameter_mm: fractions.Fraction = Fraction(900)) -> list[pathlib.Path]
+
+   Render all 8 studio 3D PNG plates (6-temple gallery, Ionic vs. Doric, and 6 sheets).
 
 
 .. py:function:: render_doric_temple_svg(spec_key: str = 'hexastyle_diastyle', width: int = 960, height: int = 480) -> str
@@ -375,6 +521,11 @@ Package Contents
    :returns: Valid static XML SVG string with zero ``<script>`` tags.
 
 
+.. py:function:: render_eustyle_vs_doric_3d_png(out_path: pathlib.Path, column_diameter_mm: fractions.Fraction = Fraction(900)) -> pathlib.Path
+
+   Render side-by-side 3D architectural close-ups of Eustyle Ionic (18 D) vs. Doric (42 M).
+
+
 .. py:function:: render_intercolumniation_svg(width: int = 960, height: int = 470) -> str
 
    Render a 5-layer dark-mode ``.euclid-graphic`` SVG of Vitruvius's Five Intercolumniations.
@@ -388,16 +539,22 @@ Package Contents
    :returns: Valid static XML SVG string with zero ``<script>`` tags.
 
 
-.. py:function:: verify_watertight(mesh: TemplePorticoMesh3D) -> tuple[int, int]
+.. py:function:: render_six_temples_3d_png(out_path: pathlib.Path, column_diameter_mm: fractions.Fraction = Fraction(900)) -> pathlib.Path
 
-   Verify exact 2-manifold watertightness by counting directed half-edges.
+   Render a 3×2 architectural showcase plate of all 6 canonical Vitruvian temples in 3D.
 
-   :param mesh: Built :class:`TemplePorticoMesh3D` solid.
 
-   :returns: ``(unpaired_edges, non_manifold_edges)`` — ``(0, 0)`` certifies strict watertightness.
+.. py:function:: render_temple_triptych_png(temple_slug: str, out_path: pathlib.Path, column_diameter_mm: fractions.Fraction = Fraction(900)) -> pathlib.Path
+
+   Render a 4-panel 3D study plate: Assembled, Elevation, Exploded 7-Part, and Detail.
+
+
+.. py:function:: verify_watertight(mesh: TemplePorticoMesh3D | TempleComponentMesh3D) -> tuple[int, int]
+
+   Verify strict 2-manifold watertightness (``(0, 0)`` certifies zero open edges).
 
 
 .. py:data:: __version__
-   :value: '0.1.0'
+   :value: '0.2.0'
 
 

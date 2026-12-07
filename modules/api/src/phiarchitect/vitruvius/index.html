@@ -34,6 +34,8 @@
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/custom.css?v=0159f5f3" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/vitruvius-3d.css?v=877ac63d" />
   <link rel="stylesheet" href="../../../../../_static/css/print.css" type="text/css" media="print" />
   <link rel="icon" href="../../../../../_static/favicon.ico" />
 </head>
@@ -118,13 +120,19 @@
         <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.EDITION_SLUG" title="src.phiarchitect.vitruvius.EDITION_SLUG"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EDITION_SLUG</span></code></a></p></td>
         <td><p></p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.DORIC_TEMPLE_SPECS" title="src.phiarchitect.vitruvius.DORIC_TEMPLE_SPECS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">DORIC_TEMPLE_SPECS</span></code></a></p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.COMPONENT_ORDER" title="src.phiarchitect.vitruvius.COMPONENT_ORDER"><code class="xref py py-obj docutils literal notranslate"><span class="pre">COMPONENT_ORDER</span></code></a></p></td>
         <td><p></p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.EIGHT_WINDS" title="src.phiarchitect.vitruvius.EIGHT_WINDS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EIGHT_WINDS</span></code></a></p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.DORIC_TEMPLE_SPECS" title="src.phiarchitect.vitruvius.DORIC_TEMPLE_SPECS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">DORIC_TEMPLE_SPECS</span></code></a></p></td>
         <td><p></p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.INTERCOLUMNIATION_SPECS" title="src.phiarchitect.vitruvius.INTERCOLUMNIATION_SPECS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">INTERCOLUMNIATION_SPECS</span></code></a></p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.EIGHT_WINDS" title="src.phiarchitect.vitruvius.EIGHT_WINDS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EIGHT_WINDS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.INTERCOLUMNIATION_SPECS" title="src.phiarchitect.vitruvius.INTERCOLUMNIATION_SPECS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">INTERCOLUMNIATION_SPECS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.TEMPLE_CATALOG" title="src.phiarchitect.vitruvius.TEMPLE_CATALOG"><code class="xref py py-obj docutils literal notranslate"><span class="pre">TEMPLE_CATALOG</span></code></a></p></td>
         <td><p></p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.__version__" title="src.phiarchitect.vitruvius.__version__"><code class="xref py py-obj docutils literal notranslate"><span class="pre">__version__</span></code></a></p></td>
@@ -143,8 +151,14 @@
         <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.IntercolumniationSpec" title="src.phiarchitect.vitruvius.IntercolumniationSpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">IntercolumniationSpec</span></code></a></p></td>
         <td><p>Exact Vitruvian Book III Ch. 3 intercolumniation species in column diameters (D).</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><code class="xref py py-obj docutils literal notranslate"><span class="pre">TemplePorticoMesh3D</span></code></a></p></td>
-        <td><p>Closed 2-manifold 3D mesh of a complete Vitruvian temple portico.</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D" title="src.phiarchitect.vitruvius.TempleComponentMesh3D"><code class="xref py py-obj docutils literal notranslate"><span class="pre">TempleComponentMesh3D</span></code></a></p></td>
+        <td><p>Single closed 2-manifold 3D component inside a Vitruvian temple portico.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><code class="xref py py-obj docutils literal notranslate"><span class="pre">TemplePorticoMesh3D</span></code></a></p></td>
+        <td><p>Closed 2-manifold 3D mesh of a complete 7-component Vitruvian temple portico (meters).</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.TempleStudySpec" title="src.phiarchitect.vitruvius.TempleStudySpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">TempleStudySpec</span></code></a></p></td>
+        <td><p>Canonical Vitruvian temple portico study metadata (Books III &amp; IV).</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.WindSector" title="src.phiarchitect.vitruvius.WindSector"><code class="xref py py-obj docutils literal notranslate"><span class="pre">WindSector</span></code></a></p></td>
         <td><p>One of the eight principal winds in Vitruvius Book I, Ch. 6 (45° octants).</p></td>
@@ -159,32 +173,59 @@
         <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.assemble_edition" title="src.phiarchitect.vitruvius.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>(repo_root, *[, write, notes_only]) → dict[str, Any]</p></td>
         <td><p>Deterministically compile <code class="docutils literal notranslate"><span class="pre">docsrc/de_architectura/</span></code> from <code class="docutils literal notranslate"><span class="pre">resources/de_architectura/</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.build_temple_portico_3d" title="src.phiarchitect.vitruvius.build_temple_portico_3d"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_temple_portico_3d</span></code></a>([species, columns, ...]) → TemplePorticoMesh3D</p></td>
-        <td><p>Construct a watertight 3D Vitruvian temple portico from exact Book III rules.</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.build_temple_components_3d" title="src.phiarchitect.vitruvius.build_temple_components_3d"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_temple_components_3d</span></code></a>([species, columns, ...]) → tuple[TempleComponentMesh3D, ...]</p></td>
+        <td><p>Build all 7 distinct watertight 3D components for a Vitruvian temple portico.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.column_upper_diameter_ratio" title="src.phiarchitect.vitruvius.column_upper_diameter_ratio"><code class="xref py py-obj docutils literal notranslate"><span class="pre">column_upper_diameter_ratio</span></code></a>(height_ft) → fractions.Fraction</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.build_temple_portico_3d" title="src.phiarchitect.vitruvius.build_temple_portico_3d"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_temple_portico_3d</span></code></a>([species, columns, ...]) → TemplePorticoMesh3D</p></td>
+        <td><p>Assemble all 7 watertight Vitruvian temple components into one <a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TemplePorticoMesh3D</span></code></a>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.column_upper_diameter_ratio" title="src.phiarchitect.vitruvius.column_upper_diameter_ratio"><code class="xref py py-obj docutils literal notranslate"><span class="pre">column_upper_diameter_ratio</span></code></a>(height_ft) → fractions.Fraction</p></td>
         <td><p>Return Vitruvius Book III Ch. 3.12 exact upper-to-lower column diameter ratio.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.eustyle_front_width_diameters" title="src.phiarchitect.vitruvius.eustyle_front_width_diameters"><code class="xref py py-obj docutils literal notranslate"><span class="pre">eustyle_front_width_diameters</span></code></a>(columns) → fractions.Fraction</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.eustyle_front_width_diameters" title="src.phiarchitect.vitruvius.eustyle_front_width_diameters"><code class="xref py py-obj docutils literal notranslate"><span class="pre">eustyle_front_width_diameters</span></code></a>(columns) → fractions.Fraction</p></td>
         <td><p>Return Vitruvius Book III Ch. 3.7 exact Eustyle front width in diameters.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.export_freecad_maker_spec" title="src.phiarchitect.vitruvius.export_freecad_maker_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_freecad_maker_spec</span></code></a>(mesh) → dict[str, Any]</p></td>
-        <td><p>Export a parametric FreeCAD / <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code> fabrication profile specification.</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.export_all_temples_webgl_scene" title="src.phiarchitect.vitruvius.export_all_temples_webgl_scene"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_all_temples_webgl_scene</span></code></a>(*[, column_diameter_mm]) → dict[str, Any]</p></td>
+        <td><p>Export a combined WebGL2 JSON scene arranging all 6 canonical temples in a 3×2 plaza.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.export_ingetrazo_ifc_spec" title="src.phiarchitect.vitruvius.export_ingetrazo_ifc_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_ingetrazo_ifc_spec</span></code></a>(mesh) → dict[str, Any]</p></td>
-        <td><p>Export a structured IngeTrazo BIM/IFC scene descriptor for the temple portico.</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.export_component_obj" title="src.phiarchitect.vitruvius.export_component_obj"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_component_obj</span></code></a>(comp) → str</p></td>
+        <td><p>Serialize one <a class="reference internal" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D" title="src.phiarchitect.vitruvius.TempleComponentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TempleComponentMesh3D</span></code></a> to standalone Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code> text.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.export_freecad_maker_spec" title="src.phiarchitect.vitruvius.export_freecad_maker_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_freecad_maker_spec</span></code></a>(mesh) → dict[str, Any]</p></td>
+        <td><p>Export a parametric FreeCAD / <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code> specification for the temple portico.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.export_ingetrazo_ifc_spec" title="src.phiarchitect.vitruvius.export_ingetrazo_ifc_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_ingetrazo_ifc_spec</span></code></a>(mesh) → dict[str, Any]</p></td>
+        <td><p>Export a structured IngeTrazo BIM/IFC descriptor covering all 7 temple components.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.export_mtl" title="src.phiarchitect.vitruvius.export_mtl"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_mtl</span></code></a>([temple_slug]) → str</p></td>
+        <td><p>Generate a Wavefront <code class="docutils literal notranslate"><span class="pre">.mtl</span></code> material library for all 7 Vitruvian temple components.</p></td>
         </tr>
         <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.export_obj" title="src.phiarchitect.vitruvius.export_obj"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_obj</span></code></a>(mesh) → str</p></td>
-        <td><p>Serialize a <a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TemplePorticoMesh3D</span></code></a> to clean Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code> text.</p></td>
+        <td><p>Serialize a complete 7-component <a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TemplePorticoMesh3D</span></code></a> to Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.export_webgl_scene_json" title="src.phiarchitect.vitruvius.export_webgl_scene_json"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_webgl_scene_json</span></code></a>([species, column_diameter_mm]) → dict[str, Any]</p></td>
+        <td><p>Export a zero-dependency WebGL2 JSON bundle for all 7 components of one Vitruvian temple.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.render_all_3d_studio_plates" title="src.phiarchitect.vitruvius.render_all_3d_studio_plates"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_all_3d_studio_plates</span></code></a>(img_dir[, column_diameter_mm]) → list[pathlib.Path]</p></td>
+        <td><p>Render all 8 studio 3D PNG plates (6-temple gallery, Ionic vs. Doric, and 6 sheets).</p></td>
         </tr>
         <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.render_doric_temple_svg" title="src.phiarchitect.vitruvius.render_doric_temple_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_doric_temple_svg</span></code></a>([spec_key, width, height]) → str</p></td>
         <td><p>Render a 5-layer dark-mode <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> Doric facade elevation from Book IV Ch. 3.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.render_intercolumniation_svg" title="src.phiarchitect.vitruvius.render_intercolumniation_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_intercolumniation_svg</span></code></a>([width, height]) → str</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.render_eustyle_vs_doric_3d_png" title="src.phiarchitect.vitruvius.render_eustyle_vs_doric_3d_png"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_eustyle_vs_doric_3d_png</span></code></a>(out_path[, ...]) → pathlib.Path</p></td>
+        <td><p>Render side-by-side 3D architectural close-ups of Eustyle Ionic (18 D) vs. Doric (42 M).</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.render_intercolumniation_svg" title="src.phiarchitect.vitruvius.render_intercolumniation_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_intercolumniation_svg</span></code></a>([width, height]) → str</p></td>
         <td><p>Render a 5-layer dark-mode <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVG of Vitruvius's Five Intercolumniations.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.verify_watertight" title="src.phiarchitect.vitruvius.verify_watertight"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_watertight</span></code></a>(mesh) → tuple[int, int]</p></td>
-        <td><p>Verify exact 2-manifold watertightness by counting directed half-edges.</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.render_six_temples_3d_png" title="src.phiarchitect.vitruvius.render_six_temples_3d_png"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_six_temples_3d_png</span></code></a>(out_path[, column_diameter_mm]) → pathlib.Path</p></td>
+        <td><p>Render a 3×2 architectural showcase plate of all 6 canonical Vitruvian temples in 3D.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.render_temple_triptych_png" title="src.phiarchitect.vitruvius.render_temple_triptych_png"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_temple_triptych_png</span></code></a>(temple_slug, out_path[, ...]) → pathlib.Path</p></td>
+        <td><p>Render a 4-panel 3D study plate: Assembled, Elevation, Exploded 7-Part, and Detail.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.vitruvius.verify_watertight" title="src.phiarchitect.vitruvius.verify_watertight"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_watertight</span></code></a>(mesh) → tuple[int, int]</p></td>
+        <td><p>Verify strict 2-manifold watertightness (<code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">0)</span></code> certifies zero open edges).</p></td>
         </tr>
         </tbody>
         </table>
@@ -220,6 +261,11 @@
         </dd></dl>
 
         <dl class="py data">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.COMPONENT_ORDER">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">COMPONENT_ORDER</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">('crepidoma',</span> <span class="pre">'cella_pronaos',</span> <span class="pre">'colonnade_shafts',</span> <span class="pre">'colonnade_capitals',</span> <span class="pre">'architrave',</span> <span class="pre">'frieze',...</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.COMPONENT_ORDER" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.DORIC_TEMPLE_SPECS">
         <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">DORIC_TEMPLE_SPECS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#src.phiarchitect.vitruvius.DoricTempleSpec" title="src.phiarchitect.vitruvius.DoricTempleSpec"><span class="pre">DoricTempleSpec</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.DORIC_TEMPLE_SPECS" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
@@ -232,6 +278,11 @@
         <dl class="py data">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.INTERCOLUMNIATION_SPECS">
         <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">INTERCOLUMNIATION_SPECS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#src.phiarchitect.vitruvius.IntercolumniationSpec" title="src.phiarchitect.vitruvius.IntercolumniationSpec"><span class="pre">IntercolumniationSpec</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.INTERCOLUMNIATION_SPECS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TEMPLE_CATALOG">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">TEMPLE_CATALOG</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#src.phiarchitect.vitruvius.TempleStudySpec" title="src.phiarchitect.vitruvius.TempleStudySpec"><span class="pre">TempleStudySpec</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TEMPLE_CATALOG" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         <dl class="py class">
@@ -408,9 +459,60 @@
         </dd></dl>
 
         <dl class="py class">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleComponentMesh3D">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">TempleComponentMesh3D</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D" title="Link to this definition">¶</a></dt>
+        <dd><p>Single closed 2-manifold 3D component inside a Vitruvian temple portico.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleComponentMesh3D.temple_slug">
+        <span class="sig-name descname"><span class="pre">temple_slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D.temple_slug" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleComponentMesh3D.name">
+        <span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D.name" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleComponentMesh3D.title">
+        <span class="sig-name descname"><span class="pre">title</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D.title" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleComponentMesh3D.latin_name">
+        <span class="sig-name descname"><span class="pre">latin_name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D.latin_name" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleComponentMesh3D.ifc_class">
+        <span class="sig-name descname"><span class="pre">ifc_class</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D.ifc_class" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleComponentMesh3D.book_ref">
+        <span class="sig-name descname"><span class="pre">book_ref</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D.book_ref" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleComponentMesh3D.color_rgb">
+        <span class="sig-name descname"><span class="pre">color_rgb</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D.color_rgb" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleComponentMesh3D.vertices">
+        <span class="sig-name descname"><span class="pre">vertices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="models/mesh_primitives/index.html#src.phiarchitect.vitruvius.models.mesh_primitives.Vec3" title="src.phiarchitect.vitruvius.models.mesh_primitives.Vec3"><span class="pre">src.phiarchitect.vitruvius.models.mesh_primitives.Vec3</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D.vertices" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleComponentMesh3D.faces">
+        <span class="sig-name descname"><span class="pre">faces</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="models/mesh_primitives/index.html#src.phiarchitect.vitruvius.models.mesh_primitives.Tri" title="src.phiarchitect.vitruvius.models.mesh_primitives.Tri"><span class="pre">src.phiarchitect.vitruvius.models.mesh_primitives.Tri</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D.faces" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py class">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TemplePorticoMesh3D">
         <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">TemplePorticoMesh3D</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="Link to this definition">¶</a></dt>
-        <dd><p>Closed 2-manifold 3D mesh of a complete Vitruvian temple portico.</p>
+        <dd><p>Closed 2-manifold 3D mesh of a complete 7-component Vitruvian temple portico (meters).</p>
         <dl class="py attribute">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TemplePorticoMesh3D.species">
         <span class="sig-name descname"><span class="pre">species</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D.species" title="Link to this definition">¶</a></dt>
@@ -428,12 +530,12 @@
 
         <dl class="py attribute">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TemplePorticoMesh3D.vertices">
-        <span class="sig-name descname"><span class="pre">vertices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D.vertices" title="Link to this definition">¶</a></dt>
+        <span class="sig-name descname"><span class="pre">vertices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="models/mesh_primitives/index.html#src.phiarchitect.vitruvius.models.mesh_primitives.Vec3" title="src.phiarchitect.vitruvius.models.mesh_primitives.Vec3"><span class="pre">src.phiarchitect.vitruvius.models.mesh_primitives.Vec3</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D.vertices" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         <dl class="py attribute">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TemplePorticoMesh3D.faces">
-        <span class="sig-name descname"><span class="pre">faces</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D.faces" title="Link to this definition">¶</a></dt>
+        <span class="sig-name descname"><span class="pre">faces</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="models/mesh_primitives/index.html#src.phiarchitect.vitruvius.models.mesh_primitives.Tri" title="src.phiarchitect.vitruvius.models.mesh_primitives.Tri"><span class="pre">src.phiarchitect.vitruvius.models.mesh_primitives.Tri</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D.faces" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         <dl class="py attribute">
@@ -454,6 +556,67 @@
         <dl class="py attribute">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TemplePorticoMesh3D.column_height_mm">
         <span class="sig-name descname"><span class="pre">column_height_mm</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D.column_height_mm" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TemplePorticoMesh3D.components">
+        <span class="sig-name descname"><span class="pre">components</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D" title="src.phiarchitect.vitruvius.TempleComponentMesh3D"><span class="pre">TempleComponentMesh3D</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">()</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D.components" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleStudySpec">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">TempleStudySpec</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleStudySpec" title="Link to this definition">¶</a></dt>
+        <dd><p>Canonical Vitruvian temple portico study metadata (Books III &amp; IV).</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleStudySpec.slug">
+        <span class="sig-name descname"><span class="pre">slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleStudySpec.slug" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleStudySpec.title">
+        <span class="sig-name descname"><span class="pre">title</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleStudySpec.title" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleStudySpec.latin_subtitle">
+        <span class="sig-name descname"><span class="pre">latin_subtitle</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleStudySpec.latin_subtitle" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleStudySpec.order_style">
+        <span class="sig-name descname"><span class="pre">order_style</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleStudySpec.order_style" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleStudySpec.columns">
+        <span class="sig-name descname"><span class="pre">columns</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleStudySpec.columns" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleStudySpec.book_ref">
+        <span class="sig-name descname"><span class="pre">book_ref</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleStudySpec.book_ref" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleStudySpec.clear_bay_label">
+        <span class="sig-name descname"><span class="pre">clear_bay_label</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleStudySpec.clear_bay_label" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleStudySpec.front_width_label">
+        <span class="sig-name descname"><span class="pre">front_width_label</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleStudySpec.front_width_label" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleStudySpec.column_height_label">
+        <span class="sig-name descname"><span class="pre">column_height_label</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleStudySpec.column_height_label" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.TempleStudySpec.description">
+        <span class="sig-name descname"><span class="pre">description</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.TempleStudySpec.description" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         </dd></dl>
@@ -485,24 +648,40 @@
         </dd></dl>
 
         <dl class="py function">
-        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.build_temple_portico_3d">
-        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">build_temple_portico_3d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">species</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'eustyle'</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">columns</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">6</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">column_diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(900)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">segments</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">20</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><span class="pre">TemplePorticoMesh3D</span></a></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.build_temple_portico_3d" title="Link to this definition">¶</a></dt>
-        <dd><p>Construct a watertight 3D Vitruvian temple portico from exact Book III rules.</p>
-        <p>Generates a 3-stepped crepidoma/stylobate, <code class="docutils literal notranslate"><span class="pre">columns</span></code> tapered columns spaced per
-        <a class="reference internal" href="#src.phiarchitect.vitruvius.INTERCOLUMNIATION_SPECS" title="src.phiarchitect.vitruvius.INTERCOLUMNIATION_SPECS"><code class="xref py py-data docutils literal notranslate"><span class="pre">INTERCOLUMNIATION_SPECS</span></code></a> (preserving the Eustyle <code class="docutils literal notranslate"><span class="pre">3</span> <span class="pre">D</span></code> central bay), continuous
-        entablature (architrave + frieze + cornice), and a 1/9-pitch triangular pediment.</p>
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.build_temple_components_3d">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">build_temple_components_3d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">species</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'eustyle'</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">columns</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">column_diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(900)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D" title="src.phiarchitect.vitruvius.TempleComponentMesh3D"><span class="pre">TempleComponentMesh3D</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.build_temple_components_3d" title="Link to this definition">¶</a></dt>
+        <dd><p>Build all 7 distinct watertight 3D components for a Vitruvian temple portico.</p>
         <dl class="field-list simple">
         <dt class="field-odd">Parameters<span class="colon">:</span></dt>
         <dd class="field-odd"><ul class="simple">
-        <li><p><strong>species</strong> – Intercolumniation slug (<code class="docutils literal notranslate"><span class="pre">&quot;pycnostyle&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;systyle&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;eustyle&quot;</span></code>,
-        <code class="docutils literal notranslate"><span class="pre">&quot;diastyle&quot;</span></code>, or <code class="docutils literal notranslate"><span class="pre">&quot;araeostyle&quot;</span></code>).</p></li>
-        <li><p><strong>columns</strong> – Even number of facade columns (4, 6, or 8).</p></li>
-        <li><p><strong>column_diameter_mm</strong> – Lower column diameter in millimeters (default <code class="docutils literal notranslate"><span class="pre">900</span> <span class="pre">mm</span></code>).</p></li>
-        <li><p><strong>segments</strong> – Radial tessellation segments per column.</p></li>
+        <li><p><strong>species</strong> – Study key in <a class="reference internal" href="#src.phiarchitect.vitruvius.TEMPLE_CATALOG" title="src.phiarchitect.vitruvius.TEMPLE_CATALOG"><code class="xref py py-data docutils literal notranslate"><span class="pre">TEMPLE_CATALOG</span></code></a> (<code class="docutils literal notranslate"><span class="pre">&quot;pycnostyle&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;systyle&quot;</span></code>,
+        <code class="docutils literal notranslate"><span class="pre">&quot;eustyle&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;diastyle&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;araeostyle&quot;</span></code>, or <code class="docutils literal notranslate"><span class="pre">&quot;doric_42m&quot;</span></code>).</p></li>
+        <li><p><strong>columns</strong> – Even facade column count (defaults to the canonical count in
+        <a class="reference internal" href="#src.phiarchitect.vitruvius.TEMPLE_CATALOG" title="src.phiarchitect.vitruvius.TEMPLE_CATALOG"><code class="xref py py-data docutils literal notranslate"><span class="pre">TEMPLE_CATALOG</span></code></a>; ignored for <code class="docutils literal notranslate"><span class="pre">&quot;doric_42m&quot;</span></code> which is strictly 6).</p></li>
+        <li><p><strong>column_diameter_mm</strong> – Lower column diameter <code class="docutils literal notranslate"><span class="pre">D</span></code> in millimeters (default <code class="docutils literal notranslate"><span class="pre">900</span> <span class="pre">mm</span></code>).</p></li>
         </ul>
         </dd>
         <dt class="field-even">Returns<span class="colon">:</span></dt>
-        <dd class="field-even"><p>Watertight <a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TemplePorticoMesh3D</span></code></a> mesh with <code class="docutils literal notranslate"><span class="pre">verify_watertight(mesh)</span> <span class="pre">==</span> <span class="pre">(0,</span> <span class="pre">0)</span></code>.</p>
+        <dd class="field-even"><p>Ordered tuple of 7 closed 2-manifold <a class="reference internal" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D" title="src.phiarchitect.vitruvius.TempleComponentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TempleComponentMesh3D</span></code></a> solids.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.build_temple_portico_3d">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">build_temple_portico_3d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">species</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'eustyle'</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">columns</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">column_diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(900)</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">segments</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">20</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><span class="pre">TemplePorticoMesh3D</span></a></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.build_temple_portico_3d" title="Link to this definition">¶</a></dt>
+        <dd><p>Assemble all 7 watertight Vitruvian temple components into one <a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TemplePorticoMesh3D</span></code></a>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>species</strong> – Temple slug in <a class="reference internal" href="#src.phiarchitect.vitruvius.TEMPLE_CATALOG" title="src.phiarchitect.vitruvius.TEMPLE_CATALOG"><code class="xref py py-data docutils literal notranslate"><span class="pre">TEMPLE_CATALOG</span></code></a>.</p></li>
+        <li><p><strong>columns</strong> – Even facade column count (defaults to canonical count in <a class="reference internal" href="#src.phiarchitect.vitruvius.TEMPLE_CATALOG" title="src.phiarchitect.vitruvius.TEMPLE_CATALOG"><code class="xref py py-data docutils literal notranslate"><span class="pre">TEMPLE_CATALOG</span></code></a>).</p></li>
+        <li><p><strong>column_diameter_mm</strong> – Lower column diameter <code class="docutils literal notranslate"><span class="pre">D</span></code> in millimeters.</p></li>
+        <li><p><strong>segments</strong> – Kept for backward-compatible signature.</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Watertight <a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TemplePorticoMesh3D</span></code></a> certified with <code class="docutils literal notranslate"><span class="pre">verify_watertight</span> <span class="pre">==</span> <span class="pre">(0,</span> <span class="pre">0)</span></code>.</p>
         </dd>
         </dl>
         </dd></dl>
@@ -542,21 +721,51 @@
         </dd></dl>
 
         <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.export_all_temples_webgl_scene">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">export_all_temples_webgl_scene</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">column_diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(900)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.export_all_temples_webgl_scene" title="Link to this definition">¶</a></dt>
+        <dd><p>Export a combined WebGL2 JSON scene arranging all 6 canonical temples in a 3×2 plaza.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.export_component_obj">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">export_component_obj</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">comp</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D" title="src.phiarchitect.vitruvius.TempleComponentMesh3D"><span class="pre">TempleComponentMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.export_component_obj" title="Link to this definition">¶</a></dt>
+        <dd><p>Serialize one <a class="reference internal" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D" title="src.phiarchitect.vitruvius.TempleComponentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TempleComponentMesh3D</span></code></a> to standalone Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code> text.</p>
+        </dd></dl>
+
+        <dl class="py function">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.export_freecad_maker_spec">
         <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">export_freecad_maker_spec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><span class="pre">TemplePorticoMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.export_freecad_maker_spec" title="Link to this definition">¶</a></dt>
-        <dd><p>Export a parametric FreeCAD / <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code> fabrication profile specification.</p>
+        <dd><p>Export a parametric FreeCAD / <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code> specification for the temple portico.</p>
         </dd></dl>
 
         <dl class="py function">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.export_ingetrazo_ifc_spec">
         <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">export_ingetrazo_ifc_spec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><span class="pre">TemplePorticoMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.export_ingetrazo_ifc_spec" title="Link to this definition">¶</a></dt>
-        <dd><p>Export a structured IngeTrazo BIM/IFC scene descriptor for the temple portico.</p>
+        <dd><p>Export a structured IngeTrazo BIM/IFC descriptor covering all 7 temple components.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.export_mtl">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">export_mtl</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">temple_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'eustyle'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.export_mtl" title="Link to this definition">¶</a></dt>
+        <dd><p>Generate a Wavefront <code class="docutils literal notranslate"><span class="pre">.mtl</span></code> material library for all 7 Vitruvian temple components.</p>
         </dd></dl>
 
         <dl class="py function">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.export_obj">
         <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">export_obj</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><span class="pre">TemplePorticoMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.export_obj" title="Link to this definition">¶</a></dt>
-        <dd><p>Serialize a <a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TemplePorticoMesh3D</span></code></a> to clean Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code> text.</p>
+        <dd><p>Serialize a complete 7-component <a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TemplePorticoMesh3D</span></code></a> to Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.export_webgl_scene_json">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">export_webgl_scene_json</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">species</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'eustyle'</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">column_diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(900)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.export_webgl_scene_json" title="Link to this definition">¶</a></dt>
+        <dd><p>Export a zero-dependency WebGL2 JSON bundle for all 7 components of one Vitruvian temple.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.render_all_3d_studio_plates">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">render_all_3d_studio_plates</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">img_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">column_diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(900)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">pathlib.Path</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.render_all_3d_studio_plates" title="Link to this definition">¶</a></dt>
+        <dd><p>Render all 8 studio 3D PNG plates (6-temple gallery, Ionic vs. Doric, and 6 sheets).</p>
         </dd></dl>
 
         <dl class="py function">
@@ -581,6 +790,12 @@
         </dd></dl>
 
         <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.render_eustyle_vs_doric_3d_png">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">render_eustyle_vs_doric_3d_png</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">column_diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(900)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.render_eustyle_vs_doric_3d_png" title="Link to this definition">¶</a></dt>
+        <dd><p>Render side-by-side 3D architectural close-ups of Eustyle Ionic (18 D) vs. Doric (42 M).</p>
+        </dd></dl>
+
+        <dl class="py function">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.render_intercolumniation_svg">
         <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">render_intercolumniation_svg</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">width</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">960</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">height</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">470</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.render_intercolumniation_svg" title="Link to this definition">¶</a></dt>
         <dd><p>Render a 5-layer dark-mode <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> SVG of Vitruvius’s Five Intercolumniations.</p>
@@ -600,22 +815,26 @@
         </dd></dl>
 
         <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.render_six_temples_3d_png">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">render_six_temples_3d_png</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">column_diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(900)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.render_six_temples_3d_png" title="Link to this definition">¶</a></dt>
+        <dd><p>Render a 3×2 architectural showcase plate of all 6 canonical Vitruvian temples in 3D.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.render_temple_triptych_png">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">render_temple_triptych_png</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">temple_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">column_diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(900)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.render_temple_triptych_png" title="Link to this definition">¶</a></dt>
+        <dd><p>Render a 4-panel 3D study plate: Assembled, Elevation, Exploded 7-Part, and Detail.</p>
+        </dd></dl>
+
+        <dl class="py function">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.verify_watertight">
-        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">verify_watertight</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><span class="pre">TemplePorticoMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.verify_watertight" title="Link to this definition">¶</a></dt>
-        <dd><p>Verify exact 2-manifold watertightness by counting directed half-edges.</p>
-        <dl class="field-list simple">
-        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-        <dd class="field-odd"><p><strong>mesh</strong> – Built <a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">TemplePorticoMesh3D</span></code></a> solid.</p>
-        </dd>
-        <dt class="field-even">Returns<span class="colon">:</span></dt>
-        <dd class="field-even"><p><code class="docutils literal notranslate"><span class="pre">(unpaired_edges,</span> <span class="pre">non_manifold_edges)</span></code> — <code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">0)</span></code> certifies strict watertightness.</p>
-        </dd>
-        </dl>
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">verify_watertight</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.vitruvius.TemplePorticoMesh3D" title="src.phiarchitect.vitruvius.TemplePorticoMesh3D"><span class="pre">TemplePorticoMesh3D</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference internal" href="#src.phiarchitect.vitruvius.TempleComponentMesh3D" title="src.phiarchitect.vitruvius.TempleComponentMesh3D"><span class="pre">TempleComponentMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.verify_watertight" title="Link to this definition">¶</a></dt>
+        <dd><p>Verify strict 2-manifold watertightness (<code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">0)</span></code> certifies zero open edges).</p>
         </dd></dl>
 
         <dl class="py data">
         <dt class="sig sig-object py" id="src.phiarchitect.vitruvius.__version__">
-        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.1.0'</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.__version__" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.vitruvius.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.2.0'</span></span><a class="headerlink" href="#src.phiarchitect.vitruvius.__version__" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         </section>
@@ -705,7 +924,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../../../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>
@@ -714,6 +933,7 @@
   <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
   <script src="../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../_static/js/vitruvius-3d-viewer.js?v=f14ed6c3"></script>
   <script src="../../../../../_static/js/search_highlight.js"></script>
 
 </body>

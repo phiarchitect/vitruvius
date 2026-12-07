@@ -1,0 +1,94 @@
+src.phiarchitect.vitruvius.models.mesh_primitives
+=================================================
+
+.. py:module:: src.phiarchitect.vitruvius.models.mesh_primitives
+
+.. autoapi-nested-parse::
+
+   Watertight 2-manifold 3D primitives for Vitruvian temple porticos (Z-up meters).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.vitruvius.models.mesh_primitives.Vec3
+   src.phiarchitect.vitruvius.models.mesh_primitives.Tri
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.vitruvius.models.mesh_primitives.verify_watertight
+   src.phiarchitect.vitruvius.models.mesh_primitives.append_box
+   src.phiarchitect.vitruvius.models.mesh_primitives.append_triangular_prism
+   src.phiarchitect.vitruvius.models.mesh_primitives.append_molded_box
+   src.phiarchitect.vitruvius.models.mesh_primitives.append_revolved_solid
+   src.phiarchitect.vitruvius.models.mesh_primitives.append_fluted_shaft
+   src.phiarchitect.vitruvius.models.mesh_primitives.append_extruded_polygon_y
+   src.phiarchitect.vitruvius.models.mesh_primitives.append_cylinder_axis_y
+   src.phiarchitect.vitruvius.models.mesh_primitives.append_volute_scroll
+   src.phiarchitect.vitruvius.models.mesh_primitives.compute_crease_edges
+
+
+Module Contents
+---------------
+
+.. py:data:: Vec3
+
+.. py:data:: Tri
+
+.. py:function:: verify_watertight(vertices: tuple[Vec3, ...] | list[Vec3], faces: tuple[Tri, ...] | list[Tri]) -> tuple[int, int]
+
+   Verify exact closed 2-manifold watertightness via directed half-edge pairing.
+
+
+.. py:function:: append_box(verts: list[Vec3], faces: list[Tri], x0: float, x1: float, y0: float, y1: float, z0: float, z1: float) -> None
+
+   Append a watertight outward-oriented axis-aligned rectangular prism.
+
+
+.. py:function:: append_triangular_prism(verts: list[Vec3], faces: list[Tri], x_left: float, x_right: float, y_front: float, y_back: float, z_base: float, z_apex: float) -> None
+
+   Append a watertight triangular pediment prism extruded along +Y.
+
+
+.. py:function:: append_molded_box(verts: list[Vec3], faces: list[Tri], profile_xy_z: list[tuple[float, float, float]], *, cx: float = 0.0, cy: float = 0.0) -> None
+
+   Append a watertight 4-sided mitered rectangular molding from ``(half_x, half_y, z)``.
+
+
+.. py:function:: append_revolved_solid(verts: list[Vec3], faces: list[Tri], profile_rz: list[tuple[float, float]], *, segments: int = 24, cx: float = 0.0, cy: float = 0.0) -> None
+
+   Append a watertight solid of revolution centered at ``(cx, cy)``.
+
+
+.. py:function:: append_fluted_shaft(verts: list[Vec3], faces: list[Tri], stations_rz: list[tuple[float, float]], *, cx: float = 0.0, cy: float = 0.0, flute_count: int = 24, sharp_arris: bool = False, flute_depth_ratio: float = 0.062, steps_per_flute: int = 3) -> None
+
+   Append a watertight tapered fluted (or smooth) classical column shaft at ``(cx, cy)``.
+
+
+.. py:function:: append_extruded_polygon_y(verts: list[Vec3], faces: list[Tri], poly_xz: list[tuple[float, float]], y0: float, y1: float) -> None
+
+   Append a watertight prism extruding a CCW ``(x, z)`` polygon along ``+Y``.
+
+
+.. py:function:: append_cylinder_axis_y(verts: list[Vec3], faces: list[Tri], cx: float, cz: float, r0: float, r1: float, y0: float, y1: float, *, segments: int = 14) -> None
+
+   Append a watertight horizontal bolster cylinder along ``+Y``.
+
+
+.. py:function:: append_volute_scroll(verts: list[Vec3], faces: list[Tri], *, eye_x: float, eye_z: float, y_front: float, y_back: float, outer_radius: float, side_sign: float = 1.0) -> None
+
+   Append a watertight 3D Ionic volute disc + inner relief ring + eye boss.
+
+
+.. py:function:: compute_crease_edges(vertices: tuple[Vec3, ...] | list[Vec3], faces: tuple[Tri, ...] | list[Tri], *, angle_deg: float = 34.0) -> list[float]
+
+   Extract sharp architectural crease-edge line segments for WebGL2 & studio renders.
+
+
