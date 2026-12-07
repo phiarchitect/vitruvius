@@ -1,0 +1,20 @@
+{
+  "folio": "0095",
+  "page": "Book IV (PDF p.153)",
+  "unit": "book_04_orders_temples/ch07_09_tuscan_circular_altars",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0095.g1.png",
+      "bbox": [
+        63,
+        121,
+        698,
+        1141
+      ],
+      "caption": "The Tuscan Temple according to Vitruvius (6 \u00d7 5 plan proportions, 7 D columns, wide timber eaves) compared with Marzabotto and Florence (Book IV Ch. 7).",
+      "publish_png": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+:folio: 0042
+:page: Book I (PDF p.52)
+:language: en
+:unit: book_01_principles/ch06_07_winds_and_streets
+
+I.6–7 Wind Rose (Book I (PDF p.52))
+===================================
+
+**Geometric Construction of Street Directions (Book I, Ch. 6.12–13).** Place a bronze gnomon at centre *A* on a level marble dial. Mark the morning shadow at *B*, describe circle *AB*, wait until the afternoon shadow again touches the circumference at *C*, strike equal arcs from *B* and *C* intersecting at *D*, and draw meridian *E–F* through *A*. Set off one-sixteenth of the circumference on each side of *E* and *F* (*G, H, I, K*) and divide the eastern and western flanks into three equal arcs (*L, M, N, O*), aligning avenues along the bisectors between the eight winds so blasts are deflected on the corners of city blocks.

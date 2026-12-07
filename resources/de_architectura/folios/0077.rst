@@ -1,0 +1,9 @@
+:folio: 0077
+:page: Book IV (PDF p.133)
+:language: en
+:unit: book_04_orders_temples/ch01_corinthian_origin
+
+IV.1 Corinthian (Book IV (PDF p.133))
+=====================================
+
+*Folio ``0077`` (Book IV (PDF p.133)):* Vitruvius Book IV, Chapter 1: Ionian colonial migrations under Ion, structural evolution of Doric, Ionic, and Corinthian ratios, and Callimachus's Corinthian capital proportions.

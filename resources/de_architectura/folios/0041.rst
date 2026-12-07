@@ -1,0 +1,9 @@
+:folio: 0041
+:page: Book I (PDF p.51)
+:language: en
+:unit: book_01_principles/ch06_07_winds_and_streets
+
+I.6–7 Wind Rose (Book I (PDF p.51))
+===================================
+
+**CHAPTER VI — DIRECTIONS OF THE STREETS & DIAGRAM OF THE WINDS.** Following Andronicus of Cyrrhus's marble octagonal Tower of the Winds in Athens, Vitruvius maps the eight principal winds (*Septentrio, Aquilo, Solanus, Eurus, Auster, Africus, Favonius, Caurus*) and their sixteen flanking secondary winds (24-wind rose illustrated after Fra Giocondo, Venice 1511).

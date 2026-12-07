@@ -1,0 +1,20 @@
+{
+  "folio": "0093",
+  "page": "Book IV (PDF p.151)",
+  "unit": "book_04_orders_temples/ch04_06_cella_orientation_doors",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0093.g1.png",
+      "bbox": [
+        63,
+        148,
+        690,
+        1100
+      ],
+      "caption": "Vitruvius' Rule for Doric, Ionic, and Attic Temple Doorways compared with Actual Monuments (Book IV Ch. 6).",
+      "publish_png": true
+    }
+  ]
+}

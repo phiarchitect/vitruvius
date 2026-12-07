@@ -1,0 +1,9 @@
+:folio: 0053
+:page: Book III (PDF p.107)
+:language: en
+:unit: book_03_temples_ionic/ch02_classification_of_temples
+
+III.2 Temple Types (Book III (PDF p.107))
+=========================================
+
+*5–8.* **Peripteral** temples have 6 columns in front/rear and 11 on each side (counting corner columns twice); **Pseudodipteral** has 8 in front/rear and 15 on each side with wide inner walk (*pteroma*); **Dipteral** has double rows of columns around the cella; **Hypaethral** is decastyle, open to the sky in the middle.

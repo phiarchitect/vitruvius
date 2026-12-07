@@ -1,0 +1,20 @@
+{
+  "folio": "0071",
+  "page": "Book III (PDF p.125)",
+  "unit": "book_03_temples_ionic/ch05_ionic_order",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0071.g1.png",
+      "bbox": [
+        47,
+        148,
+        659,
+        1087
+      ],
+      "caption": "Comparison of the Ionic Order according to Vitruvius with Actual Examples (Fortuna Virilis, Priene, Theatre of Marcellus) and with Vignola's Order (Book III Ch. 5; rotated upright).",
+      "publish_png": true
+    }
+  ]
+}

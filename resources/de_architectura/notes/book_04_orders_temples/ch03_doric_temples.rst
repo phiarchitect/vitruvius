@@ -1,0 +1,1 @@
+Vision-verified exact sums from folios ``0084``–``0087`` (Morgan pp. 110–113): ``27 M = 2*(15/2) + 10 + 2``; ``42 M = 4*(15/2) + 10 + 2``; ``39/2 M = 2*5 + 15/2 + 2``; ``59/2 M = 4*5 + 15/2 + 2``. Verified programmatically in ``phiarchitect.vitruvius.models.DORIC_TEMPLE_SPECS``.

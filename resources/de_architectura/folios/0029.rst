@@ -1,0 +1,11 @@
+:folio: 0029
+:page: Book I (PDF p.37)
+:language: en
+:unit: book_01_principles/ch03_departments_of_architecture
+
+Book I, Ch. 3 — The Departments of Architecture (Firmitas, Utilitas, Venustas)
+==============================================================================
+
+**CHAPTER III — THE DEPARTMENTS OF ARCHITECTURE.** *1.* There are three departments of architecture: the art of **building**, the making of **time-pieces**, and the construction of **machinery**. Building is divided into two parts: the construction of fortified towns and of works for general use in public places (defensive, religious, and utilitarian), and the putting up of structures for private individuals.
+
+*2.* All these must be built with due reference to **durability** (*firmitas*), **convenience** (*utilitas*), and **beauty** (*venustas*). Durability is assured when foundations are carried down to solid ground and materials wisely chosen; convenience when the arrangement of apartments presents no hindrance to use and each faces its proper exposure; and beauty when the appearance of the work is pleasing and in good taste, and when its members are in due proportion according to correct principles of symmetry.

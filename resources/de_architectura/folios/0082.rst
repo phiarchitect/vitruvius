@@ -1,0 +1,9 @@
+:folio: 0082
+:page: Book IV (PDF p.140)
+:language: en
+:unit: book_04_orders_temples/ch02_ornaments_of_orders
+
+IV.2 Tectonic Ornaments (Book IV (PDF p.140))
+=============================================
+
+*2–4.* Carpenters sawed flush the ends of tie-beams projecting across architraves and nailed blue-waxed wooden tablets grooved with channels over them — giving rise to **triglyphs** (with open *metopes* between them). Projecting principal rafters yielded **mutules** in the Doric cornice, while projecting common rafters yielded **dentils** in the Ionic cornice.

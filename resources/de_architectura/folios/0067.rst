@@ -1,0 +1,9 @@
+:folio: 0067
+:page: Book III (PDF p.121)
+:language: en
+:unit: book_03_temples_ionic/ch05_ionic_order
+
+III.5 Ionic Order (Book III (PDF p.121))
+========================================
+
+*Folio ``0067`` (Book III (PDF p.121)):* Vitruvius Book III, Chapter 5 (*The Ionic Order*): Attic and Asiatic bases, echinus and astragal carving, volute scroll geometry, height-scaled architraves, carved vs. plain friezes, dentils, corona projection, and 24-flute shafts.

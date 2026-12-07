@@ -1,0 +1,20 @@
+{
+  "folio": "0079",
+  "page": "Book IV (PDF p.137)",
+  "unit": "book_04_orders_temples/ch01_corinthian_origin",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0079.g1.png",
+      "bbox": [
+        63,
+        121,
+        698,
+        1087
+      ],
+      "caption": "The Corinthian Capital of Vitruvius compared with Classical Monuments at Tivoli, Assisi, Cori, and Rome (Book IV Ch. 1).",
+      "publish_png": true
+    }
+  ]
+}

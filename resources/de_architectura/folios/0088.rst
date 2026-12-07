@@ -1,0 +1,9 @@
+:folio: 0088
+:page: Book IV (PDF p.146)
+:language: en
+:unit: book_04_orders_temples/ch04_06_cella_orientation_doors
+
+Book IV, Ch. 4–6 — The Cella & Pronaos, Temple Orientation & Doorways
+=====================================================================
+
+**CHAPTER IV — THE CELLA AND PRONAOS.** Temple length = ``2 ×`` width; interior cella length = ``1¼ ×`` breadth; the remaining three-eighths form the *pronaos* with *antae* thick as the columns.

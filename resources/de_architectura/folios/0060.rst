@@ -1,0 +1,9 @@
+:folio: 0060
+:page: Book III (PDF p.114)
+:language: en
+:unit: book_03_temples_ionic/ch03_intercolumniations_columns
+
+III.3 Intercolumniations (Book III (PDF p.114))
+===============================================
+
+*Folio ``0060`` (Book III (PDF p.114)):* Vitruvius Book III, Chapter 3 (*Proportions of Intercolumniations and of Columns*): Hermogenes's Eustyle canon, structural limits of stone architraves in Diastyle and Araeostyle spans, and optical compensation for column height and shaft diminution.

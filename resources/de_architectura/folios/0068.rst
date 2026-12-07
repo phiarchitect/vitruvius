@@ -1,0 +1,9 @@
+:folio: 0068
+:page: Book III (PDF p.122)
+:language: en
+:unit: book_03_temples_ionic/ch05_ionic_order
+
+III.5 Ionic Order (Book III (PDF p.122))
+========================================
+
+*5–7.* **Ionic Capital & Volute:** Abacus width = ``1 1/18 D``; capital height (half width of abacus) divided into ``18`` parts; the volute spirals inward around an eye (*oculus*) of ``1/8`` the volute height, stepping inward by half the eye diameter each quarter turn.

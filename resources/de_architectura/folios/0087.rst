@@ -1,0 +1,9 @@
+:folio: 0087
+:page: Book IV (PDF p.145)
+:language: en
+:unit: book_04_orders_temples/ch03_doric_temples
+
+IV.3 Doric Order (Book IV (PDF p.145))
+======================================
+
+*7–10.* **Systyle Monotriglyphic Doric & 20 Flutes:** For systyle monotriglyphic temples, divide the front into **``19½`` parts** (tetrastyle) or **``29½`` parts** (hexastyle) — 1 intervening triglyph over side bays (``5 M`` axial) and 2 over the central bay (``7½ M`` axial). Cut **20 flutes** whose concave contour is struck by inscribing a circle about a square of width equal to one flute.

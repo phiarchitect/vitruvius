@@ -1,0 +1,9 @@
+:folio: 0097
+:page: Book IV (PDF p.157)
+:language: en
+:unit: book_04_orders_temples/ch07_09_tuscan_circular_altars
+
+IV.7–9 Tuscan & Circular (Book IV (PDF p.157))
+==============================================
+
+**CHAPTER VIII — CIRCULAR TEMPLES AND OTHER VARIETIES (Plate, Morgan p. 123).** **Monopteral** circular temples (open ring of columns without a cella, height = full stylobate diameter) and **Peripteral** circular temples (cylindrical cella surrounded by colonnade whose height equals the diameter of the cella including walls, crowned by a hemispherical dome and finial flower).

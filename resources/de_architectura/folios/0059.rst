@@ -1,0 +1,9 @@
+:folio: 0059
+:page: Book III (PDF p.113)
+:language: en
+:unit: book_03_temples_ionic/ch03_intercolumniations_columns
+
+III.3 Intercolumniations (Book III (PDF p.113))
+===============================================
+
+*10.* **Slenderness vs. Spacing (Optical Compensation):** Pycnostyle columns = ``10 D`` high; Systyle and Eustyle = ``9½ D``; Diastyle = ``8½ D``; Araeostyle = ``8 D`` — because wider sunlit gaps eat away visually at the apparent thickness of the shafts.

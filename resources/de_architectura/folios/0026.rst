@@ -1,0 +1,13 @@
+:folio: 0026
+:page: Book I (PDF p.34)
+:language: en
+:unit: book_01_principles/ch02_fundamental_principles
+
+Book I, Ch. 2 — The Fundamental Principles of Architecture
+==========================================================
+
+**CHAPTER II — THE FUNDAMENTAL PRINCIPLES OF ARCHITECTURE.** *1.* Architecture depends on **Order** (in Greek *τάξις*, Latin *ordinatio*), **Arrangement** (in Greek *διάθεσις*, Latin *dispositio*), **Eurythmy**, **Symmetry**, **Propriety** (*decor*), and **Economy** (in Greek *οἰκονομία*, Latin *distributio*).
+
+*2.* **Order** gives due measure to the members of a work considered separately, and symmetrical agreement to the proportions of the whole. It is an adjustment according to quantity (*ποσότης*): the selection of modules from the members of the work itself and the harmonious effect of the whole from these individual parts.
+
+*3.* **Arrangement** puts things in their proper places through three forms of expression (*ἰδέαι*): **groundplan** (*ichnographia*), **elevation** (*orthographia*), and **perspective** (*scaenographia*).

@@ -1,0 +1,1 @@
+Because mutules represent sloping roof rafters and dentils represent horizontal ceiling rafters, Vitruvius forbids mixing dentils beneath mutules or carving triglyphs/dentils on inclined gable rakes — an early statement of structural honesty (*veritas*).

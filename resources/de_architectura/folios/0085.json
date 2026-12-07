@@ -1,0 +1,20 @@
+{
+  "folio": "0085",
+  "page": "Book IV (PDF p.143)",
+  "unit": "book_04_orders_temples/ch03_doric_temples",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0085.g1.png",
+      "bbox": [
+        55,
+        121,
+        651,
+        1141
+      ],
+      "caption": "Vitruvius' Doric Order (14 M columns, 1 M triglyphs, 1\u00bd M square metopes) compared with the Temple of Hercules at Cori and Theatre of Marcellus (Book IV Ch. 3; rotated upright).",
+      "publish_png": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+:folio: 0083
+:page: Book IV (PDF p.141)
+:language: en
+:unit: book_04_orders_temples/ch02_ornaments_of_orders
+
+IV.2 Tectonic Ornaments (Book IV (PDF p.141))
+=============================================
+
+*5–6.* Tectonic rule of propriety: neither triglyphs nor dentils may appear under inclined pedimental rakes, because true rafters do not overhang gable fronts; classical ornament must obey the laws of nature and structural truth.

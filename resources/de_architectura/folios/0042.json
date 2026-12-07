@@ -1,0 +1,20 @@
+{
+  "folio": "0042",
+  "page": "Book I (PDF p.52)",
+  "unit": "book_01_principles/ch06_07_winds_and_streets",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0042.g1.png",
+      "bbox": [
+        141,
+        322,
+        666,
+        845
+      ],
+      "caption": "Geometric gnomon construction of the Eight-Wind Octagon and Sixteen-Sector Street Directions (Vitruvius Book I Ch. 6.12\u201313).",
+      "publish_png": true
+    }
+  ]
+}

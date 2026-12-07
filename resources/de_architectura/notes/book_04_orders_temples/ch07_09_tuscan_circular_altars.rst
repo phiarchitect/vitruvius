@@ -1,0 +1,1 @@
+Vitruvius's Book IV Ch. 7 Tuscan temple directly inspired the five-order Renaissance canons of Serlio, Vignola (``phiarchitect/vignola`` Plates IV–VIII), and Palladio, uniting Italic timber-eave architecture with Greek Doric/Ionic/Corinthian stone masonry.

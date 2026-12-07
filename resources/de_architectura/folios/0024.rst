@@ -1,0 +1,9 @@
+:folio: 0024
+:page: Book I (PDF p.32)
+:language: en
+:unit: book_01_principles/ch01_education_of_architect
+
+I.1 Education (Book I (PDF p.32))
+=================================
+
+*Folio ``0024`` (Book I (PDF p.32)):* Continuation of Book I, Chapter 1 (*The Education of the Architect*): musical acoustics and bronze theatre *echea* tuned to fourths, fifths, and octaves (*tetrachords*), climate and healthfulness of sites, legal easements, astronomy and sundials, and the unity of the liberal sciences (after Pytheos of Priene).

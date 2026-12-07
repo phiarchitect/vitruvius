@@ -1,0 +1,1 @@
+Folio ``0029`` (Morgan p. 17) states the canonical Vitruvian Triad (rendered by Sir Henry Wotton in 1624 as *Firmness, Commodity, and Delight*): all building must be executed with due reference to **durability** (*firmitas*), **convenience** (*utilitas*), and **beauty** (*venustas*).

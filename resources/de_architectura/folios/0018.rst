@@ -1,0 +1,9 @@
+:folio: 0018
+:page: Book I (PDF p.24)
+:language: en
+:unit: book_01_principles/ch01_education_of_architect
+
+I.1 Education (Book I (PDF p.24))
+=================================
+
+*3–4.* Let the architect be educated, skilful with the pencil, instructed in **geometry**, know much history, have followed the philosophers with attention, understand **music**, have some knowledge of medicine, know the opinions of the jurists, and be acquainted with astronomy and the theory of the heavens. Geometry teaches the use of the rule and compasses, laying out plans, applying the square, level, and plummet, and solving difficult questions of symmetry.

@@ -1,0 +1,9 @@
+:folio: 0084
+:page: Book IV (PDF p.142)
+:language: en
+:unit: book_04_orders_temples/ch03_doric_temples
+
+Book IV, Ch. 3 — Proportions of Doric Temples & Triglyph-Metope Module
+======================================================================
+
+**CHAPTER III — PROPORTIONS OF DORIC TEMPLES.** *1–4.* After analyzing the ancient Doric corner-triglyph conflict, Vitruvius gives the exact modular law (Greek *ἐμβάτης*, ``1 M = D/2``): divide the diastyle temple front into **``27`` parts** (tetrastyle) or **``42`` parts** (hexastyle). Column thickness = ``2 M``; height including capital = ``14 M``; capital height = ``1 M`` (abacus, echinus, necking ``1/3`` each), breadth = ``2 1/6 M``; architrave = ``1 M`` with *taenia* ``1/7 M`` and *guttae* ``1/6 M``.

@@ -1,0 +1,9 @@
+:folio: 0017
+:page: Book I (PDF p.23)
+:language: en
+:unit: book_01_principles/ch01_education_of_architect
+
+I.1 Education (Book I (PDF p.23))
+=================================
+
+**CHAPTER I — THE EDUCATION OF THE ARCHITECT.** *1.* The architect should be equipped with knowledge of many branches of study and varied kinds of learning, for it is by his judgement that all work done by the other arts is put to test. This knowledge is the child of **practice** (*fabrica*) and **theory** (*ratiocinatio*). Practice is the continuous and regular exercise of employment where manual work is done with any necessary material according to the design of a drawing. Theory, on the other hand, is the ability to demonstrate and explain the productions of dexterity on the principles of proportion.

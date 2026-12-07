@@ -1,0 +1,9 @@
+:folio: 0052
+:page: Book III (PDF p.106)
+:language: en
+:unit: book_03_temples_ionic/ch02_classification_of_temples
+
+Book III, Ch. 2 — Classification of Temples by Plan & Colonnade
+===============================================================
+
+**CHAPTER II — CLASSIFICATION OF TEMPLES.** *1.* There are certain elementary forms on which the general aspect of a temple depends: **in antis** (Greek *ἐν παραστάσιν*), **prostyle**, **amphiprostyle**, **peripteral**, **pseudodipteral**, **dipteral**, and **hypaethral**.

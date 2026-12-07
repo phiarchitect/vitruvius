@@ -1,0 +1,9 @@
+:folio: 0030
+:page: Book I (PDF p.38)
+:language: en
+:unit: book_01_principles/ch03_departments_of_architecture
+
+I.3 Vitruvian Triad (Book I (PDF p.38))
+=======================================
+
+Opening of **Chapter IV — The Site of a City**: choosing healthy elevated sites away from mists, frosts, and marshes, balancing sun exposure and natural elemental harmony (heat, moisture, earth, and air).

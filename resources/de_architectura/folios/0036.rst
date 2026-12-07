@@ -1,0 +1,9 @@
+:folio: 0036
+:page: Book I (PDF p.44)
+:language: en
+:unit: book_01_principles/ch04_05_city_site_and_walls
+
+I.4–5 City & Walls (Book I (PDF p.44))
+======================================
+
+*Folio ``0036`` (Book I (PDF p.44)):* Vitruvius Book I, Chapters 4–5 (*The Site of a City* and *The City Walls*): microclimatic inspection of soils, marshes, coastal exposure, fortification geometry, projecting towers, and masonry foundations.

@@ -1,0 +1,9 @@
+:folio: 0071
+:page: Book III (PDF p.125)
+:language: en
+:unit: book_03_temples_ionic/ch05_ionic_order
+
+III.5 Ionic Order (Book III (PDF p.125))
+========================================
+
+**Comparative Plate — Vitruvius vs. Classical Monuments & Vignola's Ionic Order (Morgan & Warren, p. 95).** Direct visual reconciliation between Vitruvius's height-adaptive optical entablature rules and Vignola's fixed ``1/4`` column-height Renaissance canon (see ``phiarchitect/vignola``).

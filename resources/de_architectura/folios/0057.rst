@@ -1,0 +1,9 @@
+:folio: 0057
+:page: Book III (PDF p.111)
+:language: en
+:unit: book_03_temples_ionic/ch03_intercolumniations_columns
+
+III.3 Intercolumniations (Book III (PDF p.111))
+===============================================
+
+*6–7.* **Eustyle** (established by **Hermogenes**) combines beauty, convenience, and structural strength: regular intercolumniations measure ``2¼ D``, while the central front and rear intercolumniations widen to ``3 D`` to afford an unobstructed approach and clear view of the cult statue.

@@ -1,0 +1,9 @@
+:folio: 0055
+:page: Book III (PDF p.109)
+:language: en
+:unit: book_03_temples_ionic/ch03_intercolumniations_columns
+
+Book III, Ch. 3 — Five Species of Intercolumniation & Column Diminution
+=======================================================================
+
+**CHAPTER III — THE PROPORTIONS OF INTERCOLUMNIATIONS AND OF COLUMNS.** *1–2.* Five classes of temples: **Pycnostyle** (close-set, clear interval ``1½ D``), **Systyle** (clear interval ``2 D``), **Diastyle** (``3 D``), **Araeostyle** (far apart, ``> 3 D``), and **Eustyle** (best-proportioned, ``2¼ D`` side bays and ``3 D`` central bay).

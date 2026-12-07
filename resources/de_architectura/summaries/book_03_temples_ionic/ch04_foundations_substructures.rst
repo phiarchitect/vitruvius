@@ -1,0 +1,1 @@
+Excavation to solid ground or alder/olive piling in marshy soil, odd-numbered temple approach steps so the worshipper enters with the right foot, and upward optical curvature of the stylobate (*scamilli impares*).

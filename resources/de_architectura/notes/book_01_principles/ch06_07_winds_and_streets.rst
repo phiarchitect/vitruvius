@@ -1,0 +1,1 @@
+Folio ``0042`` (Morgan p. 30) gives one of antiquity's purest compass-and-straightedge urban algorithms: bisection of equal morning/afternoon gnomon shadows determines true North–South (*E–F*), followed by dividing the circle into sixteen equal parts so street blocks break prevailing wind blasts at 22.5° offsets. Modeled in ``phiarchitect.vitruvius.models.EIGHT_WINDS``.

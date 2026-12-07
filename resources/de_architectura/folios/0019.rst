@@ -1,0 +1,9 @@
+:folio: 0019
+:page: Book I (PDF p.27)
+:language: en
+:unit: book_01_principles/ch01_education_of_architect
+
+I.1 Education (Book I (PDF p.27))
+=================================
+
+*5–6.* Historical origins of structural figures: **Caryatides** (women of Caryae depicted bearing burdens in public buildings) and **Persians** (captive statues supporting entablatures in the Persian Porch at Sparta).

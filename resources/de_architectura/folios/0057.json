@@ -1,0 +1,20 @@
+{
+  "folio": "0057",
+  "page": "Book III (PDF p.111)",
+  "unit": "book_03_temples_ionic/ch03_intercolumniations_columns",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0057.g1.png",
+      "bbox": [
+        63,
+        161,
+        690,
+        1087
+      ],
+      "caption": "The Eustyle Temple of Vitruvius (2\u00bc D side bays, 3 D central bay) compared with the Temple of Bacchus at Teos (Book III Ch. 3.6\u20138).",
+      "publish_png": true
+    }
+  ]
+}

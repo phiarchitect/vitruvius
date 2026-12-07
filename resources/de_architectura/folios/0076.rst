@@ -1,0 +1,9 @@
+:folio: 0076
+:page: Book IV (PDF p.132)
+:language: en
+:unit: book_04_orders_temples/ch01_corinthian_origin
+
+IV.1 Corinthian (Book IV (PDF p.132))
+=====================================
+
+**CHAPTER I — ORIGINS OF THE THREE ORDERS & CORINTHIAN CAPITAL.** *1–8.* Corinthian columns share Ionic shaft symmetry except their taller capital (``1 D`` vs. ``1/3 D`` Ionic) yields greater slenderness. **Doric** reflects the proportion of a man's foot to height (``1:6``, later refined to ``1:7``); **Ionic** reflects feminine slenderness (``1:8``) with shoe-like base, hair-curl volutes, and draped flutes.

@@ -1,0 +1,1 @@
+Folio ``0065`` (Morgan p. 88) reproduces Fra Giocondo's diagram explaining *scamilli impares* — the subtle upward camber built into the stylobate so long horizontal temple steps do not appear sagged to the human eye.

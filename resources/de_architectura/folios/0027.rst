@@ -1,0 +1,13 @@
+:folio: 0027
+:page: Book I (PDF p.35)
+:language: en
+:unit: book_01_principles/ch02_fundamental_principles
+
+I.2 Six Principles (Book I (PDF p.35))
+======================================
+
+*4.* **Eurythmy** is beauty and fitness in the adjustments of the members, when height is suited to breadth and breadth to length.
+
+*5.* **Symmetry** is a proper agreement between the members of the work itself, and relation between the different parts and the whole general scheme, in accordance with a certain part selected as standard — just as in the human body between forearm, foot, palm, finger, and other parts; in temples, from the thickness of a column, a triglyph, or a *module*.
+
+*6.* **Propriety** (*decor*) prescribes the fitting order for each deity: **Doric** for Minerva, Mars, and Hercules; **Corinthian** for Venus, Flora, Proserpine, and Nymphs; **Ionic** for Juno, Diana, and Father Bacchus.

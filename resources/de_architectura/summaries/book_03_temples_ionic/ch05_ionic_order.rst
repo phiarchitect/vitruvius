@@ -1,0 +1,1 @@
+Complete modular specification of the Ionic order — Attic & Asiatic bases, the 18-part Ionic capital and spiral volute eye, height-scaled architrave, frieze, dentil cornice, 24 flutes, and the 1/9-span pediment tympanum — compared directly with Vignola's Order.

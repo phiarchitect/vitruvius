@@ -1,0 +1,9 @@
+:folio: 0099
+:page: Book IV (PDF p.159)
+:language: en
+:unit: book_04_orders_temples/ch07_09_tuscan_circular_altars
+
+IV.7–9 Tuscan & Circular (Book IV (PDF p.159))
+==============================================
+
+**CHAPTER IX — ALTARS.** Altars must face the **east**, stand lower than the cult statues inside the temple, and vary in elevation by deity: highest for Jupiter and celestial gods, lowest for Vesta, Earth, and Sea.

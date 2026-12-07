@@ -1,0 +1,9 @@
+:folio: 0003
+:page: Copyright & Call No. NA2515
+:language: en
+:unit: front_matter/frontispiece_and_title
+
+Frontispiece & Title (Copyright & Call No. NA2515)
+==================================================
+
+Copyright 1914, Harvard University Press. Library acquisition stamp recording the exact Library of Congress Classification shelf address: **``NA 2515 V7 1914``** — directly cross-linked to Class N / Subclass NA (``NA2500-2599``) in ``photon-platform/orders``.

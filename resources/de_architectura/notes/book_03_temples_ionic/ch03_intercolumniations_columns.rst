@@ -1,0 +1,1 @@
+Every ratio in this chapter is implemented as exact ``fractions.Fraction`` mathematics in ``phiarchitect.vitruvius.models.intercolumniation`` and rendered as watertight 3D temple porticos in ``models.temple_3d``.

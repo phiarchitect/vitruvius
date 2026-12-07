@@ -1,0 +1,9 @@
+:folio: 0035
+:page: Book I (PDF p.43)
+:language: en
+:unit: book_01_principles/ch04_05_city_site_and_walls
+
+I.4–5 City & Walls (Book I (PDF p.43))
+======================================
+
+**CHAPTER V — THE CITY WALLS.** Foundations are carried down to solid ground wider than the walls above; towers project beyond the line of wall at bowshot intervals so enemies attacking the curtain are exposed on both flanks. Round or polygonal towers resist battering rams far better than square corners; charred olive-wood beams tie inner and outer masonry faces across the earthen *agger*.

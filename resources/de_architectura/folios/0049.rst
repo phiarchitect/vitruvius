@@ -1,0 +1,9 @@
+:folio: 0049
+:page: Book III (PDF p.103)
+:language: en
+:unit: book_03_temples_ionic/ch01_symmetry_human_body
+
+III.1 Symmetry (Book III (PDF p.103))
+=====================================
+
+*3.* The central point of the human body is naturally the **navel**. If a man be placed flat on his back, with hands and feet extended, and a pair of compasses centred at his navel, the fingers and toes will touch the circumference of a **circle** described therefrom. And just as the body yields a circular outline, so too a **square** figure may be found from it: for the distance from the soles of the feet to the top of the head equals the breadth of the outstretched arms.

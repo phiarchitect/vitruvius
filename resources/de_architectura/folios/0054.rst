@@ -1,0 +1,9 @@
+:folio: 0054
+:page: Book III (PDF p.108)
+:language: en
+:unit: book_03_temples_ionic/ch02_classification_of_temples
+
+III.2 Temple Types (Book III (PDF p.108))
+=========================================
+
+Transition from temple plan typologies (Book III Ch. 2) to the five classes of temples according to intercolumniation (Book III Ch. 3).

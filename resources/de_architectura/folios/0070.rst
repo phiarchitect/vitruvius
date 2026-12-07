@@ -1,0 +1,9 @@
+:folio: 0070
+:page: Book III (PDF p.124)
+:language: en
+:unit: book_03_temples_ionic/ch05_ionic_order
+
+III.5 Ionic Order (Book III (PDF p.124))
+========================================
+
+*8–12.* **Entablature & Pediment:** Architrave height scales with column height (``1/2 D`` at 12–15 ft, ``1/13 H`` at 15–20 ft, ``1/12.5 H`` at 20–25 ft, ``1/12 H`` at 25–30 ft); three stepped *fasciae* (``3 : 4 : 5``); **Pediment tympanum height = ``1/9`` of the corona span**.

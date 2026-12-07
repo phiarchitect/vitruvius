@@ -1,0 +1,1 @@
+The classic canon of modular symmetry (*analogia*): temple proportions mirror the rational ratios of the well-shaped human body inscribed simultaneously in the circle (navel center) and square (height = arm span), grounded in the perfect numbers 6, 10, and 16.

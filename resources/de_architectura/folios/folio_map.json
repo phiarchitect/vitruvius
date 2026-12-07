@@ -1,0 +1,720 @@
+{
+  "edition": "de_architectura",
+  "title": "Marcus Vitruvius Pollio \u2014 De Architectura (Books I, III & IV)",
+  "sources": {
+    "morgan_1914": {
+      "file": "vitruviustenbook00vitruoft.pdf",
+      "ia_identifier": "vitruviustenbook00vitruoft",
+      "title": "Vitruvius: The Ten Books on Architecture (trans. Morris Hicky Morgan; illus. Herbert Langford Warren, Harvard University Press, 1914)",
+      "sha256": "f0aca39b0ca6fe6267abb1f44e587295548d75129cc1ab5c162e75df443e6be2"
+    },
+    "barbaro_1567": {
+      "file": "rbsc_blackader_i-dieci-libri-dell-architeturra_NA2515V8151567.pdf",
+      "ia_identifier": "McGillLibrary-rbsc_blackader_i-dieci-libri-dell-architeturra_NA2515V8151567-21033",
+      "title": "I dieci libri dell'architettura di M. Vitruvio (ed. Daniele Barbaro; woodcuts by Andrea Palladio, Venice, 1567)",
+      "sha256": "29f57bacf84ab973809d2c412b2300a4d09af9bb8ddec3104173d2b8a605e855"
+    }
+  },
+  "folios": {
+    "0001": {
+      "source": "barbaro_1567",
+      "pdf_page": 11,
+      "label": "1567 Title Frontispiece",
+      "width": 885,
+      "height": 1248
+    },
+    "0002": {
+      "source": "morgan_1914",
+      "pdf_page": 5,
+      "label": "Title Page (1914)",
+      "width": 786,
+      "height": 1306
+    },
+    "0003": {
+      "source": "morgan_1914",
+      "pdf_page": 6,
+      "label": "Copyright & Call No. NA2515",
+      "width": 786,
+      "height": 1306
+    },
+    "0004": {
+      "source": "morgan_1914",
+      "pdf_page": 7,
+      "label": "Preface p. iii",
+      "width": 786,
+      "height": 1306
+    },
+    "0005": {
+      "source": "morgan_1914",
+      "pdf_page": 8,
+      "label": "Preface p. iv",
+      "width": 784,
+      "height": 1342
+    },
+    "0006": {
+      "source": "morgan_1914",
+      "pdf_page": 9,
+      "label": "Preface p. v",
+      "width": 784,
+      "height": 1342
+    },
+    "0007": {
+      "source": "morgan_1914",
+      "pdf_page": 10,
+      "label": "Preface p. vi",
+      "width": 784,
+      "height": 1342
+    },
+    "0008": {
+      "source": "morgan_1914",
+      "pdf_page": 11,
+      "label": "Contents p. vii",
+      "width": 784,
+      "height": 1342
+    },
+    "0009": {
+      "source": "morgan_1914",
+      "pdf_page": 12,
+      "label": "Contents p. viii",
+      "width": 784,
+      "height": 1342
+    },
+    "0010": {
+      "source": "morgan_1914",
+      "pdf_page": 13,
+      "label": "Contents p. ix",
+      "width": 784,
+      "height": 1342
+    },
+    "0011": {
+      "source": "morgan_1914",
+      "pdf_page": 14,
+      "label": "Contents p. x",
+      "width": 784,
+      "height": 1342
+    },
+    "0012": {
+      "source": "morgan_1914",
+      "pdf_page": 15,
+      "label": "Illustrations p. xi",
+      "width": 784,
+      "height": 1342
+    },
+    "0013": {
+      "source": "morgan_1914",
+      "pdf_page": 16,
+      "label": "Illustrations p. xii",
+      "width": 784,
+      "height": 1342
+    },
+    "0014": {
+      "source": "morgan_1914",
+      "pdf_page": 17,
+      "label": "Illustrations p. xiii",
+      "width": 784,
+      "height": 1342
+    },
+    "0015": {
+      "source": "morgan_1914",
+      "pdf_page": 21,
+      "label": "Book I (PDF p.21)",
+      "width": 784,
+      "height": 1342
+    },
+    "0016": {
+      "source": "morgan_1914",
+      "pdf_page": 22,
+      "label": "Book I (PDF p.22)",
+      "width": 784,
+      "height": 1342
+    },
+    "0017": {
+      "source": "morgan_1914",
+      "pdf_page": 23,
+      "label": "Book I (PDF p.23)",
+      "width": 784,
+      "height": 1342
+    },
+    "0018": {
+      "source": "morgan_1914",
+      "pdf_page": 24,
+      "label": "Book I (PDF p.24)",
+      "width": 784,
+      "height": 1342
+    },
+    "0019": {
+      "source": "morgan_1914",
+      "pdf_page": 27,
+      "label": "Book I (PDF p.27)",
+      "width": 784,
+      "height": 1342
+    },
+    "0020": {
+      "source": "morgan_1914",
+      "pdf_page": 28,
+      "label": "Book I (PDF p.28)",
+      "width": 784,
+      "height": 1342
+    },
+    "0021": {
+      "source": "morgan_1914",
+      "pdf_page": 29,
+      "label": "Book I (PDF p.29)",
+      "width": 784,
+      "height": 1342
+    },
+    "0022": {
+      "source": "morgan_1914",
+      "pdf_page": 30,
+      "label": "Book I (PDF p.30)",
+      "width": 784,
+      "height": 1342
+    },
+    "0023": {
+      "source": "morgan_1914",
+      "pdf_page": 31,
+      "label": "Book I (PDF p.31)",
+      "width": 784,
+      "height": 1342
+    },
+    "0024": {
+      "source": "morgan_1914",
+      "pdf_page": 32,
+      "label": "Book I (PDF p.32)",
+      "width": 784,
+      "height": 1342
+    },
+    "0025": {
+      "source": "morgan_1914",
+      "pdf_page": 33,
+      "label": "Book I (PDF p.33)",
+      "width": 784,
+      "height": 1342
+    },
+    "0026": {
+      "source": "morgan_1914",
+      "pdf_page": 34,
+      "label": "Book I (PDF p.34)",
+      "width": 784,
+      "height": 1342
+    },
+    "0027": {
+      "source": "morgan_1914",
+      "pdf_page": 35,
+      "label": "Book I (PDF p.35)",
+      "width": 784,
+      "height": 1342
+    },
+    "0028": {
+      "source": "morgan_1914",
+      "pdf_page": 36,
+      "label": "Book I (PDF p.36)",
+      "width": 784,
+      "height": 1342
+    },
+    "0029": {
+      "source": "morgan_1914",
+      "pdf_page": 37,
+      "label": "Book I (PDF p.37)",
+      "width": 784,
+      "height": 1342
+    },
+    "0030": {
+      "source": "morgan_1914",
+      "pdf_page": 38,
+      "label": "Book I (PDF p.38)",
+      "width": 784,
+      "height": 1342
+    },
+    "0031": {
+      "source": "morgan_1914",
+      "pdf_page": 39,
+      "label": "Book I (PDF p.39)",
+      "width": 784,
+      "height": 1342
+    },
+    "0032": {
+      "source": "morgan_1914",
+      "pdf_page": 40,
+      "label": "Book I (PDF p.40)",
+      "width": 784,
+      "height": 1342
+    },
+    "0033": {
+      "source": "morgan_1914",
+      "pdf_page": 41,
+      "label": "Book I (PDF p.41)",
+      "width": 784,
+      "height": 1342
+    },
+    "0034": {
+      "source": "morgan_1914",
+      "pdf_page": 42,
+      "label": "Book I (PDF p.42)",
+      "width": 784,
+      "height": 1342
+    },
+    "0035": {
+      "source": "morgan_1914",
+      "pdf_page": 43,
+      "label": "Book I (PDF p.43)",
+      "width": 784,
+      "height": 1342
+    },
+    "0036": {
+      "source": "morgan_1914",
+      "pdf_page": 44,
+      "label": "Book I (PDF p.44)",
+      "width": 784,
+      "height": 1342
+    },
+    "0037": {
+      "source": "morgan_1914",
+      "pdf_page": 45,
+      "label": "Book I (PDF p.45)",
+      "width": 784,
+      "height": 1342
+    },
+    "0038": {
+      "source": "morgan_1914",
+      "pdf_page": 46,
+      "label": "Book I (PDF p.46)",
+      "width": 784,
+      "height": 1342
+    },
+    "0039": {
+      "source": "morgan_1914",
+      "pdf_page": 49,
+      "label": "Book I (PDF p.49)",
+      "width": 784,
+      "height": 1342
+    },
+    "0040": {
+      "source": "morgan_1914",
+      "pdf_page": 50,
+      "label": "Book I (PDF p.50)",
+      "width": 784,
+      "height": 1342
+    },
+    "0041": {
+      "source": "morgan_1914",
+      "pdf_page": 51,
+      "label": "Book I (PDF p.51)",
+      "width": 784,
+      "height": 1342
+    },
+    "0042": {
+      "source": "morgan_1914",
+      "pdf_page": 52,
+      "label": "Book I (PDF p.52)",
+      "width": 784,
+      "height": 1342
+    },
+    "0043": {
+      "source": "morgan_1914",
+      "pdf_page": 53,
+      "label": "Book I (PDF p.53)",
+      "width": 784,
+      "height": 1342
+    },
+    "0044": {
+      "source": "morgan_1914",
+      "pdf_page": 54,
+      "label": "Book I (PDF p.54)",
+      "width": 784,
+      "height": 1342
+    },
+    "0045": {
+      "source": "morgan_1914",
+      "pdf_page": 99,
+      "label": "Book III (PDF p.99)",
+      "width": 784,
+      "height": 1342
+    },
+    "0046": {
+      "source": "morgan_1914",
+      "pdf_page": 100,
+      "label": "Book III (PDF p.100)",
+      "width": 784,
+      "height": 1342
+    },
+    "0047": {
+      "source": "morgan_1914",
+      "pdf_page": 101,
+      "label": "Book III (PDF p.101)",
+      "width": 784,
+      "height": 1342
+    },
+    "0048": {
+      "source": "morgan_1914",
+      "pdf_page": 102,
+      "label": "Book III (PDF p.102)",
+      "width": 784,
+      "height": 1342
+    },
+    "0049": {
+      "source": "morgan_1914",
+      "pdf_page": 103,
+      "label": "Book III (PDF p.103)",
+      "width": 784,
+      "height": 1342
+    },
+    "0050": {
+      "source": "morgan_1914",
+      "pdf_page": 104,
+      "label": "Book III (PDF p.104)",
+      "width": 784,
+      "height": 1342
+    },
+    "0051": {
+      "source": "morgan_1914",
+      "pdf_page": 105,
+      "label": "Book III (PDF p.105)",
+      "width": 784,
+      "height": 1342
+    },
+    "0052": {
+      "source": "morgan_1914",
+      "pdf_page": 106,
+      "label": "Book III (PDF p.106)",
+      "width": 784,
+      "height": 1342
+    },
+    "0053": {
+      "source": "morgan_1914",
+      "pdf_page": 107,
+      "label": "Book III (PDF p.107)",
+      "width": 784,
+      "height": 1342
+    },
+    "0054": {
+      "source": "morgan_1914",
+      "pdf_page": 108,
+      "label": "Book III (PDF p.108)",
+      "width": 784,
+      "height": 1342
+    },
+    "0055": {
+      "source": "morgan_1914",
+      "pdf_page": 109,
+      "label": "Book III (PDF p.109)",
+      "width": 784,
+      "height": 1342
+    },
+    "0056": {
+      "source": "morgan_1914",
+      "pdf_page": 110,
+      "label": "Book III (PDF p.110)",
+      "width": 784,
+      "height": 1342
+    },
+    "0057": {
+      "source": "morgan_1914",
+      "pdf_page": 111,
+      "label": "Book III (PDF p.111)",
+      "width": 784,
+      "height": 1342
+    },
+    "0058": {
+      "source": "morgan_1914",
+      "pdf_page": 112,
+      "label": "Book III (PDF p.112)",
+      "width": 784,
+      "height": 1342
+    },
+    "0059": {
+      "source": "morgan_1914",
+      "pdf_page": 113,
+      "label": "Book III (PDF p.113)",
+      "width": 784,
+      "height": 1342
+    },
+    "0060": {
+      "source": "morgan_1914",
+      "pdf_page": 114,
+      "label": "Book III (PDF p.114)",
+      "width": 784,
+      "height": 1342
+    },
+    "0061": {
+      "source": "morgan_1914",
+      "pdf_page": 115,
+      "label": "Book III (PDF p.115)",
+      "width": 784,
+      "height": 1342
+    },
+    "0062": {
+      "source": "morgan_1914",
+      "pdf_page": 116,
+      "label": "Book III (PDF p.116)",
+      "width": 784,
+      "height": 1342
+    },
+    "0063": {
+      "source": "morgan_1914",
+      "pdf_page": 117,
+      "label": "Book III (PDF p.117)",
+      "width": 784,
+      "height": 1342
+    },
+    "0064": {
+      "source": "morgan_1914",
+      "pdf_page": 118,
+      "label": "Book III (PDF p.118)",
+      "width": 784,
+      "height": 1342
+    },
+    "0065": {
+      "source": "morgan_1914",
+      "pdf_page": 119,
+      "label": "Book III (PDF p.119)",
+      "width": 784,
+      "height": 1342
+    },
+    "0066": {
+      "source": "morgan_1914",
+      "pdf_page": 120,
+      "label": "Book III (PDF p.120)",
+      "width": 784,
+      "height": 1342
+    },
+    "0067": {
+      "source": "morgan_1914",
+      "pdf_page": 121,
+      "label": "Book III (PDF p.121)",
+      "width": 784,
+      "height": 1342
+    },
+    "0068": {
+      "source": "morgan_1914",
+      "pdf_page": 122,
+      "label": "Book III (PDF p.122)",
+      "width": 784,
+      "height": 1342
+    },
+    "0069": {
+      "source": "morgan_1914",
+      "pdf_page": 123,
+      "label": "Book III (PDF p.123)",
+      "width": 784,
+      "height": 1342
+    },
+    "0070": {
+      "source": "morgan_1914",
+      "pdf_page": 124,
+      "label": "Book III (PDF p.124)",
+      "width": 784,
+      "height": 1342
+    },
+    "0071": {
+      "source": "morgan_1914",
+      "pdf_page": 125,
+      "label": "Book III (PDF p.125)",
+      "width": 784,
+      "height": 1342
+    },
+    "0072": {
+      "source": "morgan_1914",
+      "pdf_page": 126,
+      "label": "Book III (PDF p.126)",
+      "width": 784,
+      "height": 1342
+    },
+    "0073": {
+      "source": "morgan_1914",
+      "pdf_page": 127,
+      "label": "Book III (PDF p.127)",
+      "width": 784,
+      "height": 1342
+    },
+    "0074": {
+      "source": "morgan_1914",
+      "pdf_page": 128,
+      "label": "Book III (PDF p.128)",
+      "width": 784,
+      "height": 1342
+    },
+    "0075": {
+      "source": "morgan_1914",
+      "pdf_page": 131,
+      "label": "Book IV (PDF p.131)",
+      "width": 784,
+      "height": 1342
+    },
+    "0076": {
+      "source": "morgan_1914",
+      "pdf_page": 132,
+      "label": "Book IV (PDF p.132)",
+      "width": 784,
+      "height": 1342
+    },
+    "0077": {
+      "source": "morgan_1914",
+      "pdf_page": 133,
+      "label": "Book IV (PDF p.133)",
+      "width": 784,
+      "height": 1342
+    },
+    "0078": {
+      "source": "morgan_1914",
+      "pdf_page": 134,
+      "label": "Book IV (PDF p.134)",
+      "width": 784,
+      "height": 1342
+    },
+    "0079": {
+      "source": "morgan_1914",
+      "pdf_page": 137,
+      "label": "Book IV (PDF p.137)",
+      "width": 784,
+      "height": 1342
+    },
+    "0080": {
+      "source": "morgan_1914",
+      "pdf_page": 138,
+      "label": "Book IV (PDF p.138)",
+      "width": 784,
+      "height": 1342
+    },
+    "0081": {
+      "source": "morgan_1914",
+      "pdf_page": 139,
+      "label": "Book IV (PDF p.139)",
+      "width": 784,
+      "height": 1342
+    },
+    "0082": {
+      "source": "morgan_1914",
+      "pdf_page": 140,
+      "label": "Book IV (PDF p.140)",
+      "width": 784,
+      "height": 1342
+    },
+    "0083": {
+      "source": "morgan_1914",
+      "pdf_page": 141,
+      "label": "Book IV (PDF p.141)",
+      "width": 784,
+      "height": 1342
+    },
+    "0084": {
+      "source": "morgan_1914",
+      "pdf_page": 142,
+      "label": "Book IV (PDF p.142)",
+      "width": 784,
+      "height": 1342
+    },
+    "0085": {
+      "source": "morgan_1914",
+      "pdf_page": 143,
+      "label": "Book IV (PDF p.143)",
+      "width": 784,
+      "height": 1342
+    },
+    "0086": {
+      "source": "morgan_1914",
+      "pdf_page": 144,
+      "label": "Book IV (PDF p.144)",
+      "width": 784,
+      "height": 1342
+    },
+    "0087": {
+      "source": "morgan_1914",
+      "pdf_page": 145,
+      "label": "Book IV (PDF p.145)",
+      "width": 784,
+      "height": 1342
+    },
+    "0088": {
+      "source": "morgan_1914",
+      "pdf_page": 146,
+      "label": "Book IV (PDF p.146)",
+      "width": 784,
+      "height": 1342
+    },
+    "0089": {
+      "source": "morgan_1914",
+      "pdf_page": 147,
+      "label": "Book IV (PDF p.147)",
+      "width": 784,
+      "height": 1342
+    },
+    "0090": {
+      "source": "morgan_1914",
+      "pdf_page": 148,
+      "label": "Book IV (PDF p.148)",
+      "width": 784,
+      "height": 1342
+    },
+    "0091": {
+      "source": "morgan_1914",
+      "pdf_page": 149,
+      "label": "Book IV (PDF p.149)",
+      "width": 784,
+      "height": 1342
+    },
+    "0092": {
+      "source": "morgan_1914",
+      "pdf_page": 150,
+      "label": "Book IV (PDF p.150)",
+      "width": 784,
+      "height": 1342
+    },
+    "0093": {
+      "source": "morgan_1914",
+      "pdf_page": 151,
+      "label": "Book IV (PDF p.151)",
+      "width": 784,
+      "height": 1342
+    },
+    "0094": {
+      "source": "morgan_1914",
+      "pdf_page": 152,
+      "label": "Book IV (PDF p.152)",
+      "width": 784,
+      "height": 1342
+    },
+    "0095": {
+      "source": "morgan_1914",
+      "pdf_page": 153,
+      "label": "Book IV (PDF p.153)",
+      "width": 784,
+      "height": 1342
+    },
+    "0096": {
+      "source": "morgan_1914",
+      "pdf_page": 154,
+      "label": "Book IV (PDF p.154)",
+      "width": 784,
+      "height": 1342
+    },
+    "0097": {
+      "source": "morgan_1914",
+      "pdf_page": 157,
+      "label": "Book IV (PDF p.157)",
+      "width": 784,
+      "height": 1342
+    },
+    "0098": {
+      "source": "morgan_1914",
+      "pdf_page": 158,
+      "label": "Book IV (PDF p.158)",
+      "width": 784,
+      "height": 1342
+    },
+    "0099": {
+      "source": "morgan_1914",
+      "pdf_page": 159,
+      "label": "Book IV (PDF p.159)",
+      "width": 784,
+      "height": 1342
+    },
+    "0100": {
+      "source": "morgan_1914",
+      "pdf_page": 160,
+      "label": "Book IV (PDF p.160)",
+      "width": 784,
+      "height": 1342
+    }
+  }
+}

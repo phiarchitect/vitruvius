@@ -1,0 +1,20 @@
+{
+  "folio": "0041",
+  "page": "Book I (PDF p.51)",
+  "unit": "book_01_principles/ch06_07_winds_and_streets",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0041.g1.png",
+      "bbox": [
+        47,
+        255,
+        690,
+        899
+      ],
+      "caption": "Diagram of the Winds (24-wind rose after Fra Giocondo, Venice 1511; Vitruvius Book I Ch. 6).",
+      "publish_png": true
+    }
+  ]
+}

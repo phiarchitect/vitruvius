@@ -1,0 +1,9 @@
+:folio: 0040
+:page: Book I (PDF p.50)
+:language: en
+:unit: book_01_principles/ch06_07_winds_and_streets
+
+I.6–7 Wind Rose (Book I (PDF p.50))
+===================================
+
+*Folio ``0040`` (Book I (PDF p.50)):* Vitruvius Book I, Chapters 6–7: physical theory of winds (illustrated by the bronze *aeolipile*), Eratosthenes's measurement of the earth's circumference (252,000 stadia), the gnomon meridian construction, and civic temple siting.

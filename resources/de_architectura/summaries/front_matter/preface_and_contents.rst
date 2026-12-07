@@ -1,0 +1,1 @@
+Albert A. Howard's 1914 Preface detailing Morgan's translation from Valentin Rose's 1899 Leipzig Latin text and Herbert Langford Warren's architectural drawings, followed by the complete ten-book Contents and List of Illustrations.

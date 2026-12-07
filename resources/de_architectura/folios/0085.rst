@@ -1,0 +1,9 @@
+:folio: 0085
+:page: Book IV (PDF p.143)
+:language: en
+:unit: book_04_orders_temples/ch03_doric_temples
+
+IV.3 Doric Order (Book IV (PDF p.143))
+======================================
+
+**Comparative Plate — Vitruvius' Doric Order vs. Temple of Hercules at Cori & Theatre of Marcellus (Morgan & Warren, p. 111; rotated upright).** Shows the exact ``14 M`` column scale, ``1 M`` architrave, ``1½ M`` triglyph/metope frieze, and ``1/2 M`` cornice.

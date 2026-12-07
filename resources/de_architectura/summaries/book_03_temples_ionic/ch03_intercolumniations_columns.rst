@@ -1,0 +1,1 @@
+The five canonical intercolumniation species — Pycnostyle (1½ D), Systyle (2 D), Eustyle (2¼ D side / 3 D center), Diastyle (3 D), and Araeostyle (> 3 D, timber beams) — exact Eustyle facade module sums (11½, 18, 24½ D), and height-dependent optical shaft diminution.

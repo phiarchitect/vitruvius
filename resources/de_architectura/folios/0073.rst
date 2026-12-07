@@ -1,0 +1,9 @@
+:folio: 0073
+:page: Book III (PDF p.127)
+:language: en
+:unit: book_03_temples_ionic/ch05_ionic_order
+
+III.5 Ionic Order (Book III (PDF p.127))
+========================================
+
+*13–15.* **Optical Tilt & 24 Flutes:** Entablature faces incline forward ``1/12`` of their height to counter foreshortening; Ionic shafts receive **24 semicircular flutes** separated by flat fillets.

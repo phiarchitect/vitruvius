@@ -1,0 +1,1 @@
+Vitruvius dedicates the Ten Books to Imperator Caesar Augustus and defines architecture as the union of Practice (fabrica) and Theory (ratiocinatio), requiring geometry, optics, arithmetic, history, philosophy, music, medicine, law, and astronomy.

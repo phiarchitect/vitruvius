@@ -1,0 +1,20 @@
+{
+  "folio": "0035",
+  "page": "Book I (PDF p.43)",
+  "unit": "book_01_principles/ch04_05_city_site_and_walls",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0035.g1.png",
+      "bbox": [
+        63,
+        188,
+        698,
+        819
+      ],
+      "caption": "Construction of City Walls with defensive towers and earthen agger (Vitruvius Book I Ch. 5; Morgan & Warren, 1914).",
+      "publish_png": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "folio": "0055",
+  "page": "Book III (PDF p.109)",
+  "unit": "book_03_temples_ionic/ch03_intercolumniations_columns",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0055.g1.png",
+      "bbox": [
+        55,
+        242,
+        698,
+        1127
+      ],
+      "caption": "Classification of Temples according to Intercolumniation: Pycnostyle (1\u00bd D), Systyle (2 D), Diastyle (3 D), and Araeostyle (> 3 D) (Book III Ch. 3).",
+      "publish_png": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+:folio: 0001
+:page: 1567 Title Frontispiece
+:language: en
+:unit: front_matter/frontispiece_and_title
+
+Barbaro–Palladio (1567) Frontispiece & Morgan (1914) Title Page
+===============================================================
+
+**I DIECI LIBRI DELL'ARCHITETTVRA DI M. VITRVVIO**, *Tradotti & commentati da Mons. Daniel Barbaro eletto Patriarca d'Aquileia, da lui riueduti & ampliati; & hora in piu commoda forma ridotti.* IN VENETIA, Appresso Francesco de' Franceschi Senese, & Giouanni Chrieger Alemano Compagni, **M D LXVII** (1567). Architectural woodcut frontispiece designed by **Andrea Palladio**, framing the personification of Architecture beneath a triumphal Corinthian arch flanked by the liberal arts holding compasses, level, and square.

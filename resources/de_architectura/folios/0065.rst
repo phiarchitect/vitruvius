@@ -1,0 +1,9 @@
+:folio: 0065
+:page: Book III (PDF p.119)
+:language: en
+:unit: book_03_temples_ionic/ch04_foundations_substructures
+
+III.4 Foundations (Book III (PDF p.119))
+========================================
+
+*5.* **Scamilli Impares:** The level of the stylobate must be increased along the middle by *scamilli impares*, for if laid perfectly level it looks hollowed (*alveolatus*) to the eye.

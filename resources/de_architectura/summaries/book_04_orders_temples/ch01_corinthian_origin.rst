@@ -1,0 +1,1 @@
+Vitruvius narrates the mythic-proportional origins of the Doric (male foot 1:6 -> 1:7), Ionic (matronly slenderness 1:8 with curled volutes), and Corinthian (Callimachus's acanthus basket at Corinth, capital height = 1 D).

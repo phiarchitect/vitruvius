@@ -1,0 +1,1 @@
+This chapter is the lexical origin of the term **Order** (*ordinatio*, Greek *τάξις*) in Western architecture: modular due measure of the members (*quantitas* / *ποσότης*) gathered into a single rational unit governing the whole.

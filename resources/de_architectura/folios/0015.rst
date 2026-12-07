@@ -1,0 +1,9 @@
+:folio: 0015
+:page: Book I (PDF p.21)
+:language: en
+:unit: book_01_principles/ch01_education_of_architect
+
+Book I Preface & Ch. 1 — The Education of the Architect
+=======================================================
+
+**BOOK I — PREFACE.** Addressed to **Imperator Caesar** (Augustus): witnessing the Roman world pacified and monumental public building programs rising across the empire, Vitruvius presents a complete, orderly treatise disclosing all the principles of the architectural art.

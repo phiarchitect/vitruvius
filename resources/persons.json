@@ -1,0 +1,10 @@
+{
+  "persons": [
+    {
+      "id": "primary-author",
+      "name": "Marcus Vitruvius Pollio",
+      "role": "Primary Author",
+      "work": "The Ten Books on Architecture"
+    }
+  ]
+}

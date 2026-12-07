@@ -1,0 +1,1 @@
+Vitruvius defines the six foundational principles of architectural order: Order (Ordinatio / taxis), Arrangement (Dispositio / diathesis — plan, elevation, perspective), Eurythmy, Symmetry, Propriety (Decor), and Economy (Distributio).

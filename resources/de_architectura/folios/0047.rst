@@ -1,0 +1,9 @@
+:folio: 0047
+:page: Book III (PDF p.101)
+:language: en
+:unit: book_03_temples_ionic/ch01_symmetry_human_body
+
+III.1 Symmetry (Book III (PDF p.101))
+=====================================
+
+*Folio ``0047`` (Book III (PDF p.101)):* Vitruvius Book III Introduction and Chapter 1 (*On Symmetry in Temples and in the Human Body*): fame of modest artists vs. self-promoters, anatomical fractions, circular and square inscription, and modular number theory (6, 10, 16).

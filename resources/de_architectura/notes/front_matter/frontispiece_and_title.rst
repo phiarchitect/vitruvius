@@ -1,0 +1,1 @@
+Bridges the two principal illustrated witnesses of Vitruvius: Daniele Barbaro's 1567 Venetian edition illustrated by Andrea Palladio (McGill Blackader-Lauterman Rare Books copy, ``NA2515 V815 1567``) and Morris Hicky Morgan's 1914 Harvard English translation illustrated under Herbert Langford Warren (``vitruviustenbook00vitruoft``, stamped ``NA 2515 V7 1914``).

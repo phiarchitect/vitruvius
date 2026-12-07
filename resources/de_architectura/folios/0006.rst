@@ -1,0 +1,9 @@
+:folio: 0006
+:page: Preface p. v
+:language: en
+:unit: front_matter/preface_and_contents
+
+Preface & Contents (Preface p. v)
+=================================
+
+*Folio ``0006`` (Preface p. v):* Morgan (1914) preliminary apparatus (Preface pp. iii–vi, Ten-Book Contents pp. vii–x, and Herbert Langford Warren's List of Illustrations pp. xi–xiii), establishing the textual basis (Rose 1899) and the comparative drawing program across Books I, III, and IV.

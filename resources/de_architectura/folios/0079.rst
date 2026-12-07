@@ -1,0 +1,9 @@
+:folio: 0079
+:page: Book IV (PDF p.137)
+:language: en
+:unit: book_04_orders_temples/ch01_corinthian_origin
+
+IV.1 Corinthian (Book IV (PDF p.137))
+=====================================
+
+*11–12.* **Corinthian Capital Proportions:** Total capital height (including abacus) = ``1 D``; abacus diagonal = ``2 D``; abacus height = ``1/7`` capital height; remaining ``6/7`` divided into two tiers of acanthus leaves and scrolling corner volutes (*helices*) topped by a central blossom.

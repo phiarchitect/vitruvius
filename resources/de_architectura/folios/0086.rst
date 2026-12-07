@@ -1,0 +1,9 @@
+:folio: 0086
+:page: Book IV (PDF p.144)
+:language: en
+:unit: book_04_orders_temples/ch03_doric_temples
+
+IV.3 Doric Order (Book IV (PDF p.144))
+======================================
+
+*4–6.* **Triglyphs, Square Metopes & Semimetopes:** Triglyphs measure ``1½ M`` high × ``1 M`` wide (divided into 6 parts: femora, bevelled channels, semichannels). Place one triglyph centered over every column (including corners!), **two** over side intercolumniations (``7½ M`` axial), and **three** over front/rear central bays (``10 M`` axial), leaving square ``1½ M × 1½ M`` metopes throughout and ``1/2 M`` semimetopes at the outer corners! Corona height = ``1/2 M`` with ``2/3 M`` projection and 6 × 3 *guttae*.

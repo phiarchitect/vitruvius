@@ -1,0 +1,20 @@
+{
+  "folio": "0001",
+  "page": "1567 Title Frontispiece",
+  "unit": "front_matter/frontispiece_and_title",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0001.g1.png",
+      "bbox": [
+        18,
+        100,
+        735,
+        1061
+      ],
+      "caption": "Andrea Palladio's architectural woodcut frontispiece for Daniele Barbaro's Venetian Vitruvius (Venice: Francesco de' Franceschi & Giovanni Chrieger, 1567; McGill Blackader-Lauterman copy NA2515 V815 1567).",
+      "publish_png": true
+    }
+  ]
+}

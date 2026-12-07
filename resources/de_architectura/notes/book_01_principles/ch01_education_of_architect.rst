@@ -1,0 +1,1 @@
+Book I, Ch. 1.1–3 establishes the twin foundation ``fabrica et ratiocinatio`` (*practice and theory*): the architect who combines manual mastery with mathematical demonstration achieves authority, distinguishing *the thing signified* (*quod significatur*) from *that which gives it significance* (*quod significat*).

@@ -1,0 +1,9 @@
+:folio: 0100
+:page: Book IV (PDF p.160)
+:language: en
+:unit: book_04_orders_temples/ch07_09_tuscan_circular_altars
+
+IV.7–9 Tuscan & Circular (Book IV (PDF p.160))
+==============================================
+
+*Folio ``0100`` (Book IV (PDF p.160)):* Vitruvius Book IV, Chapters 7–9 (*Tuscan Temples*, *Circular Temples*, and *Altars*): Italic timber-framed temple geometry, monopteral/peripteral rotundas, hybrid temple adaptations, and liturgical altar heights.

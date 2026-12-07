@@ -1,0 +1,9 @@
+:folio: 0066
+:page: Book III (PDF p.120)
+:language: en
+:unit: book_03_temples_ionic/ch05_ionic_order
+
+Book III, Ch. 5 — The Ionic Order: Base, Volute Capital, Entablature & Pediment
+===============================================================================
+
+**CHAPTER V — PROPORTIONS OF THE BASE, CAPITALS, AND ENTABLATURE IN THE IONIC ORDER.** *1–3.* Base height = ``1/2 D``, breadth = ``1 3/8 D`` (or ``1 1/2 D`` for Attic base: plinth ``1/3`` base height, remaining ``2/3`` split into upper torus ``3``, scotia + fillets ``2``, lower torus ``4`` parts; Asiatic Ionic base with double scotia and astragals).

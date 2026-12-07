@@ -1,0 +1,11 @@
+:folio: 0048
+:page: Book III (PDF p.102)
+:language: en
+:unit: book_03_temples_ionic/ch01_symmetry_human_body
+
+III.1 Symmetry (Book III (PDF p.102))
+=====================================
+
+**CHAPTER I — ON SYMMETRY: IN TEMPLES AND IN THE HUMAN BODY.** *1.* The design of a temple depends on **symmetry**, the principles of which must be most carefully observed by the architect. They are due to **proportion**, in Greek *ἀναλογία*. Proportion is a correspondence among the measures of the members of an entire work, and of the whole to a certain part selected as standard.
+
+*2.* Nature has designed the human body so that the face from chin to hairline is ``1/10`` of total height, the open hand ``1/10``, the head ``1/8``, the foot ``1/6``, the forearm ``1/4``, and the breast ``1/4``.

@@ -1,0 +1,1 @@
+Morgan's translation follows Valentin Rose's critical second Latin edition (Leipzig, 1899), deliberately preserving Vitruvius's concise, unornamented Roman engineering prose rather than dressing it in Ciceronian rhetoric. Herbert Langford Warren prepared comparative measured drawings across Books I–VI.

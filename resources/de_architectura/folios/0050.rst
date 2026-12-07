@@ -1,0 +1,9 @@
+:folio: 0050
+:page: Book III (PDF p.104)
+:language: en
+:unit: book_03_temples_ionic/ch01_symmetry_human_body
+
+III.1 Symmetry (Book III (PDF p.104))
+=====================================
+
+*5–8.* The ancients derived the fundamental units of measure — finger (*digitus*), palm, foot, and cubit — from the human body and distributed them into the **perfect numbers**: ``10`` (Plato's *τέλειον*, sum of fingers), ``6`` (mathematicians' perfect number, ``1 + 2 + 3 = 6``), and ``16`` (combined Roman foot of 16 digits).

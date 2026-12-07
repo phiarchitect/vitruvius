@@ -1,0 +1,1 @@
+Environmental siting of cities by climate, water, and fauna, followed by structural engineering of circular and polygonal city walls, projecting towers spaced within bowshot, and olive-wood tie-beams.

@@ -1,0 +1,1 @@
+Folios ``0048``–`0051` (Morgan pp. 72–75) form the exact textual source of Leonardo da Vinci's *Vitruvian Man*: face = 1/10 height, head = 1/8, foot = 1/6, cubit = 1/4; navel at the center of the circle touching fingertips and toes; outstretched span equal to height forming a square.

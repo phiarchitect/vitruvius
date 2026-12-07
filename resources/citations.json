@@ -1,0 +1,10 @@
+{
+  "citations": [
+    {
+      "id": "primary-work",
+      "author": "Marcus Vitruvius Pollio",
+      "title": "The Ten Books on Architecture",
+      "repository": "phiarchitect/vitruvius"
+    }
+  ]
+}

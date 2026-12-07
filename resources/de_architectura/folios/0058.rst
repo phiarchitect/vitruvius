@@ -1,0 +1,9 @@
+:folio: 0058
+:page: Book III (PDF p.112)
+:language: en
+:unit: book_03_temples_ionic/ch03_intercolumniations_columns
+
+III.3 Intercolumniations (Book III (PDF p.112))
+===============================================
+
+*7–9.* **Exact Eustyle Module Rule:** Divide the temple front into **``11½`` parts** for tetrastyle (``4`` columns), **``18`` parts** for hexastyle (``6`` columns), or **``24½`` parts** for octastyle (``8`` columns). Take one part as the module (``1 D`` = lower column thickness); side intercolumniations = ``2¼ D``; middle front/rear intercolumniations = ``3 D``; column height = ``9½ D``.

@@ -1,0 +1,20 @@
+{
+  "folio": "0019",
+  "page": "Book I (PDF p.27)",
+  "unit": "book_01_principles/ch01_education_of_architect",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0019.g1.png",
+      "bbox": [
+        63,
+        121,
+        706,
+        966
+      ],
+      "caption": "Caryatides from the Erechtheum and Treasury of the Cnidians (Morgan & Warren, 1914, Book I Ch. 1).",
+      "publish_png": true
+    }
+  ]
+}

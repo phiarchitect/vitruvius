@@ -1,0 +1,9 @@
+:folio: 0091
+:page: Book IV (PDF p.149)
+:language: en
+:unit: book_04_orders_temples/ch04_06_cella_orientation_doors
+
+IV.4–6 Cella & Doors (Book IV (PDF p.149))
+==========================================
+
+**CHAPTER VI — THE DOORWAYS OF TEMPLES.** Three canonical doorway orders — **Doric**, **Ionic**, and **Attic**: aperture height = ``5/7`` of the height from pavement to ceiling beams; width = ``5/12`` of aperture height (with subtle upward taper by height); molded architrave jambs, *hyperthyrum*, consoles (*parotides*), and paneled valves.

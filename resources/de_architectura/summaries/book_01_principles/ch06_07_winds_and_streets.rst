@@ -1,0 +1,1 @@
+Vitruvius's geometric gnomon-and-compass construction of the Eight-Wind Octagon (Septentrio, Aquilo, Solanus, Eurus, Auster, Africus, Favonius, Caurus), angling city streets halfway between prevailing winds, and siting civic forums and temples.

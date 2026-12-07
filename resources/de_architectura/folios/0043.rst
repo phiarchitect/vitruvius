@@ -1,0 +1,9 @@
+:folio: 0043
+:page: Book I (PDF p.53)
+:language: en
+:unit: book_01_principles/ch06_07_winds_and_streets
+
+I.6–7 Wind Rose (Book I (PDF p.53))
+===================================
+
+**CHAPTER VII — THE SITES FOR PUBLIC BUILDINGS.** Having laid out alleys and streets, choose sites for the forum (near the harbour in coastal cities, or at the centre inland) and temples for protective deities (Jupiter, Juno, and Minerva on the highest eminence; Mercury in the forum; Apollo and Bacchus near the theatre; Mars and Venus outside the walls).

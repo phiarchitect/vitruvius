@@ -1,0 +1,9 @@
+:folio: 0094
+:page: Book IV (PDF p.152)
+:language: en
+:unit: book_04_orders_temples/ch04_06_cella_orientation_doors
+
+IV.4–6 Cella & Doors (Book IV (PDF p.152))
+==========================================
+
+*Folio ``0094`` (Book IV (PDF p.152)):* Vitruvius Book IV, Chapters 4–6 (*The Cella and Pronaos*, *How the Temple Should Face*, and *The Doorways of Temples*): interior wall thicknesses, fluted interior columns, solar axis orientation, and exact doorway geometry.

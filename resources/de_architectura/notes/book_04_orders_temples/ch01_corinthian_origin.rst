@@ -1,0 +1,1 @@
+Folio ``0079`` (Morgan p. 105) illustrates Vitruvius's ``1 D`` Corinthian capital alongside the temples of Vesta at Tivoli and Rome, Minerva at Assisi, and Castor & Pollux at Cori (compare Vignola's taller ``2 1/3 M = 7/6 D`` capital in ``phiarchitect/vignola``).

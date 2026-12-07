@@ -1,0 +1,20 @@
+{
+  "folio": "0052",
+  "page": "Book III (PDF p.106)",
+  "unit": "book_03_temples_ionic/ch02_classification_of_temples",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0052.g1.png",
+      "bbox": [
+        63,
+        148,
+        690,
+        1074
+      ],
+      "caption": "Classification of Temples according to column arrangement: in antis, prostyle, amphiprostyle, peripteral, pseudodipteral, dipteral (Book III Ch. 2).",
+      "publish_png": true
+    }
+  ]
+}

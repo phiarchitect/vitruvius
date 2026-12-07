@@ -1,0 +1,993 @@
+{
+  "schema": "geometor.scriptorium.structure_map.v1",
+  "edition": "de_architectura",
+  "book_docsrc": "de_architectura",
+  "witness": "Morgan & Warren (Harvard University Press, 1914 \u2014 IA vitruviustenbook00vitruoft) + Barbaro & Palladio (Venice, 1567 \u2014 McGill NA2515 V815 1567)",
+  "total_folios": 100,
+  "collections": [
+    {
+      "path": "",
+      "type": "book",
+      "navigation": "header",
+      "order": 1,
+      "nav_title": "De Architectura",
+      "breadcrumb_title": "De Architectura",
+      "title": "De Architectura \u2014 The Ten Books on Architecture (Books I, III & IV)",
+      "book_title": "De Architectura (Books I, III & IV)",
+      "book_subtitle": "Principles of Architectural Order, Five Intercolumniations & the Classical Temple Orders",
+      "author": "Marcus Vitruvius Pollio",
+      "year": "ca. 30\u201315 BCE",
+      "year_label": "Rome (ca. 15 BCE) \u00b7 Palladio (1567) & Morgan (1914)",
+      "languages": "English (Morgan 1914) \u00b7 Italian Frontispiece (Barbaro\u2013Palladio 1567)",
+      "tracks": "English: index | Summary: summary",
+      "kicker": "Classical Architectural Orders \u00b7 ca. 15 BCE",
+      "excerpt": "Antiquity's sole surviving architectural treatise \u2014 capturing Books I (Six Principles, Triad & Wind Rose), III (Vitruvian Symmetry, Five Intercolumniations & Ionic Order), and IV (Corinthian, Doric Triglyph Module & Tuscan Temples) paired with exact 2D/3D temple models.",
+      "card_image": "front_matter/frontispiece_and_title/0001.g1.png",
+      "media_style": "dark-plate",
+      "featured": "true",
+      "title_page_lines": [
+        "**MARCUS VITRUVIUS POLLIO \u00b7 DE ARCHITECTURA**",
+        "THE TEN BOOKS ON ARCHITECTURE \u2014 BOOKS I, III & IV",
+        "|",
+        "Barbaro\u2013Palladio (Venice, 1567) & Morgan\u2013Warren (Harvard, 1914 \u00b7 LCC ``NA2515``)"
+      ],
+      "intro": [
+        "Composed for Imperator Caesar Augustus around 30\u201315 BCE, **Vitruvius's *De Architectura*** is the foundational text of Western architectural order \u2014 defining *ordinatio*, *symmetria*, *firmitas\u2013utilitas\u2013venustas*, the five intercolumniation species, and the modular proportions of the Doric, Ionic, Corinthian, and Tuscan temples.",
+        "This Digital Scriptorium edition captures **Books I, III, and IV** across **100 archival folios** and **17 dark-plate measured drawings** (uniting Andrea Palladio's 1567 Venetian woodcut frontispiece with Morris Hicky Morgan and Herbert Langford Warren's 1914 Harvard illustrated edition, including Warren's side-by-side comparison of Vitruvius and Vignola's Ionic Order), paired with exact ``Fraction`` 2D models and watertight 3D IngeTrazo/FreeCAD temple porticos in ``phiarchitect.vitruvius.models``."
+      ],
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "front_matter",
+      "title": "Frontispiece, Title Page, Preface & Contents",
+      "nav_title": "Front Matter",
+      "order": 1,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Palladio's 1567 Venetian architectural frontispiece, Morgan's 1914 Harvard title page stamped NA2515 V7 1914, Preface, Ten-Book Contents, and List of Illustrations.",
+      "intro": "Archival preliminaries anchoring the dual primary witnesses (Barbaro\u2013Palladio 1567 and Morgan\u2013Warren 1914) and linking directly to Library of Congress Schedule ``NA2515``.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "book_01_principles",
+      "title": "Book I \u2014 Architectural Principles, Triad & Urban Wind Rose",
+      "nav_title": "Book I (Principles)",
+      "order": 2,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Education of the architect (fabrica & ratiocinatio), six principles of order (ordinatio through distributio), firmitas/utilitas/venustas, city walls, and the geometric Eight-Wind street grid.",
+      "intro": "Book I lays the philosophical, mathematical, and environmental foundations of architecture before turning to materials and temple geometry.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "book_03_temples_ionic",
+      "title": "Book III \u2014 Symmetry, Five Intercolumniations & the Ionic Order",
+      "nav_title": "Book III (Ionic)",
+      "order": 3,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Human-body modular symmetry (circle & square), seven temple plans, five intercolumniations (Pycnostyle through Araeostyle; Hermogenes's Eustyle 11\u00bd/18/24\u00bd D), scamilli impares, and the Ionic Order compared with Vignola.",
+      "intro": "Book III establishes exact modular proportion across the human body, colonnade spacing, optical column diminution, and the Ionic Order.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "book_04_orders_temples",
+      "title": "Book IV \u2014 Corinthian, Doric, Tuscan & Circular Temples",
+      "nav_title": "Book IV (Doric & Orders)",
+      "order": 4,
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Origins of the three Greek orders, Callimachus's Corinthian capital, timber tectonic origins of triglyphs/dentils, exact Doric modular sums (27/42/19\u00bd/29\u00bd M), doorways, Tuscan temples, and circular rotundas.",
+      "intro": "Book IV completes Vitruvius's canon of sacred architectural orders, codifying Doric triglyph-metope geometry and the Italic Tuscan temple.",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ],
+  "folios": {
+    "0001": {
+      "kind": "content",
+      "unit": "front_matter/frontispiece_and_title",
+      "page": "1567 Title Frontispiece",
+      "nav_title": "Frontispiece & Title",
+      "order": 1,
+      "language": "en",
+      "title": "Barbaro\u2013Palladio (1567) Frontispiece & Morgan (1914) Title Page"
+    },
+    "0002": {
+      "kind": "content",
+      "unit": "front_matter/frontispiece_and_title",
+      "page": "Title Page (1914)",
+      "nav_title": "Frontispiece & Title",
+      "order": 1,
+      "language": "en",
+      "title": "Barbaro\u2013Palladio (1567) Frontispiece & Morgan (1914) Title Page"
+    },
+    "0003": {
+      "kind": "content",
+      "unit": "front_matter/frontispiece_and_title",
+      "page": "Copyright & Call No. NA2515",
+      "nav_title": "Frontispiece & Title",
+      "order": 1,
+      "language": "en",
+      "title": "Barbaro\u2013Palladio (1567) Frontispiece & Morgan (1914) Title Page"
+    },
+    "0004": {
+      "kind": "content",
+      "unit": "front_matter/preface_and_contents",
+      "page": "Preface p. iii",
+      "nav_title": "Preface & Contents",
+      "order": 2,
+      "language": "en",
+      "title": "Preface, Table of Contents & List of Illustrations (pp. iii\u2013xiii)"
+    },
+    "0005": {
+      "kind": "content",
+      "unit": "front_matter/preface_and_contents",
+      "page": "Preface p. iv",
+      "nav_title": "Preface & Contents",
+      "order": 2,
+      "language": "en",
+      "title": "Preface, Table of Contents & List of Illustrations (pp. iii\u2013xiii)"
+    },
+    "0006": {
+      "kind": "content",
+      "unit": "front_matter/preface_and_contents",
+      "page": "Preface p. v",
+      "nav_title": "Preface & Contents",
+      "order": 2,
+      "language": "en",
+      "title": "Preface, Table of Contents & List of Illustrations (pp. iii\u2013xiii)"
+    },
+    "0007": {
+      "kind": "content",
+      "unit": "front_matter/preface_and_contents",
+      "page": "Preface p. vi",
+      "nav_title": "Preface & Contents",
+      "order": 2,
+      "language": "en",
+      "title": "Preface, Table of Contents & List of Illustrations (pp. iii\u2013xiii)"
+    },
+    "0008": {
+      "kind": "content",
+      "unit": "front_matter/preface_and_contents",
+      "page": "Contents p. vii",
+      "nav_title": "Preface & Contents",
+      "order": 2,
+      "language": "en",
+      "title": "Preface, Table of Contents & List of Illustrations (pp. iii\u2013xiii)"
+    },
+    "0009": {
+      "kind": "content",
+      "unit": "front_matter/preface_and_contents",
+      "page": "Contents p. viii",
+      "nav_title": "Preface & Contents",
+      "order": 2,
+      "language": "en",
+      "title": "Preface, Table of Contents & List of Illustrations (pp. iii\u2013xiii)"
+    },
+    "0010": {
+      "kind": "content",
+      "unit": "front_matter/preface_and_contents",
+      "page": "Contents p. ix",
+      "nav_title": "Preface & Contents",
+      "order": 2,
+      "language": "en",
+      "title": "Preface, Table of Contents & List of Illustrations (pp. iii\u2013xiii)"
+    },
+    "0011": {
+      "kind": "content",
+      "unit": "front_matter/preface_and_contents",
+      "page": "Contents p. x",
+      "nav_title": "Preface & Contents",
+      "order": 2,
+      "language": "en",
+      "title": "Preface, Table of Contents & List of Illustrations (pp. iii\u2013xiii)"
+    },
+    "0012": {
+      "kind": "content",
+      "unit": "front_matter/preface_and_contents",
+      "page": "Illustrations p. xi",
+      "nav_title": "Preface & Contents",
+      "order": 2,
+      "language": "en",
+      "title": "Preface, Table of Contents & List of Illustrations (pp. iii\u2013xiii)"
+    },
+    "0013": {
+      "kind": "content",
+      "unit": "front_matter/preface_and_contents",
+      "page": "Illustrations p. xii",
+      "nav_title": "Preface & Contents",
+      "order": 2,
+      "language": "en",
+      "title": "Preface, Table of Contents & List of Illustrations (pp. iii\u2013xiii)"
+    },
+    "0014": {
+      "kind": "content",
+      "unit": "front_matter/preface_and_contents",
+      "page": "Illustrations p. xiii",
+      "nav_title": "Preface & Contents",
+      "order": 2,
+      "language": "en",
+      "title": "Preface, Table of Contents & List of Illustrations (pp. iii\u2013xiii)"
+    },
+    "0015": {
+      "kind": "content",
+      "unit": "book_01_principles/ch01_education_of_architect",
+      "page": "Book I (PDF p.21)",
+      "nav_title": "I.1 Education",
+      "order": 1,
+      "language": "en",
+      "title": "Book I Preface & Ch. 1 \u2014 The Education of the Architect"
+    },
+    "0016": {
+      "kind": "content",
+      "unit": "book_01_principles/ch01_education_of_architect",
+      "page": "Book I (PDF p.22)",
+      "nav_title": "I.1 Education",
+      "order": 1,
+      "language": "en",
+      "title": "Book I Preface & Ch. 1 \u2014 The Education of the Architect"
+    },
+    "0017": {
+      "kind": "content",
+      "unit": "book_01_principles/ch01_education_of_architect",
+      "page": "Book I (PDF p.23)",
+      "nav_title": "I.1 Education",
+      "order": 1,
+      "language": "en",
+      "title": "Book I Preface & Ch. 1 \u2014 The Education of the Architect"
+    },
+    "0018": {
+      "kind": "content",
+      "unit": "book_01_principles/ch01_education_of_architect",
+      "page": "Book I (PDF p.24)",
+      "nav_title": "I.1 Education",
+      "order": 1,
+      "language": "en",
+      "title": "Book I Preface & Ch. 1 \u2014 The Education of the Architect"
+    },
+    "0019": {
+      "kind": "content",
+      "unit": "book_01_principles/ch01_education_of_architect",
+      "page": "Book I (PDF p.27)",
+      "nav_title": "I.1 Education",
+      "order": 1,
+      "language": "en",
+      "title": "Book I Preface & Ch. 1 \u2014 The Education of the Architect"
+    },
+    "0020": {
+      "kind": "content",
+      "unit": "book_01_principles/ch01_education_of_architect",
+      "page": "Book I (PDF p.28)",
+      "nav_title": "I.1 Education",
+      "order": 1,
+      "language": "en",
+      "title": "Book I Preface & Ch. 1 \u2014 The Education of the Architect"
+    },
+    "0021": {
+      "kind": "content",
+      "unit": "book_01_principles/ch01_education_of_architect",
+      "page": "Book I (PDF p.29)",
+      "nav_title": "I.1 Education",
+      "order": 1,
+      "language": "en",
+      "title": "Book I Preface & Ch. 1 \u2014 The Education of the Architect"
+    },
+    "0022": {
+      "kind": "content",
+      "unit": "book_01_principles/ch01_education_of_architect",
+      "page": "Book I (PDF p.30)",
+      "nav_title": "I.1 Education",
+      "order": 1,
+      "language": "en",
+      "title": "Book I Preface & Ch. 1 \u2014 The Education of the Architect"
+    },
+    "0023": {
+      "kind": "content",
+      "unit": "book_01_principles/ch01_education_of_architect",
+      "page": "Book I (PDF p.31)",
+      "nav_title": "I.1 Education",
+      "order": 1,
+      "language": "en",
+      "title": "Book I Preface & Ch. 1 \u2014 The Education of the Architect"
+    },
+    "0024": {
+      "kind": "content",
+      "unit": "book_01_principles/ch01_education_of_architect",
+      "page": "Book I (PDF p.32)",
+      "nav_title": "I.1 Education",
+      "order": 1,
+      "language": "en",
+      "title": "Book I Preface & Ch. 1 \u2014 The Education of the Architect"
+    },
+    "0025": {
+      "kind": "content",
+      "unit": "book_01_principles/ch01_education_of_architect",
+      "page": "Book I (PDF p.33)",
+      "nav_title": "I.1 Education",
+      "order": 1,
+      "language": "en",
+      "title": "Book I Preface & Ch. 1 \u2014 The Education of the Architect"
+    },
+    "0026": {
+      "kind": "content",
+      "unit": "book_01_principles/ch02_fundamental_principles",
+      "page": "Book I (PDF p.34)",
+      "nav_title": "I.2 Six Principles",
+      "order": 2,
+      "language": "en",
+      "title": "Book I, Ch. 2 \u2014 The Fundamental Principles of Architecture"
+    },
+    "0027": {
+      "kind": "content",
+      "unit": "book_01_principles/ch02_fundamental_principles",
+      "page": "Book I (PDF p.35)",
+      "nav_title": "I.2 Six Principles",
+      "order": 2,
+      "language": "en",
+      "title": "Book I, Ch. 2 \u2014 The Fundamental Principles of Architecture"
+    },
+    "0028": {
+      "kind": "content",
+      "unit": "book_01_principles/ch02_fundamental_principles",
+      "page": "Book I (PDF p.36)",
+      "nav_title": "I.2 Six Principles",
+      "order": 2,
+      "language": "en",
+      "title": "Book I, Ch. 2 \u2014 The Fundamental Principles of Architecture"
+    },
+    "0029": {
+      "kind": "content",
+      "unit": "book_01_principles/ch03_departments_of_architecture",
+      "page": "Book I (PDF p.37)",
+      "nav_title": "I.3 Vitruvian Triad",
+      "order": 3,
+      "language": "en",
+      "title": "Book I, Ch. 3 \u2014 The Departments of Architecture (Firmitas, Utilitas, Venustas)"
+    },
+    "0030": {
+      "kind": "content",
+      "unit": "book_01_principles/ch03_departments_of_architecture",
+      "page": "Book I (PDF p.38)",
+      "nav_title": "I.3 Vitruvian Triad",
+      "order": 3,
+      "language": "en",
+      "title": "Book I, Ch. 3 \u2014 The Departments of Architecture (Firmitas, Utilitas, Venustas)"
+    },
+    "0031": {
+      "kind": "content",
+      "unit": "book_01_principles/ch04_05_city_site_and_walls",
+      "page": "Book I (PDF p.39)",
+      "nav_title": "I.4\u20135 City & Walls",
+      "order": 4,
+      "language": "en",
+      "title": "Book I, Ch. 4\u20135 \u2014 The Site of a City & Fortification Walls"
+    },
+    "0032": {
+      "kind": "content",
+      "unit": "book_01_principles/ch04_05_city_site_and_walls",
+      "page": "Book I (PDF p.40)",
+      "nav_title": "I.4\u20135 City & Walls",
+      "order": 4,
+      "language": "en",
+      "title": "Book I, Ch. 4\u20135 \u2014 The Site of a City & Fortification Walls"
+    },
+    "0033": {
+      "kind": "content",
+      "unit": "book_01_principles/ch04_05_city_site_and_walls",
+      "page": "Book I (PDF p.41)",
+      "nav_title": "I.4\u20135 City & Walls",
+      "order": 4,
+      "language": "en",
+      "title": "Book I, Ch. 4\u20135 \u2014 The Site of a City & Fortification Walls"
+    },
+    "0034": {
+      "kind": "content",
+      "unit": "book_01_principles/ch04_05_city_site_and_walls",
+      "page": "Book I (PDF p.42)",
+      "nav_title": "I.4\u20135 City & Walls",
+      "order": 4,
+      "language": "en",
+      "title": "Book I, Ch. 4\u20135 \u2014 The Site of a City & Fortification Walls"
+    },
+    "0035": {
+      "kind": "content",
+      "unit": "book_01_principles/ch04_05_city_site_and_walls",
+      "page": "Book I (PDF p.43)",
+      "nav_title": "I.4\u20135 City & Walls",
+      "order": 4,
+      "language": "en",
+      "title": "Book I, Ch. 4\u20135 \u2014 The Site of a City & Fortification Walls"
+    },
+    "0036": {
+      "kind": "content",
+      "unit": "book_01_principles/ch04_05_city_site_and_walls",
+      "page": "Book I (PDF p.44)",
+      "nav_title": "I.4\u20135 City & Walls",
+      "order": 4,
+      "language": "en",
+      "title": "Book I, Ch. 4\u20135 \u2014 The Site of a City & Fortification Walls"
+    },
+    "0037": {
+      "kind": "content",
+      "unit": "book_01_principles/ch06_07_winds_and_streets",
+      "page": "Book I (PDF p.45)",
+      "nav_title": "I.6\u20137 Wind Rose",
+      "order": 5,
+      "language": "en",
+      "title": "Book I, Ch. 6\u20137 \u2014 Directions of the Streets, the Wind Rose & Civic Sites"
+    },
+    "0038": {
+      "kind": "content",
+      "unit": "book_01_principles/ch06_07_winds_and_streets",
+      "page": "Book I (PDF p.46)",
+      "nav_title": "I.6\u20137 Wind Rose",
+      "order": 5,
+      "language": "en",
+      "title": "Book I, Ch. 6\u20137 \u2014 Directions of the Streets, the Wind Rose & Civic Sites"
+    },
+    "0039": {
+      "kind": "content",
+      "unit": "book_01_principles/ch06_07_winds_and_streets",
+      "page": "Book I (PDF p.49)",
+      "nav_title": "I.6\u20137 Wind Rose",
+      "order": 5,
+      "language": "en",
+      "title": "Book I, Ch. 6\u20137 \u2014 Directions of the Streets, the Wind Rose & Civic Sites"
+    },
+    "0040": {
+      "kind": "content",
+      "unit": "book_01_principles/ch06_07_winds_and_streets",
+      "page": "Book I (PDF p.50)",
+      "nav_title": "I.6\u20137 Wind Rose",
+      "order": 5,
+      "language": "en",
+      "title": "Book I, Ch. 6\u20137 \u2014 Directions of the Streets, the Wind Rose & Civic Sites"
+    },
+    "0041": {
+      "kind": "content",
+      "unit": "book_01_principles/ch06_07_winds_and_streets",
+      "page": "Book I (PDF p.51)",
+      "nav_title": "I.6\u20137 Wind Rose",
+      "order": 5,
+      "language": "en",
+      "title": "Book I, Ch. 6\u20137 \u2014 Directions of the Streets, the Wind Rose & Civic Sites"
+    },
+    "0042": {
+      "kind": "content",
+      "unit": "book_01_principles/ch06_07_winds_and_streets",
+      "page": "Book I (PDF p.52)",
+      "nav_title": "I.6\u20137 Wind Rose",
+      "order": 5,
+      "language": "en",
+      "title": "Book I, Ch. 6\u20137 \u2014 Directions of the Streets, the Wind Rose & Civic Sites"
+    },
+    "0043": {
+      "kind": "content",
+      "unit": "book_01_principles/ch06_07_winds_and_streets",
+      "page": "Book I (PDF p.53)",
+      "nav_title": "I.6\u20137 Wind Rose",
+      "order": 5,
+      "language": "en",
+      "title": "Book I, Ch. 6\u20137 \u2014 Directions of the Streets, the Wind Rose & Civic Sites"
+    },
+    "0044": {
+      "kind": "content",
+      "unit": "book_01_principles/ch06_07_winds_and_streets",
+      "page": "Book I (PDF p.54)",
+      "nav_title": "I.6\u20137 Wind Rose",
+      "order": 5,
+      "language": "en",
+      "title": "Book I, Ch. 6\u20137 \u2014 Directions of the Streets, the Wind Rose & Civic Sites"
+    },
+    "0045": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch01_symmetry_human_body",
+      "page": "Book III (PDF p.99)",
+      "nav_title": "III.1 Symmetry",
+      "order": 1,
+      "language": "en",
+      "title": "Book III Intro & Ch. 1 \u2014 On Symmetry in Temples and in the Human Body"
+    },
+    "0046": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch01_symmetry_human_body",
+      "page": "Book III (PDF p.100)",
+      "nav_title": "III.1 Symmetry",
+      "order": 1,
+      "language": "en",
+      "title": "Book III Intro & Ch. 1 \u2014 On Symmetry in Temples and in the Human Body"
+    },
+    "0047": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch01_symmetry_human_body",
+      "page": "Book III (PDF p.101)",
+      "nav_title": "III.1 Symmetry",
+      "order": 1,
+      "language": "en",
+      "title": "Book III Intro & Ch. 1 \u2014 On Symmetry in Temples and in the Human Body"
+    },
+    "0048": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch01_symmetry_human_body",
+      "page": "Book III (PDF p.102)",
+      "nav_title": "III.1 Symmetry",
+      "order": 1,
+      "language": "en",
+      "title": "Book III Intro & Ch. 1 \u2014 On Symmetry in Temples and in the Human Body"
+    },
+    "0049": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch01_symmetry_human_body",
+      "page": "Book III (PDF p.103)",
+      "nav_title": "III.1 Symmetry",
+      "order": 1,
+      "language": "en",
+      "title": "Book III Intro & Ch. 1 \u2014 On Symmetry in Temples and in the Human Body"
+    },
+    "0050": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch01_symmetry_human_body",
+      "page": "Book III (PDF p.104)",
+      "nav_title": "III.1 Symmetry",
+      "order": 1,
+      "language": "en",
+      "title": "Book III Intro & Ch. 1 \u2014 On Symmetry in Temples and in the Human Body"
+    },
+    "0051": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch01_symmetry_human_body",
+      "page": "Book III (PDF p.105)",
+      "nav_title": "III.1 Symmetry",
+      "order": 1,
+      "language": "en",
+      "title": "Book III Intro & Ch. 1 \u2014 On Symmetry in Temples and in the Human Body"
+    },
+    "0052": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch02_classification_of_temples",
+      "page": "Book III (PDF p.106)",
+      "nav_title": "III.2 Temple Types",
+      "order": 2,
+      "language": "en",
+      "title": "Book III, Ch. 2 \u2014 Classification of Temples by Plan & Colonnade"
+    },
+    "0053": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch02_classification_of_temples",
+      "page": "Book III (PDF p.107)",
+      "nav_title": "III.2 Temple Types",
+      "order": 2,
+      "language": "en",
+      "title": "Book III, Ch. 2 \u2014 Classification of Temples by Plan & Colonnade"
+    },
+    "0054": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch02_classification_of_temples",
+      "page": "Book III (PDF p.108)",
+      "nav_title": "III.2 Temple Types",
+      "order": 2,
+      "language": "en",
+      "title": "Book III, Ch. 2 \u2014 Classification of Temples by Plan & Colonnade"
+    },
+    "0055": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch03_intercolumniations_columns",
+      "page": "Book III (PDF p.109)",
+      "nav_title": "III.3 Intercolumniations",
+      "order": 3,
+      "language": "en",
+      "title": "Book III, Ch. 3 \u2014 Five Species of Intercolumniation & Column Diminution"
+    },
+    "0056": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch03_intercolumniations_columns",
+      "page": "Book III (PDF p.110)",
+      "nav_title": "III.3 Intercolumniations",
+      "order": 3,
+      "language": "en",
+      "title": "Book III, Ch. 3 \u2014 Five Species of Intercolumniation & Column Diminution"
+    },
+    "0057": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch03_intercolumniations_columns",
+      "page": "Book III (PDF p.111)",
+      "nav_title": "III.3 Intercolumniations",
+      "order": 3,
+      "language": "en",
+      "title": "Book III, Ch. 3 \u2014 Five Species of Intercolumniation & Column Diminution"
+    },
+    "0058": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch03_intercolumniations_columns",
+      "page": "Book III (PDF p.112)",
+      "nav_title": "III.3 Intercolumniations",
+      "order": 3,
+      "language": "en",
+      "title": "Book III, Ch. 3 \u2014 Five Species of Intercolumniation & Column Diminution"
+    },
+    "0059": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch03_intercolumniations_columns",
+      "page": "Book III (PDF p.113)",
+      "nav_title": "III.3 Intercolumniations",
+      "order": 3,
+      "language": "en",
+      "title": "Book III, Ch. 3 \u2014 Five Species of Intercolumniation & Column Diminution"
+    },
+    "0060": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch03_intercolumniations_columns",
+      "page": "Book III (PDF p.114)",
+      "nav_title": "III.3 Intercolumniations",
+      "order": 3,
+      "language": "en",
+      "title": "Book III, Ch. 3 \u2014 Five Species of Intercolumniation & Column Diminution"
+    },
+    "0061": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch03_intercolumniations_columns",
+      "page": "Book III (PDF p.115)",
+      "nav_title": "III.3 Intercolumniations",
+      "order": 3,
+      "language": "en",
+      "title": "Book III, Ch. 3 \u2014 Five Species of Intercolumniation & Column Diminution"
+    },
+    "0062": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch03_intercolumniations_columns",
+      "page": "Book III (PDF p.116)",
+      "nav_title": "III.3 Intercolumniations",
+      "order": 3,
+      "language": "en",
+      "title": "Book III, Ch. 3 \u2014 Five Species of Intercolumniation & Column Diminution"
+    },
+    "0063": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch04_foundations_substructures",
+      "page": "Book III (PDF p.117)",
+      "nav_title": "III.4 Foundations",
+      "order": 4,
+      "language": "en",
+      "title": "Book III, Ch. 4 \u2014 Foundations, Stylobate Steps & Scamilli Impares"
+    },
+    "0064": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch04_foundations_substructures",
+      "page": "Book III (PDF p.118)",
+      "nav_title": "III.4 Foundations",
+      "order": 4,
+      "language": "en",
+      "title": "Book III, Ch. 4 \u2014 Foundations, Stylobate Steps & Scamilli Impares"
+    },
+    "0065": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch04_foundations_substructures",
+      "page": "Book III (PDF p.119)",
+      "nav_title": "III.4 Foundations",
+      "order": 4,
+      "language": "en",
+      "title": "Book III, Ch. 4 \u2014 Foundations, Stylobate Steps & Scamilli Impares"
+    },
+    "0066": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch05_ionic_order",
+      "page": "Book III (PDF p.120)",
+      "nav_title": "III.5 Ionic Order",
+      "order": 5,
+      "language": "en",
+      "title": "Book III, Ch. 5 \u2014 The Ionic Order: Base, Volute Capital, Entablature & Pediment"
+    },
+    "0067": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch05_ionic_order",
+      "page": "Book III (PDF p.121)",
+      "nav_title": "III.5 Ionic Order",
+      "order": 5,
+      "language": "en",
+      "title": "Book III, Ch. 5 \u2014 The Ionic Order: Base, Volute Capital, Entablature & Pediment"
+    },
+    "0068": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch05_ionic_order",
+      "page": "Book III (PDF p.122)",
+      "nav_title": "III.5 Ionic Order",
+      "order": 5,
+      "language": "en",
+      "title": "Book III, Ch. 5 \u2014 The Ionic Order: Base, Volute Capital, Entablature & Pediment"
+    },
+    "0069": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch05_ionic_order",
+      "page": "Book III (PDF p.123)",
+      "nav_title": "III.5 Ionic Order",
+      "order": 5,
+      "language": "en",
+      "title": "Book III, Ch. 5 \u2014 The Ionic Order: Base, Volute Capital, Entablature & Pediment"
+    },
+    "0070": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch05_ionic_order",
+      "page": "Book III (PDF p.124)",
+      "nav_title": "III.5 Ionic Order",
+      "order": 5,
+      "language": "en",
+      "title": "Book III, Ch. 5 \u2014 The Ionic Order: Base, Volute Capital, Entablature & Pediment"
+    },
+    "0071": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch05_ionic_order",
+      "page": "Book III (PDF p.125)",
+      "nav_title": "III.5 Ionic Order",
+      "order": 5,
+      "language": "en",
+      "title": "Book III, Ch. 5 \u2014 The Ionic Order: Base, Volute Capital, Entablature & Pediment"
+    },
+    "0072": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch05_ionic_order",
+      "page": "Book III (PDF p.126)",
+      "nav_title": "III.5 Ionic Order",
+      "order": 5,
+      "language": "en",
+      "title": "Book III, Ch. 5 \u2014 The Ionic Order: Base, Volute Capital, Entablature & Pediment"
+    },
+    "0073": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch05_ionic_order",
+      "page": "Book III (PDF p.127)",
+      "nav_title": "III.5 Ionic Order",
+      "order": 5,
+      "language": "en",
+      "title": "Book III, Ch. 5 \u2014 The Ionic Order: Base, Volute Capital, Entablature & Pediment"
+    },
+    "0074": {
+      "kind": "content",
+      "unit": "book_03_temples_ionic/ch05_ionic_order",
+      "page": "Book III (PDF p.128)",
+      "nav_title": "III.5 Ionic Order",
+      "order": 5,
+      "language": "en",
+      "title": "Book III, Ch. 5 \u2014 The Ionic Order: Base, Volute Capital, Entablature & Pediment"
+    },
+    "0075": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch01_corinthian_origin",
+      "page": "Book IV (PDF p.131)",
+      "nav_title": "IV.1 Corinthian",
+      "order": 1,
+      "language": "en",
+      "title": "Book IV Intro & Ch. 1 \u2014 Origins of the Three Orders & Corinthian Capital"
+    },
+    "0076": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch01_corinthian_origin",
+      "page": "Book IV (PDF p.132)",
+      "nav_title": "IV.1 Corinthian",
+      "order": 1,
+      "language": "en",
+      "title": "Book IV Intro & Ch. 1 \u2014 Origins of the Three Orders & Corinthian Capital"
+    },
+    "0077": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch01_corinthian_origin",
+      "page": "Book IV (PDF p.133)",
+      "nav_title": "IV.1 Corinthian",
+      "order": 1,
+      "language": "en",
+      "title": "Book IV Intro & Ch. 1 \u2014 Origins of the Three Orders & Corinthian Capital"
+    },
+    "0078": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch01_corinthian_origin",
+      "page": "Book IV (PDF p.134)",
+      "nav_title": "IV.1 Corinthian",
+      "order": 1,
+      "language": "en",
+      "title": "Book IV Intro & Ch. 1 \u2014 Origins of the Three Orders & Corinthian Capital"
+    },
+    "0079": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch01_corinthian_origin",
+      "page": "Book IV (PDF p.137)",
+      "nav_title": "IV.1 Corinthian",
+      "order": 1,
+      "language": "en",
+      "title": "Book IV Intro & Ch. 1 \u2014 Origins of the Three Orders & Corinthian Capital"
+    },
+    "0080": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch01_corinthian_origin",
+      "page": "Book IV (PDF p.138)",
+      "nav_title": "IV.1 Corinthian",
+      "order": 1,
+      "language": "en",
+      "title": "Book IV Intro & Ch. 1 \u2014 Origins of the Three Orders & Corinthian Capital"
+    },
+    "0081": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch02_ornaments_of_orders",
+      "page": "Book IV (PDF p.139)",
+      "nav_title": "IV.2 Tectonic Ornaments",
+      "order": 2,
+      "language": "en",
+      "title": "Book IV, Ch. 2 \u2014 Timber Tectonic Origins of Triglyphs, Mutules & Dentils"
+    },
+    "0082": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch02_ornaments_of_orders",
+      "page": "Book IV (PDF p.140)",
+      "nav_title": "IV.2 Tectonic Ornaments",
+      "order": 2,
+      "language": "en",
+      "title": "Book IV, Ch. 2 \u2014 Timber Tectonic Origins of Triglyphs, Mutules & Dentils"
+    },
+    "0083": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch02_ornaments_of_orders",
+      "page": "Book IV (PDF p.141)",
+      "nav_title": "IV.2 Tectonic Ornaments",
+      "order": 2,
+      "language": "en",
+      "title": "Book IV, Ch. 2 \u2014 Timber Tectonic Origins of Triglyphs, Mutules & Dentils"
+    },
+    "0084": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch03_doric_temples",
+      "page": "Book IV (PDF p.142)",
+      "nav_title": "IV.3 Doric Order",
+      "order": 3,
+      "language": "en",
+      "title": "Book IV, Ch. 3 \u2014 Proportions of Doric Temples & Triglyph-Metope Module"
+    },
+    "0085": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch03_doric_temples",
+      "page": "Book IV (PDF p.143)",
+      "nav_title": "IV.3 Doric Order",
+      "order": 3,
+      "language": "en",
+      "title": "Book IV, Ch. 3 \u2014 Proportions of Doric Temples & Triglyph-Metope Module"
+    },
+    "0086": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch03_doric_temples",
+      "page": "Book IV (PDF p.144)",
+      "nav_title": "IV.3 Doric Order",
+      "order": 3,
+      "language": "en",
+      "title": "Book IV, Ch. 3 \u2014 Proportions of Doric Temples & Triglyph-Metope Module"
+    },
+    "0087": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch03_doric_temples",
+      "page": "Book IV (PDF p.145)",
+      "nav_title": "IV.3 Doric Order",
+      "order": 3,
+      "language": "en",
+      "title": "Book IV, Ch. 3 \u2014 Proportions of Doric Temples & Triglyph-Metope Module"
+    },
+    "0088": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch04_06_cella_orientation_doors",
+      "page": "Book IV (PDF p.146)",
+      "nav_title": "IV.4\u20136 Cella & Doors",
+      "order": 4,
+      "language": "en",
+      "title": "Book IV, Ch. 4\u20136 \u2014 The Cella & Pronaos, Temple Orientation & Doorways"
+    },
+    "0089": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch04_06_cella_orientation_doors",
+      "page": "Book IV (PDF p.147)",
+      "nav_title": "IV.4\u20136 Cella & Doors",
+      "order": 4,
+      "language": "en",
+      "title": "Book IV, Ch. 4\u20136 \u2014 The Cella & Pronaos, Temple Orientation & Doorways"
+    },
+    "0090": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch04_06_cella_orientation_doors",
+      "page": "Book IV (PDF p.148)",
+      "nav_title": "IV.4\u20136 Cella & Doors",
+      "order": 4,
+      "language": "en",
+      "title": "Book IV, Ch. 4\u20136 \u2014 The Cella & Pronaos, Temple Orientation & Doorways"
+    },
+    "0091": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch04_06_cella_orientation_doors",
+      "page": "Book IV (PDF p.149)",
+      "nav_title": "IV.4\u20136 Cella & Doors",
+      "order": 4,
+      "language": "en",
+      "title": "Book IV, Ch. 4\u20136 \u2014 The Cella & Pronaos, Temple Orientation & Doorways"
+    },
+    "0092": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch04_06_cella_orientation_doors",
+      "page": "Book IV (PDF p.150)",
+      "nav_title": "IV.4\u20136 Cella & Doors",
+      "order": 4,
+      "language": "en",
+      "title": "Book IV, Ch. 4\u20136 \u2014 The Cella & Pronaos, Temple Orientation & Doorways"
+    },
+    "0093": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch04_06_cella_orientation_doors",
+      "page": "Book IV (PDF p.151)",
+      "nav_title": "IV.4\u20136 Cella & Doors",
+      "order": 4,
+      "language": "en",
+      "title": "Book IV, Ch. 4\u20136 \u2014 The Cella & Pronaos, Temple Orientation & Doorways"
+    },
+    "0094": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch04_06_cella_orientation_doors",
+      "page": "Book IV (PDF p.152)",
+      "nav_title": "IV.4\u20136 Cella & Doors",
+      "order": 4,
+      "language": "en",
+      "title": "Book IV, Ch. 4\u20136 \u2014 The Cella & Pronaos, Temple Orientation & Doorways"
+    },
+    "0095": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch07_09_tuscan_circular_altars",
+      "page": "Book IV (PDF p.153)",
+      "nav_title": "IV.7\u20139 Tuscan & Circular",
+      "order": 5,
+      "language": "en",
+      "title": "Book IV, Ch. 7\u20139 \u2014 Tuscan Temples, Circular Temples & Altars"
+    },
+    "0096": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch07_09_tuscan_circular_altars",
+      "page": "Book IV (PDF p.154)",
+      "nav_title": "IV.7\u20139 Tuscan & Circular",
+      "order": 5,
+      "language": "en",
+      "title": "Book IV, Ch. 7\u20139 \u2014 Tuscan Temples, Circular Temples & Altars"
+    },
+    "0097": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch07_09_tuscan_circular_altars",
+      "page": "Book IV (PDF p.157)",
+      "nav_title": "IV.7\u20139 Tuscan & Circular",
+      "order": 5,
+      "language": "en",
+      "title": "Book IV, Ch. 7\u20139 \u2014 Tuscan Temples, Circular Temples & Altars"
+    },
+    "0098": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch07_09_tuscan_circular_altars",
+      "page": "Book IV (PDF p.158)",
+      "nav_title": "IV.7\u20139 Tuscan & Circular",
+      "order": 5,
+      "language": "en",
+      "title": "Book IV, Ch. 7\u20139 \u2014 Tuscan Temples, Circular Temples & Altars"
+    },
+    "0099": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch07_09_tuscan_circular_altars",
+      "page": "Book IV (PDF p.159)",
+      "nav_title": "IV.7\u20139 Tuscan & Circular",
+      "order": 5,
+      "language": "en",
+      "title": "Book IV, Ch. 7\u20139 \u2014 Tuscan Temples, Circular Temples & Altars"
+    },
+    "0100": {
+      "kind": "content",
+      "unit": "book_04_orders_temples/ch07_09_tuscan_circular_altars",
+      "page": "Book IV (PDF p.160)",
+      "nav_title": "IV.7\u20139 Tuscan & Circular",
+      "order": 5,
+      "language": "en",
+      "title": "Book IV, Ch. 7\u20139 \u2014 Tuscan Temples, Circular Temples & Altars"
+    }
+  }
+}

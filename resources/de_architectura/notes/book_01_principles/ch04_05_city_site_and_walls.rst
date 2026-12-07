@@ -1,0 +1,1 @@
+Vitruvius recommends round or polygonal defensive towers rather than square towers (whose sharp corners are easily battered by rams), reinforced by double masonry walls tied with charred olive-wood beams and packed earthen ramparts.

@@ -1,0 +1,1 @@
+Vitruvius's celebrated tectonic theory of classical ornament: stone Doric triglyphs and mutules descend from painted wooden tie-beam ends and projecting rafters, while Ionic dentils descend from common rafters.

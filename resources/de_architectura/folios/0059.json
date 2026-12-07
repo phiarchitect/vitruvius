@@ -1,0 +1,20 @@
+{
+  "folio": "0059",
+  "page": "Book III (PDF p.113)",
+  "unit": "book_03_temples_ionic/ch03_intercolumniations_columns",
+  "graphics": [
+    {
+      "id": "g1",
+      "type": "plate",
+      "file": "0059.g1.png",
+      "bbox": [
+        63,
+        161,
+        690,
+        1100
+      ],
+      "caption": "Vitruvius' Rules for Diameter and Height of Columns compared with Actual Classical Examples (Book III Ch. 3.10).",
+      "publish_png": true
+    }
+  ]
+}

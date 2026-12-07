@@ -1,0 +1,9 @@
+:folio: 0064
+:page: Book III (PDF p.118)
+:language: en
+:unit: book_03_temples_ionic/ch04_foundations_substructures
+
+III.4 Foundations (Book III (PDF p.118))
+========================================
+
+*4.* Front approach steps must always be **odd in number** (step riser ``9–10 inches``, tread ``1½–2 feet``) so that placing the right foot on the first step brings the right foot onto the stylobate at the temple level.

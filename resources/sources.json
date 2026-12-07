@@ -1,0 +1,31 @@
+{
+  "schema": "geometor.sources.v1",
+  "sources": [
+    {
+      "id": "morgan_1914",
+      "title": "Vitruvius: The Ten Books on Architecture (Morgan & Warren, 1914)",
+      "author": "Marcus Vitruvius Pollio; trans. Morris Hicky Morgan; illus. Herbert Langford Warren",
+      "year": 1914,
+      "place": "Cambridge, MA (Harvard University Press)",
+      "language": "English",
+      "identifier": "vitruviustenbook00vitruoft",
+      "lcc": "NA2515 .V7 1914",
+      "url": "https://archive.org/details/vitruviustenbook00vitruoft",
+      "rights": "Public Domain",
+      "notes": "Primary illustrated English witness for Books I, III, and IV (99 folios captured, 16 measured comparative plates including Vitruvius vs. Vignola's Ionic Order)."
+    },
+    {
+      "id": "barbaro_palladio_1567",
+      "title": "I dieci libri dell'architettura di M. Vitruvio (Barbaro & Palladio, 1567)",
+      "author": "Marcus Vitruvius Pollio; ed. Daniele Barbaro; illus. Andrea Palladio",
+      "year": 1567,
+      "place": "Venice (Francesco de' Franceschi & Giovanni Chrieger)",
+      "language": "Italian",
+      "identifier": "McGillLibrary-rbsc_blackader_i-dieci-libri-dell-architeturra_NA2515V8151567-21033",
+      "lcc": "NA2515 .V815 1567",
+      "url": "https://archive.org/details/McGillLibrary-rbsc_blackader_i-dieci-libri-dell-architeturra_NA2515V8151567-21033",
+      "rights": "Public Domain (McGill University Library Blackader-Lauterman Collection)",
+      "notes": "Renaissance Venetian illustrated witness supplying Andrea Palladio's iconic architectural woodcut frontispiece (folio 0001) and Renaissance commentary bridge to Vignola."
+    }
+  ]
+}

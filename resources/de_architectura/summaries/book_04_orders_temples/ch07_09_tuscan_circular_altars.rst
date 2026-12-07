@@ -1,0 +1,1 @@
+The Etrusco-Italic Tuscan temple (6 × 5 plan, three parallel cellas in 3:4:3 ratio, 7 D columns, wide overhanging timber eaves of 1/4 column height), monopteral and peripteral circular temples, and altar elevations.
