@@ -11,10 +11,12 @@ from typing import Sequence
 from .models import (
     DORIC_TEMPLE_SPECS,
     INTERCOLUMNIATION_SPECS,
+    TEMPLE_CATALOG,
     build_temple_portico_3d,
     export_freecad_maker_spec,
     export_ingetrazo_ifc_spec,
     export_obj,
+    export_webgl_scene_json,
     render_doric_temple_svg,
     render_intercolumniation_svg,
     verify_watertight,
@@ -40,10 +42,10 @@ def build_parser() -> argparse.ArgumentParser:
     p_dor.add_argument("--json", action="store_true", help="Emit JSON output")
 
     p_3d = sub.add_parser("portico", help="Build a watertight 3D Vitruvian temple portico")
-    p_3d.add_argument("--species", choices=sorted(INTERCOLUMNIATION_SPECS), default="eustyle")
-    p_3d.add_argument("--columns", type=int, default=6, help="Even column count (4, 6, 8)")
+    p_3d.add_argument("--species", choices=sorted(TEMPLE_CATALOG), default="eustyle")
+    p_3d.add_argument("--columns", type=int, default=None, help="Even column count (4, 6, 8)")
     p_3d.add_argument("--diameter-mm", type=int, default=900, help="Lower column diameter in mm")
-    p_3d.add_argument("--format", choices=("ifc", "freecad", "obj"), default="ifc")
+    p_3d.add_argument("--format", choices=("ifc", "freecad", "obj", "webgl"), default="ifc")
 
     p_svg = sub.add_parser("render-svg", help="Write Book III/IV .euclid-graphic SVG plates")
     p_svg.add_argument("--out-dir", default="docsrc/_static/images", help="Output directory")
@@ -95,6 +97,14 @@ def run(argv: Sequence[str] | None = None) -> int:
             raise RuntimeError(f"Mesh failed watertight verification: {(unpaired, non_manifold)}")
         if args.format == "obj":
             print(export_obj(mesh), end="")
+        elif args.format == "webgl":
+            print(
+                json.dumps(
+                    export_webgl_scene_json(
+                        args.species, column_diameter_mm=Fraction(args.diameter_mm)
+                    )
+                )
+            )
         elif args.format == "freecad":
             print(json.dumps(export_freecad_maker_spec(mesh), indent=2))
         else:

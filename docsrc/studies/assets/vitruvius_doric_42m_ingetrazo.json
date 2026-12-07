@@ -1,0 +1,90 @@
+{
+  "schema": "ingetrazo.ifc_portico.v2",
+  "source": "phiarchitect/vitruvius",
+  "ifc_entity": "IfcBuilding",
+  "species": "doric_42m",
+  "columns": 6,
+  "column_diameter_mm": 900.0,
+  "front_width_mm": 18900.0,
+  "column_height_mm": 6300.0,
+  "watertight": true,
+  "mesh_stats": {
+    "components": 7,
+    "vertices": 6634,
+    "faces": 11956,
+    "unpaired_edges": 0,
+    "non_manifold_edges": 0
+  },
+  "ifc_elements": [
+    {
+      "ifc_class": "IfcSlab",
+      "part": "crepidoma",
+      "title": "Crepidoma & Stylobate",
+      "latin_name": "Crepidoma / Stylobates",
+      "book_ref": "Book III, Ch. 4.4",
+      "vertices": 24,
+      "faces": 36,
+      "watertight": true
+    },
+    {
+      "ifc_class": "IfcWall",
+      "part": "cella_pronaos",
+      "title": "Cella, Pronaos & Doorway",
+      "latin_name": "Cella, Pronaos & Ostium",
+      "book_ref": "Book IV, Ch. 4 & Ch. 6",
+      "vertices": 128,
+      "faces": 192,
+      "watertight": true
+    },
+    {
+      "ifc_class": "IfcColumn",
+      "part": "colonnade_shafts",
+      "title": "Colonnade Shafts & Bases",
+      "latin_name": "Scapi & Spirae",
+      "book_ref": "Book IV, Ch. 3.3\u20136",
+      "vertices": 2896,
+      "faces": 5760,
+      "watertight": true
+    },
+    {
+      "ifc_class": "IfcColumn",
+      "part": "colonnade_capitals",
+      "title": "Sculpted Capitals",
+      "latin_name": "Capitula",
+      "book_ref": "Book III, Ch. 5 / Book IV, Ch. 3 & 7",
+      "vertices": 992,
+      "faces": 1920,
+      "watertight": true
+    },
+    {
+      "ifc_class": "IfcBeam",
+      "part": "architrave",
+      "title": "Architrave",
+      "latin_name": "Epistylium",
+      "book_ref": "Book IV, Ch. 3.3\u20136",
+      "vertices": 970,
+      "faces": 1460,
+      "watertight": true
+    },
+    {
+      "ifc_class": "IfcBeam",
+      "part": "frieze",
+      "title": "Frieze (Triglyphs / Zo\u00f6phorus)",
+      "latin_name": "Zophorus / Triglyphi",
+      "book_ref": "Book IV, Ch. 3.3\u20136",
+      "vertices": 1416,
+      "faces": 2268,
+      "watertight": true
+    },
+    {
+      "ifc_class": "IfcRoof",
+      "part": "cornice_pediment",
+      "title": "Cornice, Tympanum & Pediment",
+      "latin_name": "Corona & Fastigium",
+      "book_ref": "Book III, Ch. 5.12 / Book IV, Ch. 3.6",
+      "vertices": 208,
+      "faces": 320,
+      "watertight": true
+    }
+  ]
+}

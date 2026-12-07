@@ -1,4 +1,4 @@
-"""Unit, 3D watertightness, and Book Codex tests for ``phiarchitect.vitruvius``."""
+"""Unit, 42-component 3D watertightness, and Book Codex tests for ``phiarchitect.vitruvius``."""
 
 from __future__ import annotations
 
@@ -7,18 +7,24 @@ from fractions import Fraction
 from pathlib import Path
 
 import pytest
-
 from phiarchitect.vitruvius import (
+    COMPONENT_ORDER,
     DORIC_TEMPLE_SPECS,
     EIGHT_WINDS,
     INTERCOLUMNIATION_SPECS,
+    TEMPLE_CATALOG,
     assemble_edition,
+    build_temple_components_3d,
     build_temple_portico_3d,
     column_upper_diameter_ratio,
     eustyle_front_width_diameters,
+    export_all_temples_webgl_scene,
+    export_component_obj,
     export_freecad_maker_spec,
     export_ingetrazo_ifc_spec,
+    export_mtl,
     export_obj,
+    export_webgl_scene_json,
     render_doric_temple_svg,
     render_intercolumniation_svg,
     verify_watertight,
@@ -68,19 +74,47 @@ def test_doric_triglyph_metope_identities() -> None:
         assert spec.cycle_m == Fraction(5, 2)
 
 
-def test_watertight_3d_porticos_and_exports() -> None:
-    """Verify all 5 intercolumniation species build strictly watertight 3D porticos."""
-    for species in INTERCOLUMNIATION_SPECS:
-        mesh = build_temple_portico_3d(species, columns=6, column_diameter_mm=Fraction(900))
+def test_watertight_42_component_temples_and_exports() -> None:
+    """Verify all 6 canonical temples (42 components) build strictly watertight 3D solids."""
+    assert len(TEMPLE_CATALOG) == 6
+    assert len(COMPONENT_ORDER) == 7
+
+    total_components = 0
+    for slug, tspec in TEMPLE_CATALOG.items():
+        comps = build_temple_components_3d(
+            slug, columns=tspec.columns, column_diameter_mm=Fraction(900)
+        )
+        assert tuple(c.name for c in comps) == COMPONENT_ORDER
+        for comp in comps:
+            assert verify_watertight(comp) == (0, 0), f"{slug}.{comp.name} not watertight"
+            comp_obj = export_component_obj(comp)
+            assert f"g {slug}_{comp.name}" in comp_obj
+        total_components += len(comps)
+
+        mesh = build_temple_portico_3d(slug, column_diameter_mm=Fraction(900))
         assert verify_watertight(mesh) == (0, 0)
-        assert set(mesh.part_groups) == {"crepidoma", "columns", "entablature", "pediment"}
+        assert set(mesh.part_groups) == set(COMPONENT_ORDER)
         ifc = export_ingetrazo_ifc_spec(mesh)
         assert ifc["watertight"] is True
+        assert ifc["schema"] == "ingetrazo.ifc_portico.v2"
         assert ifc["ifc_entity"] == "IfcBuilding"
+        assert len(ifc["ifc_elements"]) == 7
         maker = export_freecad_maker_spec(mesh)
-        assert maker["columns"] == 6
+        assert maker["columns"] == tspec.columns
+        assert maker["components"] == list(COMPONENT_ORDER)
         obj_txt = export_obj(mesh)
-        assert "g crepidoma" in obj_txt and "g pediment" in obj_txt
+        assert "g crepidoma" in obj_txt and "g cornice_pediment" in obj_txt
+        mtl_txt = export_mtl(slug)
+        assert "newmtl frieze" in mtl_txt
+
+    assert total_components == 42
+
+    webgl = export_webgl_scene_json("doric_42m")
+    assert webgl["schema"] == "phiarchitect.vitruvius.webgl2.v2"
+    assert len(webgl["components"]) == 7
+    plaza = export_all_temples_webgl_scene()
+    assert plaza["mode"] == "six_temples_plaza"
+    assert len(plaza["components"]) == 42
 
 
 def test_svgs_and_cli() -> None:
@@ -91,6 +125,7 @@ def test_svgs_and_cli() -> None:
     assert run(["intercolumniation", "--json"]) == 0
     assert run(["doric", "--spec", "hexastyle_diastyle", "--json"]) == 0
     assert run(["portico", "--species", "eustyle", "--columns", "6", "--format", "ifc"]) == 0
+    assert run(["portico", "--species", "doric_42m", "--format", "webgl"]) == 0
 
 
 def test_codex_assembler_idempotent() -> None:

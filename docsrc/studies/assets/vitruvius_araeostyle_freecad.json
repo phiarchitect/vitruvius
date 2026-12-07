@@ -1,0 +1,54 @@
+{
+  "schema": "phi_works.maker.vitruvius_portico.v2",
+  "units": "mm",
+  "species": "araeostyle",
+  "columns": 4,
+  "column_diameter_mm": 900.0,
+  "front_width_mm": 13050.0,
+  "column_height_mm": 6300.0,
+  "column_centers_mm": [
+    -6075.0,
+    -2025.0,
+    2025.0,
+    6075.0
+  ],
+  "components": [
+    "crepidoma",
+    "cella_pronaos",
+    "colonnade_shafts",
+    "colonnade_capitals",
+    "architrave",
+    "frieze",
+    "cornice_pediment"
+  ],
+  "part_face_ranges": {
+    "crepidoma": [
+      0,
+      36
+    ],
+    "cella_pronaos": [
+      36,
+      228
+    ],
+    "colonnade_shafts": [
+      228,
+      3756
+    ],
+    "colonnade_capitals": [
+      3756,
+      4884
+    ],
+    "architrave": [
+      4884,
+      4908
+    ],
+    "frieze": [
+      4908,
+      4920
+    ],
+    "cornice_pediment": [
+      4920,
+      5036
+    ]
+  }
+}

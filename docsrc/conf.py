@@ -71,6 +71,8 @@ html_title = f"{site_title} • {org_name}"
 blog_title = site_title
 project = site_title
 html_static_path: list[str] = ["_static"]
+html_css_files: list[str] = ["css/custom.css", "css/vitruvius-3d.css"]
+html_js_files: list[str] = ["js/vitruvius-3d-viewer.js"]
 autoapi_add_toctree_entry = False
 napoleon_use_ivar = True
 if "intro.rst" not in exclude_patterns:  # noqa: F405
