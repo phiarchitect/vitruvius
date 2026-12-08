@@ -1385,8 +1385,7 @@
       "title": "Sources",
       "url": "https://phiarchitect.github.io/vitruvius/sources/",
       "kicker": "phiarchitect • vitruvius",
-      "description": "De Architectura (Books I, III & IV)",
-      "description_source": "fallback",
+      "description_source": "empty",
       "emblem": "https://phiarchitect.github.io/vitruvius/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
